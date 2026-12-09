@@ -151,6 +151,7 @@
 <script setup>
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { SONGS, CATALOG, ARTISTS } from './data/songs.js'
+import SongCard from './components/SongCard.vue'
 import heroImg from './assets/hero.webp'
 
 const PALETTE = ['#14534a', '#8a5a13', '#5b3a8a', '#8a2f3c', '#1f5f7a', '#6d4c1e', '#2e5e35', '#7a3b1f']
@@ -268,34 +269,4 @@ function onKey(e) { if (e.key === 'Escape') closeSong() }
 onMounted(() => document.addEventListener('keydown', onKey))
 onUnmounted(() => document.removeEventListener('keydown', onKey))
 watch(currentSong, (s) => { if (!s) document.body.style.overflow = '' })
-</script>
-
-<script>
-import { defineComponent } from 'vue'
-export default defineComponent({
-  components: {
-    SongCard: {
-      props: { song: { type: Object, required: true }, rank: { type: Number, default: 0 }, isFav: Boolean },
-      emits: ['open', 'toggle-fav'],
-      methods: {
-        colorFor(name) { const p = ['#14534a', '#8a5a13', '#5b3a8a', '#8a2f3c', '#1f5f7a', '#6d4c1e', '#2e5e35', '#7a3b1f']; let h = 0; for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) % 997; return p[h % p.length] },
-        initials(name) { if (!name) return '♪'; const p = name.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean); if (!p.length) return '♪'; return (p[0][0] + (p[1] ? p[1][0] : '')).toUpperCase() },
-      },
-      template: `
-        <div style="display:flex;gap:.4rem;align-items:stretch">
-          <button class="song" style="flex:1" @click="$emit('open', song.id)">
-            <span v-if="rank" class="rank">{{ rank }}</span>
-            <span class="thumb" :style="{ background: colorFor(song.artist || song.title) }">{{ initials(song.artist || song.title) }}</span>
-            <span class="meta"><b>{{ song.title }}</b><span>{{ song.artist || 'Traditional / La Lui' }}</span></span>
-            <span class="badges">
-              <span v-if="song.key" class="badge">Key {{ song.key.split(' ')[0] }}</span>
-              <span v-if="song.bpm" class="badge grey">{{ song.bpm }} BPM</span>
-              <span v-if="song.lyrics" class="badge">La Thu ✓</span>
-            </span>
-          </button>
-          <button class="fav" :class="{ on: isFav }" aria-label="Deih te ah koih in" @click.stop="$emit('toggle-fav', song.id)">♥</button>
-        </div>`,
-    },
-  },
-})
 </script>
