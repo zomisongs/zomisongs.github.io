@@ -25,6 +25,7 @@
           <div><b>{{ CATALOG.length }}</b>La te</div>
           <div><b>{{ ARTISTS.length }}</b>La sa te</div>
           <div><b>{{ lyricsCount }}</b>La thu kim tawh</div>
+          <div><b>{{ chordsCount }}</b>Achord kim tawh</div>
         </div>
       </div>
     </div>
@@ -107,6 +108,7 @@
         <span v-if="currentSong.bpm" class="m">BPM: <b>{{ currentSong.bpm }}</b></span>
         <span v-if="currentSong.tsig" class="m">Time: <b>{{ currentSong.tsig }}</b></span>
         <span class="m">La Thu: <b>{{ currentSong.lyrics ? 'Kim hi' : 'Original ah' }}</b></span>
+        <span class="m">Achord: <b>{{ currentSong.chords ? 'Kim hi' : 'Original ah' }}</b></span>
       </div>
       <div class="tabs" role="tablist">
         <button v-for="tab in tabs" :key="tab" role="tab" :data-tab="tab" :aria-selected="activeTab === tab" @click="activeTab = tab">{{ tabLabel(tab) }}</button>
@@ -127,6 +129,33 @@
             <p class="note">Hih la thu pen hih khan ah ki koih nai lo hi. La thu kim, chord leh PowerPoint pen original site ah na mu thei hi:</p>
             <p><a :href="currentSong.url" target="_blank" rel="noopener"><b>Original ah la thu sim in →</b></a></p>
           </template>
+        </div>
+      </div>
+      <div v-show="activeTab === 'chords'" id="tab-chords">
+        <div v-if="currentSong.chords">
+          <div class="toolrow transpose-row">
+            <button aria-label="Key neu sak in" @click="transpose(-1)">−</button>
+            <span class="transpose-key">Key: <b>{{ transposedKey }}</b><span v-if="transposeSteps !== 0"> ({{ originalKey }} {{ offsetLabel(transposeSteps) }})</span></span>
+            <button aria-label="Key lian sak in" @click="transpose(1)">+</button>
+            <button v-if="transposeSteps !== 0" @click="transposeSteps = 0">Original Key ah kik in</button>
+          </div>
+          <p v-if="currentSong.chordKey && currentSong.key && !currentSong.key.startsWith(currentSong.chordKey)" class="note">Achord sheet pen Key {{ currentSong.chordKey }} ah hi (la key: {{ currentSong.key }}).</p>
+          <div class="chords" :style="{ fontSize: lyricSize + 'rem' }">
+            <template v-for="(part, i) in currentSong.chords" :key="i">
+              <div class="sec">{{ part.sec }}</div>
+              <div v-for="(line, j) in part.lines" :key="j" class="chord-pair">
+                <div v-if="line.c" class="chordline">{{ transposeLine(line.c, transposeSteps) }}</div>
+                <div v-if="line.l" class="chordlyric">{{ line.l }}</div>
+              </div>
+            </template>
+          </div>
+          <div class="toolrow">
+            <button @click="copyChords">Achord Copy In</button>
+          </div>
+        </div>
+        <div v-else>
+          <p class="note">Hih la achord pen hih khan ah ki koih nai lo hi. Achord sheet (Word/PDF) pen original la page ah na mu thei hi:</p>
+          <p><a :href="currentSong.url" target="_blank" rel="noopener"><b>Original ah achord sim in →</b></a></p>
         </div>
       </div>
       <div v-show="activeTab === 'video'" id="tab-video">
@@ -152,6 +181,7 @@
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { SONGS, CATALOG, ARTISTS } from './data/songs.js'
 import SongCard from './components/SongCard.vue'
+import { transposeLine, transposeKey, offsetLabel } from './utils/transpose.js'
 import heroImg from './assets/hero.webp'
 
 const PALETTE = ['#14534a', '#8a5a13', '#5b3a8a', '#8a2f3c', '#1f5f7a', '#6d4c1e', '#2e5e35', '#7a3b1f']
@@ -179,8 +209,8 @@ const sections = [
   { value: 'artist', title: 'La Sa Te Pan La Te' },
 ]
 const letters = ['ALL', 'A', 'B', 'C', 'D', 'E', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'S', 'T', 'U', 'V', 'Y', 'Z']
-const tabs = ['lyrics', 'video', 'more']
-const tabLabel = (t) => ({ lyrics: 'La Thu', video: 'Video', more: 'A Dang Te' }[t])
+const tabs = ['lyrics', 'chords', 'video', 'more']
+const tabLabel = (t) => ({ lyrics: 'La Thu', chords: 'Achord', video: 'Video', more: 'A Dang Te' }[t])
 
 const favs = ref(new Set(JSON.parse(localStorage.getItem('zomi-favs') || '[]')))
 const currentFilter = ref('all')
@@ -190,10 +220,26 @@ const catShown = ref(CAT_PAGE)
 const currentSong = ref(null)
 const activeTab = ref('lyrics')
 const lyricSize = ref(1.06)
+const transposeSteps = ref(0)
 const toastMsg = ref('')
 let toastTimer = null
 
 const lyricsCount = computed(() => CATALOG.filter((s) => s.lyrics).length)
+const chordsCount = computed(() => CATALOG.filter((s) => s.chords).length)
+const originalKey = computed(() => {
+  if (!currentSong.value) return ''
+  // Chords are in the chord sheet's key (chordKey), which can differ from
+  // the recording key shown in the song's Key field.
+  return currentSong.value.chordKey || currentSong.value.key?.split(' ')[0] || ''
+})
+const transposedKey = computed(() => {
+  if (!currentSong.value) return ''
+  const base = currentSong.value.chordKey
+    ? currentSong.value.chordKey + (currentSong.value.key?.includes('(') ? ' ' + currentSong.value.key.split(' ').slice(1).join(' ') : '')
+    : currentSong.value.key
+  if (!base) return ''
+  return transposeKey(base, transposeSteps.value)
+})
 const searching = computed(() => query.value.trim().length > 0)
 const showAll = computed(() => !searching.value && ['all', 'catalog', 'fav'].includes(currentFilter.value))
 const filterNote = computed(() => {
@@ -249,6 +295,7 @@ function openSong(id) {
   if (!s) return
   currentSong.value = s
   activeTab.value = 'lyrics'
+  transposeSteps.value = 0
   document.body.style.overflow = 'hidden'
 }
 function closeSong() {
@@ -256,6 +303,14 @@ function closeSong() {
   document.body.style.overflow = ''
 }
 function changeFont(d) { lyricSize.value = Math.min(1.4, Math.max(0.85, lyricSize.value + d)) }
+function transpose(d) { transposeSteps.value = Math.min(11, Math.max(-11, transposeSteps.value + d)) }
+async function copyChords() {
+  if (!currentSong.value?.chords) return
+  const s = currentSong.value
+  const text = s.title + ' — Key ' + transposedKey.value + '\n' + s.chords.map((p) => p.sec + '\n' + p.lines.map((ln) => (ln.c ? transposeLine(ln.c, transposeSteps.value) + '\n' : '') + (ln.l || '')).join('\n')).join('\n\n')
+  try { await navigator.clipboard.writeText(text); showToast('Achord copy ki zo hi ✓') }
+  catch { showToast('Copy theih lo hi') }
+}
 async function copyLyrics() {
   if (!currentSong.value) return
   const s = currentSong.value

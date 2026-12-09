@@ -8,6 +8,7 @@
         <span v-if="song.key" class="badge">Key {{ song.key.split(' ')[0] }}</span>
         <span v-if="song.bpm" class="badge grey">{{ song.bpm }} BPM</span>
         <span v-if="song.lyrics" class="badge">La Thu ✓</span>
+        <span v-if="song.chords" class="badge">Achord ✓</span>
       </span>
     </button>
     <button class="fav" :class="{ on: isFav }" aria-label="Deih te ah koih in" type="button" @click.stop="$emit('toggle-fav', song.id)">♥</button>
