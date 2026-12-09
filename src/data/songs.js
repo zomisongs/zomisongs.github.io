@@ -47,23 +47,101 @@ var SONGS = [
     "lines": [
      {
       "c": "D G A D",
-      "l": "Leitung lungdam Topa hong pai"
+      "l": "Leitung lungdam Topa hong pai",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Leitung "
+       },
+       {
+        "ch": "G",
+        "tx": "lungdam "
+       },
+       {
+        "ch": "A",
+        "tx": "Topa "
+       },
+       {
+        "ch": "D",
+        "tx": "hong pai"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kumpi za ngah ding hi"
+      "l": "Kumpi za ngah ding hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kumpi "
+       },
+       {
+        "ch": "A",
+        "tx": "za ngah "
+       },
+       {
+        "ch": "D",
+        "tx": "ding hi"
+       }
+      ]
      },
      {
       "c": "G D G D",
-      "l": "Lungsim khempeuh bawlphatsak hi"
+      "l": "Lungsim khempeuh bawlphatsak hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Lungsim "
+       },
+       {
+        "ch": "D",
+        "tx": "khempeuh "
+       },
+       {
+        "ch": "G",
+        "tx": "bawlphatsak "
+       },
+       {
+        "ch": "D",
+        "tx": "hi"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Van leh lei lasak ngai, Van leh lei lasak ngai"
+      "l": "Van leh lei lasak ngai, Van leh lei lasak ngai",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Van leh lei lasak ngai, "
+       },
+       {
+        "ch": "A",
+        "tx": "Van leh lei lasak ngai"
+       }
+      ]
      },
      {
       "c": "G Em A D",
-      "l": "Van leh, van leh, lei la sak ngai"
+      "l": "Van leh, van leh, lei la sak ngai",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Van leh, "
+       },
+       {
+        "ch": "Em",
+        "tx": "van leh, "
+       },
+       {
+        "ch": "A",
+        "tx": "lei la "
+       },
+       {
+        "ch": "D",
+        "tx": "sak ngai"
+       }
+      ]
      }
     ]
    },
@@ -72,23 +150,101 @@ var SONGS = [
     "lines": [
      {
       "c": "D G A D",
-      "l": "Leitung nuam na'ng Zeisu maang hi"
+      "l": "Leitung nuam na'ng Zeisu maang hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Leitung "
+       },
+       {
+        "ch": "G",
+        "tx": "nuam na'ng "
+       },
+       {
+        "ch": "A",
+        "tx": "Zeisu "
+       },
+       {
+        "ch": "D",
+        "tx": "maang hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Mihing te'n lasa hen"
+      "l": "Mihing te'n lasa hen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Mihing "
+       },
+       {
+        "ch": "A",
+        "tx": "te'n "
+       },
+       {
+        "ch": "D",
+        "tx": "lasa hen"
+       }
+      ]
      },
      {
       "c": "G D G D",
-      "l": "Lo lai tui pi, suangpi mualpi'n"
+      "l": "Lo lai tui pi, suangpi mualpi'n",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Lo lai "
+       },
+       {
+        "ch": "D",
+        "tx": "tui pi, "
+       },
+       {
+        "ch": "G",
+        "tx": "suangpi "
+       },
+       {
+        "ch": "D",
+        "tx": "mualpi'n"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Kidem in ham uh hen, Kidem in ham uh hen"
+      "l": "Kidem in ham uh hen, Kidem in ham uh hen",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kidem in ham uh hen, "
+       },
+       {
+        "ch": "A",
+        "tx": "Kidem in ham uh hen"
+       }
+      ]
      },
      {
       "c": "G Em A D",
-      "l": "Kidem, kidem, in ham uh hen"
+      "l": "Kidem, kidem, in ham uh hen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kidem, "
+       },
+       {
+        "ch": "Em",
+        "tx": "kidem, "
+       },
+       {
+        "ch": "A",
+        "tx": "in ham "
+       },
+       {
+        "ch": "D",
+        "tx": "uh hen"
+       }
+      ]
      }
     ]
    },
@@ -97,27 +253,107 @@ var SONGS = [
     "lines": [
      {
       "c": "D G A D",
-      "l": "Nung ciang mawhna, a khan loh na'ng"
+      "l": "Nung ciang mawhna, a khan loh na'ng",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nung ciang "
+       },
+       {
+        "ch": "G",
+        "tx": "mawhna, "
+       },
+       {
+        "ch": "A",
+        "tx": "a khan "
+       },
+       {
+        "ch": "D",
+        "tx": "loh na'ng"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Ling in bawlsia lo ding"
+      "l": "Ling in bawlsia lo ding",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ling in "
+       },
+       {
+        "ch": "A",
+        "tx": "bawlsia "
+       },
+       {
+        "ch": "D",
+        "tx": "lo ding"
+       }
+      ]
      },
      {
       "c": "G D G D",
-      "l": "A pha lo na, a pha bel in"
+      "l": "A pha lo na, a pha bel in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A pha "
+       },
+       {
+        "ch": "D",
+        "tx": "lo na, "
+       },
+       {
+        "ch": "G",
+        "tx": "a pha "
+       },
+       {
+        "ch": "D",
+        "tx": "bel in"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Bawl pha ding hong pai ding"
+      "l": "Bawl pha ding hong pai ding",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Bawl pha ding hong pai ding"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Bawl pha ding hong pai ding"
+      "l": "Bawl pha ding hong pai ding",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Bawl pha ding hong pai ding"
+       }
+      ]
      },
      {
       "c": "G Em A D",
-      "l": "Bawl pha, bawl pha ding hong pai ding"
+      "l": "Bawl pha, bawl pha ding hong pai ding",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Bawl pha, "
+       },
+       {
+        "ch": "Em",
+        "tx": "bawl pha "
+       },
+       {
+        "ch": "A",
+        "tx": "ding hong "
+       },
+       {
+        "ch": "D",
+        "tx": "pai ding"
+       }
+      ]
      }
     ]
    },
@@ -126,23 +362,101 @@ var SONGS = [
     "lines": [
      {
       "c": "D G A D",
-      "l": "Hong hehpihna thupha bel in"
+      "l": "Hong hehpihna thupha bel in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "G",
+        "tx": "hehpihna "
+       },
+       {
+        "ch": "A",
+        "tx": "thupha "
+       },
+       {
+        "ch": "D",
+        "tx": "bel in"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Leitung hong uk ding hi"
+      "l": "Leitung hong uk ding hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Leitung "
+       },
+       {
+        "ch": "A",
+        "tx": "hong uk "
+       },
+       {
+        "ch": "D",
+        "tx": "ding hi"
+       }
+      ]
      },
      {
       "c": "G D G D",
-      "l": "A minthang siang-tho hong itna"
+      "l": "A minthang siang-tho hong itna",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A "
+       },
+       {
+        "ch": "D",
+        "tx": "minthang "
+       },
+       {
+        "ch": "G",
+        "tx": "siang-tho hong "
+       },
+       {
+        "ch": "D",
+        "tx": "itna"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Mi khempeuh theisak hi, Mi khempeuh theisak hi"
+      "l": "Mi khempeuh theisak hi, Mi khempeuh theisak hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Mi khempeuh theisak hi, "
+       },
+       {
+        "ch": "A",
+        "tx": "Mi khempeuh theisak hi"
+       }
+      ]
      },
      {
       "c": "G Em A D",
-      "l": "Mi khem, Mi khem, peuh theisak hi"
+      "l": "Mi khem, Mi khem, peuh theisak hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Mi khem, "
+       },
+       {
+        "ch": "Em",
+        "tx": "Mi khem, "
+       },
+       {
+        "ch": "A",
+        "tx": "peuh "
+       },
+       {
+        "ch": "D",
+        "tx": "theisak hi"
+       }
+      ]
      }
     ]
    }
@@ -197,31 +511,97 @@ var SONGS = [
     "lines": [
      {
       "c": "G C",
-      "l": "Pasian Tapa'n van inn nuam"
+      "l": "Pasian Tapa'n van inn nuam",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Pasian "
+       },
+       {
+        "ch": "C",
+        "tx": "Tapa'n van inn nuam"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Nusia'n lei mi hong suak"
+      "l": "Nusia'n lei mi hong suak",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nusia'n lei mi hong suak"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Suah nang inn omlo"
+      "l": "Suah nang inn omlo",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Suah nang inn omlo"
+       }
+      ]
      },
      {
       "c": "Am D",
-      "l": "Zin buk khat nangawn awng nawn lo"
+      "l": "Zin buk khat nangawn awng nawn lo",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Zin buk khat "
+       },
+       {
+        "ch": "D",
+        "tx": "nangawn awng nawn lo"
+       }
+      ]
      },
      {
       "c": "G C",
-      "l": "Leitung mite gum ding Pa"
+      "l": "Leitung mite gum ding Pa",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Leitung "
+       },
+       {
+        "ch": "C",
+        "tx": "mite gum ding Pa"
+       }
+      ]
      },
      {
       "c": "G D/F# Em",
-      "l": "Bawng an kuang sung hong ki sial"
+      "l": "Bawng an kuang sung hong ki sial",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Bawng an "
+       },
+       {
+        "ch": "D/F#",
+        "tx": "kuang sung "
+       },
+       {
+        "ch": "Em",
+        "tx": "hong ki sial"
+       }
+      ]
      },
      {
       "c": "Am D",
-      "l": "Ki niamkhiatna tak tawh hong pai zo hi"
+      "l": "Ki niamkhiatna tak tawh hong pai zo hi",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Ki niamkhiatna tak "
+       },
+       {
+        "ch": "D",
+        "tx": "tawh hong pai zo hi"
+       }
+      ]
      }
     ]
    },
@@ -230,31 +610,97 @@ var SONGS = [
     "lines": [
      {
       "c": "G C",
-      "l": "Minthanna puanpi suah in"
+      "l": "Minthanna puanpi suah in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Minthanna "
+       },
+       {
+        "ch": "C",
+        "tx": "puanpi suah in"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Leitung hon ding hong tuak"
+      "l": "Leitung hon ding hong tuak",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Leitung hon ding hong tuak"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Hauhna, vangliatna"
+      "l": "Hauhna, vangliatna",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hauhna, vangliatna"
+       }
+      ]
      },
      {
       "c": "Am D",
-      "l": "Nopsakna te'n zong khaam zo lo"
+      "l": "Nopsakna te'n zong khaam zo lo",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Nopsakna te'n "
+       },
+       {
+        "ch": "D",
+        "tx": "zong khaam zo lo"
+       }
+      ]
      },
      {
       "c": "G C",
-      "l": "Mawhna khat zong neilo Pa"
+      "l": "Mawhna khat zong neilo Pa",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Mawhna khat "
+       },
+       {
+        "ch": "C",
+        "tx": "zong neilo Pa"
+       }
+      ]
      },
      {
       "c": "B Em",
-      "l": "Hong it luat man in ah"
+      "l": "Hong it luat man in ah",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Hong it luat "
+       },
+       {
+        "ch": "Em",
+        "tx": "man in ah"
+       }
+      ]
      },
      {
       "c": "C D G",
-      "l": "Nuntakna pia ding hong pai zo hi"
+      "l": "Nuntakna pia ding hong pai zo hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nuntakna "
+       },
+       {
+        "ch": "D",
+        "tx": "pia ding hong "
+       },
+       {
+        "ch": "G",
+        "tx": "pai zo hi"
+       }
+      ]
      }
     ]
    },
@@ -263,19 +709,91 @@ var SONGS = [
     "lines": [
      {
       "c": "G D Em Bm",
-      "l": "Ama min in Zeisu hi, Pasian' Tapa neihsun"
+      "l": "Ama min in Zeisu hi, Pasian' Tapa neihsun",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ama min "
+       },
+       {
+        "ch": "D",
+        "tx": "in Zeisu "
+       },
+       {
+        "ch": "Em",
+        "tx": "hi, Pasian' "
+       },
+       {
+        "ch": "Bm",
+        "tx": "Tapa neihsun"
+       }
+      ]
      },
      {
       "c": "C A D",
-      "l": "A mite mawhna sung pan gumkhia Pa hi"
+      "l": "A mite mawhna sung pan gumkhia Pa hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A mite "
+       },
+       {
+        "ch": "A",
+        "tx": "mawhna sung pan "
+       },
+       {
+        "ch": "D",
+        "tx": "gumkhia Pa hi"
+       }
+      ]
      },
      {
       "c": "G D B Em",
-      "l": "Ama'n hong nusia ngei lo, Emmanuel hi"
+      "l": "Ama'n hong nusia ngei lo, Emmanuel hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ama'n "
+       },
+       {
+        "ch": "D",
+        "tx": "hong nusia "
+       },
+       {
+        "ch": "B",
+        "tx": "ngei lo, "
+       },
+       {
+        "ch": "Em",
+        "tx": "Emmanuel hi"
+       }
+      ]
      },
      {
       "c": "C D G C D",
-      "l": "Eite tawh Pasian hong om khawm hi"
+      "l": "Eite tawh Pasian hong om khawm hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Eite "
+       },
+       {
+        "ch": "D",
+        "tx": "tawh "
+       },
+       {
+        "ch": "G",
+        "tx": "Pasian "
+       },
+       {
+        "ch": "C",
+        "tx": "hong om "
+       },
+       {
+        "ch": "D",
+        "tx": "khawm hi"
+       }
+      ]
      }
     ]
    },
@@ -297,19 +815,59 @@ var SONGS = [
     "lines": [
      {
       "c": "Am Em",
-      "l": "Khuamial sungah khua hong vak zo"
+      "l": "Khuamial sungah khua hong vak zo",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Khuamial sungah "
+       },
+       {
+        "ch": "Em",
+        "tx": "khua hong vak zo"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Gumpa hang in, tu'n khua mu zo"
+      "l": "Gumpa hang in, tu'n khua mu zo",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Gumpa hang in, "
+       },
+       {
+        "ch": "D",
+        "tx": "tu'n khua mu zo"
+       }
+      ]
      },
      {
       "c": "Am Em",
-      "l": "Hencipna pan hong khah khia zo"
+      "l": "Hencipna pan hong khah khia zo",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Hencipna pan "
+       },
+       {
+        "ch": "Em",
+        "tx": "hong khah khia zo"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Gumpa hang in, tu'n suakta zo"
+      "l": "Gumpa hang in, tu'n suakta zo",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Gumpa hang in, "
+       },
+       {
+        "ch": "D",
+        "tx": "tu'n suakta zo"
+       }
+      ]
      }
     ]
    },
@@ -318,11 +876,43 @@ var SONGS = [
     "lines": [
      {
       "c": "G D B Em",
-      "l": "Ama'n hong nusia ngei lo, Emmanuel hi"
+      "l": "Ama'n hong nusia ngei lo, Emmanuel hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ama'n "
+       },
+       {
+        "ch": "D",
+        "tx": "hong nusia "
+       },
+       {
+        "ch": "B",
+        "tx": "ngei lo, "
+       },
+       {
+        "ch": "Em",
+        "tx": "Emmanuel hi"
+       }
+      ]
      },
      {
       "c": "C D G",
-      "l": "Eite tawh Pasian hong om khawm hi"
+      "l": "Eite tawh Pasian hong om khawm hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Eite tawh "
+       },
+       {
+        "ch": "D",
+        "tx": "Pasian hong "
+       },
+       {
+        "ch": "G",
+        "tx": "om khawm hi"
+       }
+      ]
      }
     ]
    }
@@ -377,19 +967,43 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Vantung mite lasakna"
+      "l": "Vantung mite lasakna",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Vantung mite lasakna"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Zang leitung ah kiza hi"
+      "l": "Zang leitung ah kiza hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Zang leitung ah kiza hi"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Mual sang te'n zong sang sawn a"
+      "l": "Mual sang te'n zong sang sawn a",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Mual sang te'n zong sang sawn a"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Lungdamna la ki thawn hi"
+      "l": "Lungdamna la ki thawn hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Lungdamna la ki thawn hi"
+       }
+      ]
      }
     ]
    },
@@ -398,19 +1012,75 @@ var SONGS = [
     "lines": [
      {
       "c": "G Am G D",
-      "l": "Thang……………………ta hen"
+      "l": "Thang……………………ta hen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Thang"
+       },
+       {
+        "ch": "Am",
+        "tx": "…………"
+       },
+       {
+        "ch": "G",
+        "tx": "…………ta "
+       },
+       {
+        "ch": "D",
+        "tx": "hen"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Pasian min thang ta hen"
+      "l": "Pasian min thang ta hen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Pasian min "
+       },
+       {
+        "ch": "D",
+        "tx": "thang ta hen"
+       }
+      ]
      },
      {
       "c": "G Am G D",
-      "l": "Thang……………..…….ta hen"
+      "l": "Thang……………..…….ta hen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Thang"
+       },
+       {
+        "ch": "Am",
+        "tx": "……………"
+       },
+       {
+        "ch": "G",
+        "tx": "..……"
+       },
+       {
+        "ch": "D",
+        "tx": ".ta hen"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Van a sang bel Pasian"
+      "l": "Van a sang bel Pasian",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Van a sang "
+       },
+       {
+        "ch": "D",
+        "tx": "bel Pasian"
+       }
+      ]
      }
     ]
    },
@@ -428,19 +1098,43 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Tuucingte no lungdamna"
+      "l": "Tuucingte no lungdamna",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Tuucingte no lungdamna"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Nuamna late bang thu hiam"
+      "l": "Nuamna late bang thu hiam",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nuamna late bang thu hiam"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Vantung la ngaih no sakna"
+      "l": "Vantung la ngaih no sakna",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Vantung la ngaih no sakna"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Lungdamna thu bang hang hiam"
+      "l": "Lungdamna thu bang hang hiam",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Lungdamna thu bang hang hiam"
+       }
+      ]
      }
     ]
    },
@@ -449,19 +1143,43 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Betlen khua ah hong pai in"
+      "l": "Betlen khua ah hong pai in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Betlen khua ah hong pai in"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Note'n zong hong en ve un"
+      "l": "Note'n zong hong en ve un",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Note'n zong hong en ve un"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Khazih Kumpi khukdin in"
+      "l": "Khazih Kumpi khukdin in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Khazih Kumpi khukdin in"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Note'n zong hong phat pih un"
+      "l": "Note'n zong hong phat pih un",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Note'n zong hong phat pih un"
+       }
+      ]
      }
     ]
    },
@@ -470,19 +1188,75 @@ var SONGS = [
     "lines": [
      {
       "c": "G Am G D",
-      "l": "Thang……………………ta hen"
+      "l": "Thang……………………ta hen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Thang"
+       },
+       {
+        "ch": "Am",
+        "tx": "…………"
+       },
+       {
+        "ch": "G",
+        "tx": "…………ta "
+       },
+       {
+        "ch": "D",
+        "tx": "hen"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Pasian min thang ta hen"
+      "l": "Pasian min thang ta hen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Pasian min "
+       },
+       {
+        "ch": "D",
+        "tx": "thang ta hen"
+       }
+      ]
      },
      {
       "c": "G Am G D",
-      "l": "Thang……………..…….ta hen"
+      "l": "Thang……………..…….ta hen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Thang"
+       },
+       {
+        "ch": "Am",
+        "tx": "……………"
+       },
+       {
+        "ch": "G",
+        "tx": "..……"
+       },
+       {
+        "ch": "D",
+        "tx": ".ta hen"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Van a sang bel Pasian"
+      "l": "Van a sang bel Pasian",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Van a sang "
+       },
+       {
+        "ch": "D",
+        "tx": "bel Pasian"
+       }
+      ]
      }
     ]
    },
@@ -546,19 +1320,75 @@ var SONGS = [
     "lines": [
      {
       "c": "F A# F",
-      "l": "Zeisu in van ah tokhom nusia a"
+      "l": "Zeisu in van ah tokhom nusia a",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Zeisu in "
+       },
+       {
+        "ch": "A#",
+        "tx": "van ah "
+       },
+       {
+        "ch": "F",
+        "tx": "tokhom nusia a"
+       }
+      ]
      },
      {
       "c": "A# F C",
-      "l": "Mi a ding leitung hong pai zo"
+      "l": "Mi a ding leitung hong pai zo",
+      "segs": [
+       {
+        "ch": "A#",
+        "tx": "Mi a "
+       },
+       {
+        "ch": "F",
+        "tx": "ding leitung "
+       },
+       {
+        "ch": "C",
+        "tx": "hong pai zo"
+       }
+      ]
      },
      {
       "c": "F A# F",
-      "l": "A hong suak ding in Betlen khuasung ah"
+      "l": "A hong suak ding in Betlen khuasung ah",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A hong suak "
+       },
+       {
+        "ch": "A#",
+        "tx": "ding in "
+       },
+       {
+        "ch": "F",
+        "tx": "Betlen khuasung ah"
+       }
+      ]
      },
      {
       "c": "F C F",
-      "l": "A hong suahna ding inn om lo"
+      "l": "A hong suahna ding inn om lo",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A hong "
+       },
+       {
+        "ch": "C",
+        "tx": "suahna ding "
+       },
+       {
+        "ch": "F",
+        "tx": "inn om lo"
+       }
+      ]
      }
     ]
    },
@@ -567,19 +1397,75 @@ var SONGS = [
     "lines": [
      {
       "c": "F A# F",
-      "l": "Zeisu in a hong kumsuk laitak in"
+      "l": "Zeisu in a hong kumsuk laitak in",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Zeisu in "
+       },
+       {
+        "ch": "A#",
+        "tx": "a hong "
+       },
+       {
+        "ch": "F",
+        "tx": "kumsuk laitak in"
+       }
+      ]
      },
      {
       "c": "A# F C",
-      "l": "Vantung miten pengkul tum hi"
+      "l": "Vantung miten pengkul tum hi",
+      "segs": [
+       {
+        "ch": "A#",
+        "tx": "Vantung "
+       },
+       {
+        "ch": "F",
+        "tx": "miten "
+       },
+       {
+        "ch": "C",
+        "tx": "pengkul tum hi"
+       }
+      ]
      },
      {
       "c": "F A# F",
-      "l": "Hih hang gina lo bek tawh hong suak a"
+      "l": "Hih hang gina lo bek tawh hong suak a",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Hih hang "
+       },
+       {
+        "ch": "A#",
+        "tx": "gina lo bek "
+       },
+       {
+        "ch": "F",
+        "tx": "tawh hong suak a"
+       }
+      ]
      },
      {
       "c": "F C F",
-      "l": "Leitung hong kiniam sak ta hi"
+      "l": "Leitung hong kiniam sak ta hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Leitung "
+       },
+       {
+        "ch": "C",
+        "tx": "hong kiniam "
+       },
+       {
+        "ch": "F",
+        "tx": "sak ta hi"
+       }
+      ]
      }
     ]
    },
@@ -588,19 +1474,75 @@ var SONGS = [
     "lines": [
      {
       "c": "F A# F",
-      "l": "Ngia in zong kua nei a, vasa in zong"
+      "l": "Ngia in zong kua nei a, vasa in zong",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Ngia in zong "
+       },
+       {
+        "ch": "A#",
+        "tx": "kua nei a, "
+       },
+       {
+        "ch": "F",
+        "tx": "vasa in zong"
+       }
+      ]
      },
      {
       "c": "A# F C",
-      "l": "Sing dawn ah bu a nei uh hi"
+      "l": "Sing dawn ah bu a nei uh hi",
+      "segs": [
+       {
+        "ch": "A#",
+        "tx": "Sing dawn "
+       },
+       {
+        "ch": "F",
+        "tx": "ah bu a "
+       },
+       {
+        "ch": "C",
+        "tx": "nei uh hi"
+       }
+      ]
      },
      {
       "c": "F A# F",
-      "l": "Hih hang Galilee gam Zeisu om lai"
+      "l": "Hih hang Galilee gam Zeisu om lai",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Hih hang "
+       },
+       {
+        "ch": "A#",
+        "tx": "Galilee gam "
+       },
+       {
+        "ch": "F",
+        "tx": "Zeisu om lai"
+       }
+      ]
      },
      {
       "c": "F C F",
-      "l": "A lupna leitung bek a hi"
+      "l": "A lupna leitung bek a hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A "
+       },
+       {
+        "ch": "C",
+        "tx": "lupna leitung "
+       },
+       {
+        "ch": "F",
+        "tx": "bek a hi"
+       }
+      ]
      }
     ]
    },
@@ -609,19 +1551,75 @@ var SONGS = [
     "lines": [
      {
       "c": "F A# F",
-      "l": "Zeisu in zawhna tawh hong paisuk ciang"
+      "l": "Zeisu in zawhna tawh hong paisuk ciang",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Zeisu in "
+       },
+       {
+        "ch": "A#",
+        "tx": "zawhna tawh "
+       },
+       {
+        "ch": "F",
+        "tx": "hong paisuk ciang"
+       }
+      ]
      },
      {
       "c": "A# F C",
-      "l": "Pengkul aw tawh hong pai ding hi"
+      "l": "Pengkul aw tawh hong pai ding hi",
+      "segs": [
+       {
+        "ch": "A#",
+        "tx": "Pengkul "
+       },
+       {
+        "ch": "F",
+        "tx": "aw tawh hong "
+       },
+       {
+        "ch": "C",
+        "tx": "pai ding hi"
+       }
+      ]
      },
      {
       "c": "F A# F",
-      "l": "Amah'n a aw tawh keimah hong sam ding"
+      "l": "Amah'n a aw tawh keimah hong sam ding",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Amah'n a "
+       },
+       {
+        "ch": "A#",
+        "tx": "aw tawh "
+       },
+       {
+        "ch": "F",
+        "tx": "keimah hong sam ding"
+       }
+      ]
      },
      {
       "c": "F C F",
-      "l": "'Ka kiang om in' hong ci ding hi"
+      "l": "'Ka kiang om in' hong ci ding hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "'Ka kiang "
+       },
+       {
+        "ch": "C",
+        "tx": "om in' hong "
+       },
+       {
+        "ch": "F",
+        "tx": "ci ding hi"
+       }
+      ]
      }
     ]
    },
@@ -630,19 +1628,59 @@ var SONGS = [
     "lines": [
      {
       "c": "F A#",
-      "l": "Keima lungsim sung hong om in"
+      "l": "Keima lungsim sung hong om in",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Keima lungsim "
+       },
+       {
+        "ch": "A#",
+        "tx": "sung hong om in"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Nang a ding omna a om hi"
+      "l": "Nang a ding omna a om hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nang a ding "
+       },
+       {
+        "ch": "C",
+        "tx": "omna a om hi"
+       }
+      ]
      },
      {
       "c": "F A#",
-      "l": "Keima lungsim sung hong om ta in"
+      "l": "Keima lungsim sung hong om ta in",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Keima lungsim "
+       },
+       {
+        "ch": "A#",
+        "tx": "sung hong om ta in"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Nang a ding omna a om hi"
+      "l": "Nang a ding omna a om hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nang a ding "
+       },
+       {
+        "ch": "C",
+        "tx": "omna a om hi"
+       }
+      ]
      }
     ]
    },
@@ -711,27 +1749,87 @@ var SONGS = [
     "lines": [
      {
       "c": "C",
-      "l": "Thupha nong piak zah in"
+      "l": "Thupha nong piak zah in",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Thupha nong piak zah in"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Lungdam hong ko zo keng"
+      "l": "Lungdam hong ko zo keng",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Lungdam hong "
+       },
+       {
+        "ch": "C",
+        "tx": "ko zo keng"
+       }
+      ]
      },
      {
       "c": "G F C",
-      "l": "Kam in cin lo, khitui mal bek hi"
+      "l": "Kam in cin lo, khitui mal bek hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kam in cin "
+       },
+       {
+        "ch": "F",
+        "tx": "lo, khitui "
+       },
+       {
+        "ch": "C",
+        "tx": "mal bek hi"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Ka hih theihna zah in"
+      "l": "Ka hih theihna zah in",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ka hih theihna zah in"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Lungdam hong ko ning maw"
+      "l": "Lungdam hong ko ning maw",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Lungdam hong "
+       },
+       {
+        "ch": "C",
+        "tx": "ko ning maw"
+       }
+      ]
      },
      {
       "c": "G F C",
-      "l": "Hong sang in ka lungsim tawng pan hi"
+      "l": "Hong sang in ka lungsim tawng pan hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hong sang in "
+       },
+       {
+        "ch": "F",
+        "tx": "ka lungsim "
+       },
+       {
+        "ch": "C",
+        "tx": "tawng pan hi"
+       }
+      ]
      }
     ]
    },
@@ -740,27 +1838,87 @@ var SONGS = [
     "lines": [
      {
       "c": "C",
-      "l": "A sanna lam nong pi"
+      "l": "A sanna lam nong pi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A sanna lam nong pi"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Ki lawm lo zah dong in"
+      "l": "Ki lawm lo zah dong in",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Ki lawm lo "
+       },
+       {
+        "ch": "C",
+        "tx": "zah dong in"
+       }
+      ]
      },
      {
       "c": "G F C",
-      "l": "Nong hehpihna lo a dang hi kei"
+      "l": "Nong hehpihna lo a dang hi kei",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nong "
+       },
+       {
+        "ch": "F",
+        "tx": "hehpihna lo a "
+       },
+       {
+        "ch": "C",
+        "tx": "dang hi kei"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Hi zah a hoih Pasian"
+      "l": "Hi zah a hoih Pasian",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Hi zah a hoih Pasian"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Kong neih man nuam lua ing"
+      "l": "Kong neih man nuam lua ing",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Kong neih man "
+       },
+       {
+        "ch": "C",
+        "tx": "nuam lua ing"
+       }
+      ]
      },
      {
       "c": "G F C",
-      "l": "Nang sung ka lungdamna'n ka hatna hi"
+      "l": "Nang sung ka lungdamna'n ka hatna hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nang sung ka "
+       },
+       {
+        "ch": "F",
+        "tx": "lungdamna'n "
+       },
+       {
+        "ch": "C",
+        "tx": "ka hatna hi"
+       }
+      ]
      }
     ]
    },
@@ -769,35 +1927,119 @@ var SONGS = [
     "lines": [
      {
       "c": "C F C",
-      "l": "Lungdam koh ding simloh"
+      "l": "Lungdam koh ding simloh",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Lungdam "
+       },
+       {
+        "ch": "F",
+        "tx": "koh ding "
+       },
+       {
+        "ch": "C",
+        "tx": "simloh"
+       }
+      ]
      },
      {
       "c": "G Am",
-      "l": "Leibat dang nei keng"
+      "l": "Leibat dang nei keng",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Leibat "
+       },
+       {
+        "ch": "Am",
+        "tx": "dang nei keng"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Topa lungdam koh ding"
+      "l": "Topa lungdam koh ding",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Topa "
+       },
+       {
+        "ch": "C",
+        "tx": "lungdam koh ding"
+       }
+      ]
      },
      {
       "c": "Dm G",
-      "l": "Nisim nong pia hi"
+      "l": "Nisim nong pia hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Nisim "
+       },
+       {
+        "ch": "G",
+        "tx": "nong pia hi"
+       }
+      ]
      },
      {
       "c": "C F",
-      "l": "Nong it, nong hehpihna"
+      "l": "Nong it, nong hehpihna",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nong it, nong "
+       },
+       {
+        "ch": "F",
+        "tx": "hehpihna"
+       }
+      ]
      },
      {
       "c": "G Am",
-      "l": "Kei a ding ki cing lua"
+      "l": "Kei a ding ki cing lua",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kei a ding "
+       },
+       {
+        "ch": "Am",
+        "tx": "ki cing lua"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Na hoihna te simsim in"
+      "l": "Na hoihna te simsim in",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Na hoihna "
+       },
+       {
+        "ch": "C",
+        "tx": "te simsim in"
+       }
+      ]
      },
      {
       "c": "G C",
-      "l": "Lungdam hong koko ning"
+      "l": "Lungdam hong koko ning",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Lungdam hong "
+       },
+       {
+        "ch": "C",
+        "tx": "koko ning"
+       }
+      ]
      }
     ]
    },
@@ -824,19 +2066,59 @@ var SONGS = [
     "lines": [
      {
       "c": "C Am",
-      "l": "Lungdam ing Topa"
+      "l": "Lungdam ing Topa",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Lungdam "
+       },
+       {
+        "ch": "Am",
+        "tx": "ing Topa"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Nang tung lungdam ing"
+      "l": "Nang tung lungdam ing",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nang tung "
+       },
+       {
+        "ch": "C",
+        "tx": "lungdam ing"
+       }
+      ]
      },
      {
       "c": "C Am",
-      "l": "Lungkim ing Topa"
+      "l": "Lungkim ing Topa",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Lungkim "
+       },
+       {
+        "ch": "Am",
+        "tx": "ing Topa"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Nang sung lungkim ing"
+      "l": "Nang sung lungkim ing",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nang sung "
+       },
+       {
+        "ch": "C",
+        "tx": "lungkim ing"
+       }
+      ]
      }
     ]
    },
@@ -845,11 +2127,31 @@ var SONGS = [
     "lines": [
      {
       "c": "F C",
-      "l": "Na hoihna te simsim in"
+      "l": "Na hoihna te simsim in",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Na hoihna "
+       },
+       {
+        "ch": "C",
+        "tx": "te simsim in"
+       }
+      ]
      },
      {
       "c": "G C",
-      "l": "Lungdam hong koko ning"
+      "l": "Lungdam hong koko ning",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Lungdam hong "
+       },
+       {
+        "ch": "C",
+        "tx": "koko ning"
+       }
+      ]
      }
     ]
    }
@@ -900,23 +2202,81 @@ var SONGS = [
     "lines": [
      {
       "c": "E B",
-      "l": "Hong pai un thu um teng"
+      "l": "Hong pai un thu um teng",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Hong pai un "
+       },
+       {
+        "ch": "B",
+        "tx": "thu um teng"
+       }
+      ]
      },
      {
       "c": "E B",
-      "l": "Lungdam in kipak… in"
+      "l": "Lungdam in kipak… in",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Lungdam in "
+       },
+       {
+        "ch": "B",
+        "tx": "kipak… in"
+       }
+      ]
      },
      {
       "c": "C#m B F#sus B",
-      "l": "Hong pai un va en… ni, Betlen… khua sung ah"
+      "l": "Hong pai un va en… ni, Betlen… khua sung ah",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Hong pai "
+       },
+       {
+        "ch": "B",
+        "tx": "un va en… "
+       },
+       {
+        "ch": "F#sus",
+        "tx": "ni, Betlen… "
+       },
+       {
+        "ch": "B",
+        "tx": "khua sung ah"
+       }
+      ]
      },
      {
       "c": "E A E",
-      "l": "Vantung Kumpipa"
+      "l": "Vantung Kumpipa",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Vantung "
+       },
+       {
+        "ch": "A E",
+        "tx": "Kumpipa"
+       }
+      ]
      },
      {
       "c": "C#m B",
-      "l": "Bawngkuang sung hong suak ci"
+      "l": "Bawngkuang sung hong suak ci",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Bawngkuang sung "
+       },
+       {
+        "ch": "B",
+        "tx": "hong suak ci"
+       }
+      ]
      }
     ]
    },
@@ -925,23 +2285,85 @@ var SONGS = [
     "lines": [
      {
       "c": "E B",
-      "l": "Sa un kipahna la"
+      "l": "Sa un kipahna la",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Sa un "
+       },
+       {
+        "ch": "B",
+        "tx": "kipahna la"
+       }
+      ]
      },
      {
       "c": "E B",
-      "l": "Vantung mi honte… aw"
+      "l": "Vantung mi honte… aw",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Vantung mi "
+       },
+       {
+        "ch": "B",
+        "tx": "honte… aw"
+       }
+      ]
      },
      {
       "c": "C#m B F#sus B",
-      "l": "Vantung a sang bel . . .na khempeuh…thawnsak un"
+      "l": "Vantung a sang bel . . .na khempeuh…thawnsak un",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Vantung a "
+       },
+       {
+        "ch": "B",
+        "tx": "sang bel . "
+       },
+       {
+        "ch": "F#sus",
+        "tx": ". .na "
+       },
+       {
+        "ch": "B",
+        "tx": "khempeuh…thawnsak un"
+       }
+      ]
      },
      {
       "c": "E A E",
-      "l": "Van sang belna ah"
+      "l": "Van sang belna ah",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Van "
+       },
+       {
+        "ch": "A",
+        "tx": "sang "
+       },
+       {
+        "ch": "E",
+        "tx": "belna ah"
+       }
+      ]
      },
      {
       "c": "C#m B",
-      "l": "Pasian minthang ta hen"
+      "l": "Pasian minthang ta hen",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Pasian "
+       },
+       {
+        "ch": "B",
+        "tx": "minthang ta hen"
+       }
+      ]
      }
     ]
    },
@@ -950,23 +2372,85 @@ var SONGS = [
     "lines": [
      {
       "c": "E B",
-      "l": "Hi hi hong hon ding Pa"
+      "l": "Hi hi hong hon ding Pa",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Hi hi hong "
+       },
+       {
+        "ch": "B",
+        "tx": "hon ding Pa"
+       }
+      ]
      },
      {
       "c": "E B",
-      "l": "Tuni'n kong dawn uh… hi"
+      "l": "Tuni'n kong dawn uh… hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Tuni'n kong "
+       },
+       {
+        "ch": "B",
+        "tx": "dawn uh… hi"
+       }
+      ]
      },
      {
       "c": "C#m B F#sus B",
-      "l": "Zeisu Topa na… min thang tawn… tung ta hen"
+      "l": "Zeisu Topa na… min thang tawn… tung ta hen",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Zeisu "
+       },
+       {
+        "ch": "B",
+        "tx": "Topa na… "
+       },
+       {
+        "ch": "F#sus",
+        "tx": "min thang tawn… "
+       },
+       {
+        "ch": "B",
+        "tx": "tung ta hen"
+       }
+      ]
      },
      {
       "c": "E A E",
-      "l": "Pa Pasian deih thu"
+      "l": "Pa Pasian deih thu",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Pa "
+       },
+       {
+        "ch": "A",
+        "tx": "Pasian "
+       },
+       {
+        "ch": "E",
+        "tx": "deih thu"
+       }
+      ]
      },
      {
       "c": "C#m B",
-      "l": "Mi bang in hong piang ta"
+      "l": "Mi bang in hong piang ta",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Mi bang in "
+       },
+       {
+        "ch": "B",
+        "tx": "hong piang ta"
+       }
+      ]
      }
     ]
    },
@@ -975,19 +2459,55 @@ var SONGS = [
     "lines": [
      {
       "c": "E",
-      "l": "Va bia ni hong paita un"
+      "l": "Va bia ni hong paita un",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Va bia ni hong paita un"
+       }
+      ]
      },
      {
       "c": "E B",
-      "l": "Va bia ni hong paita un"
+      "l": "Va bia ni hong paita un",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Va bia ni "
+       },
+       {
+        "ch": "B",
+        "tx": "hong paita un"
+       }
+      ]
      },
      {
       "c": "A B",
-      "l": "Hong pai un va bia ni"
+      "l": "Hong pai un va bia ni",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Hong pai un "
+       },
+       {
+        "ch": "B",
+        "tx": "va bia ni"
+       }
+      ]
      },
      {
       "c": "B E",
-      "l": "Khazih… . Topa"
+      "l": "Khazih… . Topa",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Khazih… "
+       },
+       {
+        "ch": "E",
+        "tx": ". Topa"
+       }
+      ]
      }
     ]
    },
@@ -996,11 +2516,31 @@ var SONGS = [
     "lines": [
      {
       "c": "A B",
-      "l": "Hong pai un va bia ni"
+      "l": "Hong pai un va bia ni",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Hong pai un "
+       },
+       {
+        "ch": "B",
+        "tx": "va bia ni"
+       }
+      ]
      },
      {
       "c": "B E",
-      "l": "Khazih… . Topa"
+      "l": "Khazih… . Topa",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Khazih… "
+       },
+       {
+        "ch": "E",
+        "tx": ". Topa"
+       }
+      ]
      }
     ]
    }
@@ -1055,19 +2595,67 @@ var SONGS = [
     "lines": [
      {
       "c": "E B",
-      "l": "Pasian hehpihna bei ngei lo"
+      "l": "Pasian hehpihna bei ngei lo",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Pasian "
+       },
+       {
+        "ch": "B",
+        "tx": "hehpihna bei ngei lo"
+       }
+      ]
      },
      {
       "c": "C#m B A",
-      "l": "Hong itna zong ki khel ngei lo"
+      "l": "Hong itna zong ki khel ngei lo",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Hong "
+       },
+       {
+        "ch": "B",
+        "tx": "itna zong ki "
+       },
+       {
+        "ch": "A",
+        "tx": "khel ngei lo"
+       }
+      ]
      },
      {
       "c": "E B",
-      "l": "Zing ni hong suak pelmawh bang'n"
+      "l": "Zing ni hong suak pelmawh bang'n",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Zing ni hong "
+       },
+       {
+        "ch": "B",
+        "tx": "suak pelmawh bang'n"
+       }
+      ]
      },
      {
       "c": "F#m E/G# A",
-      "l": "Tatsat lo ki zom paisuak hi"
+      "l": "Tatsat lo ki zom paisuak hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Tatsat "
+       },
+       {
+        "ch": "E/G#",
+        "tx": "lo ki zom "
+       },
+       {
+        "ch": "A",
+        "tx": "paisuak hi"
+       }
+      ]
      }
     ]
    },
@@ -1076,19 +2664,67 @@ var SONGS = [
     "lines": [
      {
       "c": "E B",
-      "l": "Ka nunna ka leh et kik ciang'n"
+      "l": "Ka nunna ka leh et kik ciang'n",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka nunna ka "
+       },
+       {
+        "ch": "B",
+        "tx": "leh et kik ciang'n"
+       }
+      ]
      },
      {
       "c": "C#m B A",
-      "l": "Na khutma vive mu kik ing"
+      "l": "Na khutma vive mu kik ing",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Na "
+       },
+       {
+        "ch": "B",
+        "tx": "khutma vive "
+       },
+       {
+        "ch": "A",
+        "tx": "mu kik ing"
+       }
+      ]
      },
      {
       "c": "E B",
-      "l": "Ka mailam hunte khempeuh"
+      "l": "Ka mailam hunte khempeuh",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka mailam "
+       },
+       {
+        "ch": "B",
+        "tx": "hunte khempeuh"
+       }
+      ]
      },
      {
       "c": "F#m E/G# A",
-      "l": "Na khut sung a vekpi'n om hi"
+      "l": "Na khut sung a vekpi'n om hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Na khut "
+       },
+       {
+        "ch": "E/G#",
+        "tx": "sung a "
+       },
+       {
+        "ch": "A",
+        "tx": "vekpi'n om hi"
+       }
+      ]
      }
     ]
    },
@@ -1097,19 +2733,55 @@ var SONGS = [
     "lines": [
      {
       "c": "F#m C#m",
-      "l": "Nong cing, nong kem khial ngei kei hi"
+      "l": "Nong cing, nong kem khial ngei kei hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Nong cing, nong kem "
+       },
+       {
+        "ch": "C#m",
+        "tx": "khial ngei kei hi"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Na thuman tawntung hi"
+      "l": "Na thuman tawntung hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Na thuman "
+       },
+       {
+        "ch": "E",
+        "tx": "tawntung hi"
+       }
+      ]
      },
      {
       "c": "D C#m",
-      "l": "Nisim nong piak thupha te"
+      "l": "Nisim nong piak thupha te",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nisim nong "
+       },
+       {
+        "ch": "C#m",
+        "tx": "piak thupha te"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Ki lawm lo zah dong'n lian lua e"
+      "l": "Ki lawm lo zah dong'n lian lua e",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Ki lawm lo zah dong'n lian lua e"
+       }
+      ]
      }
     ]
    },
@@ -1118,35 +2790,115 @@ var SONGS = [
     "lines": [
      {
       "c": "E",
-      "l": "Lungdam koh ding simloh"
+      "l": "Lungdam koh ding simloh",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Lungdam koh ding simloh"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Ke'n leiba dang nei keng"
+      "l": "Ke'n leiba dang nei keng",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Ke'n leiba dang nei keng"
+       }
+      ]
      },
      {
       "c": "C#m B A",
-      "l": "Sim zawh ding hi lo, kei tung nong hoihna te"
+      "l": "Sim zawh ding hi lo, kei tung nong hoihna te",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Sim zawh ding "
+       },
+       {
+        "ch": "B",
+        "tx": "hi lo, kei tung "
+       },
+       {
+        "ch": "A",
+        "tx": "nong hoihna te"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Leivui pan nong lamto"
+      "l": "Leivui pan nong lamto",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Leivui pan nong lamto"
+       }
+      ]
      },
      {
       "c": "G#m",
-      "l": "Nin phual pan nong domto"
+      "l": "Nin phual pan nong domto",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nin phual pan nong domto"
+       }
+      ]
      },
      {
       "c": "E/G# C#m B A",
-      "l": "Ka lu hong phong Pa na hi, ka Pasian na hi"
+      "l": "Ka lu hong phong Pa na hi, ka Pasian na hi",
+      "segs": [
+       {
+        "ch": "E/G#",
+        "tx": "Ka lu hong "
+       },
+       {
+        "ch": "C#m",
+        "tx": "phong Pa na "
+       },
+       {
+        "ch": "B",
+        "tx": "hi, ka "
+       },
+       {
+        "ch": "A",
+        "tx": "Pasian na hi"
+       }
+      ]
      },
      {
       "c": "F#m E/G#",
-      "l": "Hih la tawh nang kong phat hi"
+      "l": "Hih la tawh nang kong phat hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Hih la tawh "
+       },
+       {
+        "ch": "E/G#",
+        "tx": "nang kong phat hi"
+       }
+      ]
      },
      {
       "c": "A B E",
-      "l": "Nuam lua ing nong it ma'n, kei tung a hoih Topa"
+      "l": "Nuam lua ing nong it ma'n, kei tung a hoih Topa",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Nuam lua ing nong "
+       },
+       {
+        "ch": "B",
+        "tx": "it ma'n, kei tung "
+       },
+       {
+        "ch": "E",
+        "tx": "a hoih Topa"
+       }
+      ]
      }
     ]
    },
@@ -1223,19 +2975,47 @@ var SONGS = [
     "lines": [
      {
       "c": "B",
-      "l": "Vangliatna tawh ki dim hi"
+      "l": "Vangliatna tawh ki dim hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Vangliatna tawh ki dim hi"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Van tokhom tung na maang hi"
+      "l": "Van tokhom tung na maang hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Van tokhom tung na maang hi"
+       }
+      ]
      },
      {
       "c": "C#m F#",
-      "l": "Pasian tuuno, Nang na siangtho hi"
+      "l": "Pasian tuuno, Nang na siangtho hi",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Pasian tuuno, "
+       },
+       {
+        "ch": "F#",
+        "tx": "Nang na siangtho hi"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Nang bang omlo hi"
+      "l": "Nang bang omlo hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang bang omlo hi"
+       }
+      ]
      }
     ]
    },
@@ -1244,19 +3024,47 @@ var SONGS = [
     "lines": [
      {
       "c": "B",
-      "l": "Khuk khempeuh te khukdin in"
+      "l": "Khuk khempeuh te khukdin in",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Khuk khempeuh te khukdin in"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Lei khempeuh in mang ding hi"
+      "l": "Lei khempeuh in mang ding hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Lei khempeuh in mang ding hi"
+       }
+      ]
      },
      {
       "c": "C#m F#",
-      "l": "Vangtung mite'n zong phat uh hi"
+      "l": "Vangtung mite'n zong phat uh hi",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Vangtung mite'n "
+       },
+       {
+        "ch": "F#",
+        "tx": "zong phat uh hi"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Pasian tuuno kilawm hi"
+      "l": "Pasian tuuno kilawm hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Pasian tuuno kilawm hi"
+       }
+      ]
      }
     ]
    },
@@ -1265,35 +3073,83 @@ var SONGS = [
     "lines": [
      {
       "c": "B",
-      "l": "Nang na siangtho hi"
+      "l": "Nang na siangtho hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang na siangtho hi"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Na min lian phatcim ngei keng"
+      "l": "Na min lian phatcim ngei keng",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Na min lian phatcim ngei keng"
+       }
+      ]
      },
      {
       "c": "F#",
-      "l": "Tawntung itna nei Pa"
+      "l": "Tawntung itna nei Pa",
+      "segs": [
+       {
+        "ch": "F#",
+        "tx": "Tawntung itna nei Pa"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Na hehpihna phat phat ning"
+      "l": "Na hehpihna phat phat ning",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Na hehpihna phat phat ning"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Nang na kilawm hi"
+      "l": "Nang na kilawm hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang na kilawm hi"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Na hoihna etcim ngei keng"
+      "l": "Na hoihna etcim ngei keng",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Na hoihna etcim ngei keng"
+       }
+      ]
      },
      {
       "c": "F#",
-      "l": "Ka lungsim khempeuh tawh"
+      "l": "Ka lungsim khempeuh tawh",
+      "segs": [
+       {
+        "ch": "F#",
+        "tx": "Ka lungsim khempeuh tawh"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Khutte lam in kong bia hi"
+      "l": "Khutte lam in kong bia hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Khutte lam in kong bia hi"
+       }
+      ]
      }
     ]
    },
@@ -1315,27 +3171,71 @@ var SONGS = [
     "lines": [
      {
       "c": "G#m E",
-      "l": "Nang na siangtho hi"
+      "l": "Nang na siangtho hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang na "
+       },
+       {
+        "ch": "E",
+        "tx": "siangtho hi"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Nang na minthang hi"
+      "l": "Nang na minthang hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang na minthang hi"
+       }
+      ]
      },
      {
       "c": "D#m",
-      "l": "Nang kong phat ding hi"
+      "l": "Nang kong phat ding hi",
+      "segs": [
+       {
+        "ch": "D#m",
+        "tx": "Nang kong phat ding hi"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Nang na kilawm hi"
+      "l": "Nang na kilawm hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang na "
+       },
+       {
+        "ch": "E",
+        "tx": "kilawm hi"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Tawntung kumpipa"
+      "l": "Tawntung kumpipa",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Tawntung kumpipa"
+       }
+      ]
      },
      {
       "c": "D#m",
-      "l": "Nang kong bia ding hi"
+      "l": "Nang kong bia ding hi",
+      "segs": [
+       {
+        "ch": "D#m",
+        "tx": "Nang kong bia ding hi"
+       }
+      ]
      }
     ]
    }
@@ -1382,35 +3282,115 @@ var SONGS = [
     "lines": [
      {
       "c": "E B",
-      "l": "Zan khuamial sung nong kep man in"
+      "l": "Zan khuamial sung nong kep man in",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Zan khuamial sung "
+       },
+       {
+        "ch": "B",
+        "tx": "nong kep man in"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Nuam tak in ka ihmu hi"
+      "l": "Nuam tak in ka ihmu hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Nuam tak in "
+       },
+       {
+        "ch": "E",
+        "tx": "ka ihmu hi"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Zingsang tho in ka khanlawh sial"
+      "l": "Zingsang tho in ka khanlawh sial",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Zingsang tho in "
+       },
+       {
+        "ch": "E",
+        "tx": "ka khanlawh sial"
+       }
+      ]
      },
      {
       "c": "F#m B",
-      "l": "Lametna thak nong guan"
+      "l": "Lametna thak nong guan",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Lametna "
+       },
+       {
+        "ch": "B",
+        "tx": "thak nong guan"
+       }
+      ]
      },
      {
       "c": "E B",
-      "l": "Zingsang tuung in nong lungdam sak"
+      "l": "Zingsang tuung in nong lungdam sak",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Zingsang tuung "
+       },
+       {
+        "ch": "B",
+        "tx": "in nong lungdam sak"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Zingvai nong hawm sak hi"
+      "l": "Zingvai nong hawm sak hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Zingvai nong "
+       },
+       {
+        "ch": "E",
+        "tx": "hawm sak hi"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Sun tawntung zong nong kep man in"
+      "l": "Sun tawntung zong nong kep man in",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Sun tawntung zong "
+       },
+       {
+        "ch": "E",
+        "tx": "nong kep man in"
+       }
+      ]
      },
      {
       "c": "B E",
-      "l": "Topa ka lungdam hi"
+      "l": "Topa ka lungdam hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Topa ka "
+       },
+       {
+        "ch": "E",
+        "tx": "lungdam hi"
+       }
+      ]
      }
     ]
    },
@@ -1419,35 +3399,115 @@ var SONGS = [
     "lines": [
      {
       "c": "E B",
-      "l": "Lungzinna leh nat leh satna'n"
+      "l": "Lungzinna leh nat leh satna'n",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Lungzinna leh "
+       },
+       {
+        "ch": "B",
+        "tx": "nat leh satna'n"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Lummei bang hong tuam zel hang"
+      "l": "Lummei bang hong tuam zel hang",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Lummei bang "
+       },
+       {
+        "ch": "E",
+        "tx": "hong tuam zel hang"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Ka lungdam hun, ka cidam hun"
+      "l": "Ka lungdam hun, ka cidam hun",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Ka lungdam hun, "
+       },
+       {
+        "ch": "E",
+        "tx": "ka cidam hun"
+       }
+      ]
      },
      {
       "c": "F#m B",
-      "l": "Sim zawh loh tam zaw ee"
+      "l": "Sim zawh loh tam zaw ee",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Sim zawh loh "
+       },
+       {
+        "ch": "B",
+        "tx": "tam zaw ee"
+       }
+      ]
      },
      {
       "c": "E B",
-      "l": "Ka tuah thute tel zo lo in"
+      "l": "Ka tuah thute tel zo lo in",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka tuah thute "
+       },
+       {
+        "ch": "B",
+        "tx": "tel zo lo in"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Khitui ka nul zel hang"
+      "l": "Khitui ka nul zel hang",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Khitui ka "
+       },
+       {
+        "ch": "E",
+        "tx": "nul zel hang"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Na gelnate a sia om ngei kei"
+      "l": "Na gelnate a sia om ngei kei",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Na gelnate "
+       },
+       {
+        "ch": "E",
+        "tx": "a sia om ngei kei"
+       }
+      ]
      },
      {
       "c": "B E",
-      "l": "Lungdam na ding vive hi"
+      "l": "Lungdam na ding vive hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Lungdam na "
+       },
+       {
+        "ch": "E",
+        "tx": "ding vive hi"
+       }
+      ]
      }
     ]
    },
@@ -1456,23 +3516,73 @@ var SONGS = [
     "lines": [
      {
       "c": "E A",
-      "l": "Ka lungdam, Topa kei nong it man in"
+      "l": "Ka lungdam, Topa kei nong it man in",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka lungdam, Topa "
+       },
+       {
+        "ch": "A",
+        "tx": "kei nong it man in"
+       }
+      ]
      },
      {
       "c": "E F#m B",
-      "l": "Ka lungdam lua, Topa kei nong hehpih man'n"
+      "l": "Ka lungdam lua, Topa kei nong hehpih man'n",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka lungdam "
+       },
+       {
+        "ch": "F#m",
+        "tx": "lua, Topa kei "
+       },
+       {
+        "ch": "B",
+        "tx": "nong hehpih man'n"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Ka lungdam, nong piak sa thupha te hang"
+      "l": "Ka lungdam, nong piak sa thupha te hang",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka lungdam, nong piak "
+       },
+       {
+        "ch": "A",
+        "tx": "sa thupha te hang"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Lungdam koh biakpiakna"
+      "l": "Lungdam koh biakpiakna",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Lungdam koh biakpiakna"
+       }
+      ]
      },
      {
       "c": "B E",
-      "l": "Nang kong pia Topa"
+      "l": "Nang kong pia Topa",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang kong "
+       },
+       {
+        "ch": "E",
+        "tx": "pia Topa"
+       }
+      ]
      }
     ]
    },
@@ -1494,11 +3604,31 @@ var SONGS = [
     "lines": [
      {
       "c": "E",
-      "l": "Lungdam koh biakpiakna"
+      "l": "Lungdam koh biakpiakna",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Lungdam koh biakpiakna"
+       }
+      ]
      },
      {
       "c": "B A E",
-      "l": "Nang kong pia Topa"
+      "l": "Nang kong pia Topa",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang "
+       },
+       {
+        "ch": "A",
+        "tx": "kong pia "
+       },
+       {
+        "ch": "E",
+        "tx": "Topa"
+       }
+      ]
      }
     ]
    }
@@ -1549,27 +3679,91 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Dai dide, zan siangtho"
+      "l": "Dai dide, zan siangtho",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Dai dide, zan siangtho"
+       }
+      ]
      },
      {
       "c": "D Em",
-      "l": "Mial khikhe, tawm sim loh"
+      "l": "Mial khikhe, tawm sim loh",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Mial khikhe, "
+       },
+       {
+        "ch": "Em",
+        "tx": "tawm sim loh"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Gal a naungek lupna kiim"
+      "l": "Gal a naungek lupna kiim",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Gal a naungek "
+       },
+       {
+        "ch": "G",
+        "tx": "lupna kiim"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Nu siangtho leh ama kiim"
+      "l": "Nu siangtho leh ama kiim",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nu siangtho leh "
+       },
+       {
+        "ch": "G",
+        "tx": "ama kiim"
+       }
+      ]
      },
      {
       "c": "D D7 Em",
-      "l": "Naungek limtak ihmu"
+      "l": "Naungek limtak ihmu",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Naungek "
+       },
+       {
+        "ch": "D7",
+        "tx": "limtak "
+       },
+       {
+        "ch": "Em",
+        "tx": "ihmu"
+       }
+      ]
      },
      {
       "c": "G D G",
-      "l": "Naungek limtak ihmu"
+      "l": "Naungek limtak ihmu",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Naungek "
+       },
+       {
+        "ch": "D",
+        "tx": "limtak "
+       },
+       {
+        "ch": "G",
+        "tx": "ihmu"
+       }
+      ]
      }
     ]
    },
@@ -1578,27 +3772,91 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Dai dide, zan siangtho"
+      "l": "Dai dide, zan siangtho",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Dai dide, zan siangtho"
+       }
+      ]
      },
      {
       "c": "D Em",
-      "l": "Thakhat in, theihkholh loh"
+      "l": "Thakhat in, theihkholh loh",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Thakhat in, "
+       },
+       {
+        "ch": "Em",
+        "tx": "theihkholh loh"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Tuucingte kiim tang pempam"
+      "l": "Tuucingte kiim tang pempam",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Tuucingte "
+       },
+       {
+        "ch": "G",
+        "tx": "kiim tang pempam"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Vantung pan phatna puakkham"
+      "l": "Vantung pan phatna puakkham",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Vantung pan "
+       },
+       {
+        "ch": "G",
+        "tx": "phatna puakkham"
+       }
+      ]
      },
      {
       "c": "D D7 Em",
-      "l": "Khazih hong suak zo hi"
+      "l": "Khazih hong suak zo hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Khazih "
+       },
+       {
+        "ch": "D7",
+        "tx": "hong suak "
+       },
+       {
+        "ch": "Em",
+        "tx": "zo hi"
+       }
+      ]
      },
      {
       "c": "G D G",
-      "l": "Khazih hong suak zo hi"
+      "l": "Khazih hong suak zo hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Khazih "
+       },
+       {
+        "ch": "D",
+        "tx": "hong suak "
+       },
+       {
+        "ch": "G",
+        "tx": "zo hi"
+       }
+      ]
      }
     ]
    },
@@ -1607,27 +3865,91 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Dai dide, zan siangtho"
+      "l": "Dai dide, zan siangtho",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Dai dide, zan siangtho"
+       }
+      ]
      },
      {
       "c": "D Em",
-      "l": "Mipilte'n, vaan en to"
+      "l": "Mipilte'n, vaan en to",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Mipilte'n, "
+       },
+       {
+        "ch": "Em",
+        "tx": "vaan en to"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Lam hilh aksi tang zui in"
+      "l": "Lam hilh aksi tang zui in",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Lam hilh "
+       },
+       {
+        "ch": "G",
+        "tx": "aksi tang zui in"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Lut uh hi biakna lui in"
+      "l": "Lut uh hi biakna lui in",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Lut uh hi "
+       },
+       {
+        "ch": "G",
+        "tx": "biakna lui in"
+       }
+      ]
      },
      {
       "c": "D D7 Em",
-      "l": "I Kumpi hong suak hi"
+      "l": "I Kumpi hong suak hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "I "
+       },
+       {
+        "ch": "D7",
+        "tx": "Kumpi hong "
+       },
+       {
+        "ch": "Em",
+        "tx": "suak hi"
+       }
+      ]
      },
      {
       "c": "G D G",
-      "l": "I Kumpi hong suak hi"
+      "l": "I Kumpi hong suak hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "I "
+       },
+       {
+        "ch": "D",
+        "tx": "Kumpi hong "
+       },
+       {
+        "ch": "G",
+        "tx": "suak hi"
+       }
+      ]
      }
     ]
    },
@@ -1636,27 +3958,95 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Dai dide, zan siangtho"
+      "l": "Dai dide, zan siangtho",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Dai dide, zan siangtho"
+       }
+      ]
      },
      {
       "c": "D Em",
-      "l": "Aksipi'n hong taan hen"
+      "l": "Aksipi'n hong taan hen",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Aksipi'n "
+       },
+       {
+        "ch": "Em",
+        "tx": "hong taan hen"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Vantung mite bang in ah"
+      "l": "Vantung mite bang in ah",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Vantung "
+       },
+       {
+        "ch": "G",
+        "tx": "mite bang in ah"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Sa un Kumpi phatna la"
+      "l": "Sa un Kumpi phatna la",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Sa un "
+       },
+       {
+        "ch": "G",
+        "tx": "Kumpi phatna la"
+       }
+      ]
      },
      {
       "c": "D B7 Em B7",
-      "l": "Hong honpa hong suak hi"
+      "l": "Hong honpa hong suak hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "B7",
+        "tx": "honpa "
+       },
+       {
+        "ch": "Em",
+        "tx": "hong "
+       },
+       {
+        "ch": "B7",
+        "tx": "suak hi"
+       }
+      ]
      },
      {
       "c": "G D G",
-      "l": "Hong honpa hong suak hi"
+      "l": "Hong honpa hong suak hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hong "
+       },
+       {
+        "ch": "D",
+        "tx": "honpa hong "
+       },
+       {
+        "ch": "G",
+        "tx": "suak hi"
+       }
+      ]
      }
     ]
    },
@@ -1716,19 +4106,75 @@ var SONGS = [
     "lines": [
      {
       "c": "D A Bm",
-      "l": "Nang bang kua dang omlo hi"
+      "l": "Nang bang kua dang omlo hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nang bang "
+       },
+       {
+        "ch": "A",
+        "tx": "kua dang "
+       },
+       {
+        "ch": "Bm",
+        "tx": "omlo hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Simlei leh thangvan ah zong"
+      "l": "Simlei leh thangvan ah zong",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Simlei "
+       },
+       {
+        "ch": "A",
+        "tx": "leh "
+       },
+       {
+        "ch": "D",
+        "tx": "thangvan ah zong"
+       }
+      ]
      },
      {
       "c": "D A Bm",
-      "l": "Thupina vaihawmna khempeuh"
+      "l": "Thupina vaihawmna khempeuh",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Thupina "
+       },
+       {
+        "ch": "A",
+        "tx": "vaihawmna "
+       },
+       {
+        "ch": "Bm",
+        "tx": "khempeuh"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Tangtawn in Nang a ahi"
+      "l": "Tangtawn in Nang a ahi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Tangtawn "
+       },
+       {
+        "ch": "A",
+        "tx": "in Nang "
+       },
+       {
+        "ch": "D",
+        "tx": "a ahi"
+       }
+      ]
      }
     ]
    },
@@ -1737,19 +4183,75 @@ var SONGS = [
     "lines": [
      {
       "c": "D A Bm",
-      "l": "Nang bang kua dang omlo hi"
+      "l": "Nang bang kua dang omlo hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nang bang "
+       },
+       {
+        "ch": "A",
+        "tx": "kua dang "
+       },
+       {
+        "ch": "Bm",
+        "tx": "omlo hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Sangpen, lianpen, thupipen"
+      "l": "Sangpen, lianpen, thupipen",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Sangpen, "
+       },
+       {
+        "ch": "A",
+        "tx": "lianpen, "
+       },
+       {
+        "ch": "D",
+        "tx": "thupipen"
+       }
+      ]
      },
      {
       "c": "D A Bm",
-      "l": "Nang bang minngaih dang omlo hi"
+      "l": "Nang bang minngaih dang omlo hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nang bang "
+       },
+       {
+        "ch": "A",
+        "tx": "minngaih dang "
+       },
+       {
+        "ch": "Bm",
+        "tx": "omlo hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Minthanna teng nang a hi"
+      "l": "Minthanna teng nang a hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Minthanna "
+       },
+       {
+        "ch": "A",
+        "tx": "teng "
+       },
+       {
+        "ch": "D",
+        "tx": "nang a hi"
+       }
+      ]
      }
     ]
    },
@@ -1758,23 +4260,85 @@ var SONGS = [
     "lines": [
      {
       "c": "A Bm",
-      "l": "Hong bia ung, hong pahtawi ung"
+      "l": "Hong bia ung, hong pahtawi ung",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Hong bia ung, hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "pahtawi ung"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "A siangtho vanglian Topa aw"
+      "l": "A siangtho vanglian Topa aw",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A "
+       },
+       {
+        "ch": "A",
+        "tx": "siangtho vanglian "
+       },
+       {
+        "ch": "D",
+        "tx": "Topa aw"
+       }
+      ]
      },
      {
       "c": "A Bm",
-      "l": "Sangpen Pa aw, hong liansak ung"
+      "l": "Sangpen Pa aw, hong liansak ung",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Sangpen Pa aw, "
+       },
+       {
+        "ch": "Bm",
+        "tx": "hong liansak ung"
+       }
+      ]
      },
      {
       "c": "G A Bm",
-      "l": "Aw nang bang kua dang omlo hi"
+      "l": "Aw nang bang kua dang omlo hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Aw nang "
+       },
+       {
+        "ch": "A",
+        "tx": "bang kua dang "
+       },
+       {
+        "ch": "Bm",
+        "tx": "omlo hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Aw nang bang kua dang omlo hi"
+      "l": "Aw nang bang kua dang omlo hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Aw nang "
+       },
+       {
+        "ch": "A",
+        "tx": "bang kua dang "
+       },
+       {
+        "ch": "D",
+        "tx": "omlo hi"
+       }
+      ]
      }
     ]
    },
@@ -1783,19 +4347,75 @@ var SONGS = [
     "lines": [
      {
       "c": "D A Bm",
-      "l": "Nang bang kua dang omlo hi"
+      "l": "Nang bang kua dang omlo hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nang bang "
+       },
+       {
+        "ch": "A",
+        "tx": "kua dang "
+       },
+       {
+        "ch": "Bm",
+        "tx": "omlo hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Simlei leh thangvan ah zong"
+      "l": "Simlei leh thangvan ah zong",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Simlei "
+       },
+       {
+        "ch": "A",
+        "tx": "leh "
+       },
+       {
+        "ch": "D",
+        "tx": "thangvan ah zong"
+       }
+      ]
      },
      {
       "c": "D A Bm",
-      "l": "Thupina vaihawmna khempeuh"
+      "l": "Thupina vaihawmna khempeuh",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Thupina "
+       },
+       {
+        "ch": "A",
+        "tx": "vaihawmna "
+       },
+       {
+        "ch": "Bm",
+        "tx": "khempeuh"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Tangtawn in Nang a ahi"
+      "l": "Tangtawn in Nang a ahi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Tangtawn "
+       },
+       {
+        "ch": "A",
+        "tx": "in Nang "
+       },
+       {
+        "ch": "D",
+        "tx": "a ahi"
+       }
+      ]
      }
     ]
    },
@@ -1804,23 +4424,77 @@ var SONGS = [
     "lines": [
      {
       "c": "E A",
-      "l": "Na thilbawl zia lam dang hi"
+      "l": "Na thilbawl zia lam dang hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Na thilbawl "
+       },
+       {
+        "ch": "A",
+        "tx": "zia lam dang hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Na pilna sui vual hilo"
+      "l": "Na pilna sui vual hilo",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Na "
+       },
+       {
+        "ch": "A",
+        "tx": "pilna sui "
+       },
+       {
+        "ch": "D",
+        "tx": "vual hilo"
+       }
+      ]
      },
      {
       "c": "F#m Bm",
-      "l": "Na thupina a phuang uh"
+      "l": "Na thupina a phuang uh",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Na "
+       },
+       {
+        "ch": "Bm",
+        "tx": "thupina a phuang uh"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Na khutsuak te'n"
+      "l": "Na khutsuak te'n",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Na khutsuak te'n"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Topa aw, Nang bang kua dang omlo"
+      "l": "Topa aw, Nang bang kua dang omlo",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Topa aw, "
+       },
+       {
+        "ch": "A",
+        "tx": "Nang bang kua "
+       },
+       {
+        "ch": "D",
+        "tx": "dang omlo"
+       }
+      ]
      }
     ]
    },
@@ -1880,23 +4554,109 @@ var SONGS = [
     "lines": [
      {
       "c": "D F#m G A D",
-      "l": "Nang omna mun ah, ka hih bang kong zuan hi"
+      "l": "Nang omna mun ah, ka hih bang kong zuan hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nang "
+       },
+       {
+        "ch": "F#m",
+        "tx": "omna mun "
+       },
+       {
+        "ch": "G",
+        "tx": "ah, ka "
+       },
+       {
+        "ch": "A",
+        "tx": "hih bang "
+       },
+       {
+        "ch": "D",
+        "tx": "kong zuan hi"
+       }
+      ]
      },
      {
       "c": "Em Bm A",
-      "l": "Ka vekpi in siit neilo in, kong ki sung hi"
+      "l": "Ka vekpi in siit neilo in, kong ki sung hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Ka vekpi in "
+       },
+       {
+        "ch": "Bm",
+        "tx": "siit neilo "
+       },
+       {
+        "ch": "A",
+        "tx": "in, kong ki sung hi"
+       }
+      ]
      },
      {
       "c": "D F#m G A D",
-      "l": "Kam bek tawh hi kei, lasak ciang bek hi kei"
+      "l": "Kam bek tawh hi kei, lasak ciang bek hi kei",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kam bek "
+       },
+       {
+        "ch": "F#m",
+        "tx": "tawh hi "
+       },
+       {
+        "ch": "G",
+        "tx": "kei, "
+       },
+       {
+        "ch": "A",
+        "tx": "lasak ciang "
+       },
+       {
+        "ch": "D",
+        "tx": "bek hi kei"
+       }
+      ]
      },
      {
       "c": "Em Bm A",
-      "l": "Ngeina khat ciang tawh zong hi kei"
+      "l": "Ngeina khat ciang tawh zong hi kei",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Ngeina "
+       },
+       {
+        "ch": "Bm",
+        "tx": "khat ciang tawh "
+       },
+       {
+        "ch": "A",
+        "tx": "zong hi kei"
+       }
+      ]
      },
      {
       "c": "Em Bm A",
-      "l": "A thuk zaw in"
+      "l": "A thuk zaw in",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "A "
+       },
+       {
+        "ch": "Bm",
+        "tx": "thuk "
+       },
+       {
+        "ch": "A",
+        "tx": "zaw in"
+       }
+      ]
      }
     ]
    },
@@ -1905,27 +4665,95 @@ var SONGS = [
     "lines": [
      {
       "c": "Bm G",
-      "l": "Nang hong mu nuam sing"
+      "l": "Nang hong mu nuam sing",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Nang hong "
+       },
+       {
+        "ch": "G",
+        "tx": "mu nuam sing"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Hong tel zaw sem nuam sing"
+      "l": "Hong tel zaw sem nuam sing",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong tel zaw "
+       },
+       {
+        "ch": "A",
+        "tx": "sem nuam sing"
+       }
+      ]
      },
      {
       "c": "Bm G A",
-      "l": "Na ang sung naitak, in hong pom aw"
+      "l": "Na ang sung naitak, in hong pom aw",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Na ang sung "
+       },
+       {
+        "ch": "G",
+        "tx": "naitak, in "
+       },
+       {
+        "ch": "A",
+        "tx": "hong pom aw"
+       }
+      ]
      },
      {
       "c": "Bm G",
-      "l": "Leitung nate sang'n"
+      "l": "Leitung nate sang'n",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Leitung "
+       },
+       {
+        "ch": "G",
+        "tx": "nate sang'n"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Kong deih zaw hi Topa"
+      "l": "Kong deih zaw hi Topa",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kong deih zaw "
+       },
+       {
+        "ch": "A",
+        "tx": "hi Topa"
+       }
+      ]
      },
      {
       "c": "Bm G A",
-      "l": "Ni dang te sang'n, nang kong it zaw hi"
+      "l": "Ni dang te sang'n, nang kong it zaw hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Ni dang te "
+       },
+       {
+        "ch": "G",
+        "tx": "sang'n, nang kong "
+       },
+       {
+        "ch": "A",
+        "tx": "it zaw hi"
+       }
+      ]
      }
     ]
    },
@@ -1934,35 +4762,119 @@ var SONGS = [
     "lines": [
      {
       "c": "D A",
-      "l": "Ka lungsim, ka kha, ka pumpi"
+      "l": "Ka lungsim, ka kha, ka pumpi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka lungsim, ka "
+       },
+       {
+        "ch": "A",
+        "tx": "kha, ka pumpi"
+       }
+      ]
      },
      {
       "c": "Bm F#m",
-      "l": "A vekpi'n na mai ah kong lui hi"
+      "l": "A vekpi'n na mai ah kong lui hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "A vekpi'n na "
+       },
+       {
+        "ch": "F#m",
+        "tx": "mai ah kong lui hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Ki neih omlo, ka hih bang bang in"
+      "l": "Ki neih omlo, ka hih bang bang in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ki neih "
+       },
+       {
+        "ch": "A",
+        "tx": "omlo, ka hih "
+       },
+       {
+        "ch": "D",
+        "tx": "bang bang in"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kong bia hi"
+      "l": "Kong bia hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kong "
+       },
+       {
+        "ch": "A",
+        "tx": "bia "
+       },
+       {
+        "ch": "D",
+        "tx": "hi"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Ka lunggulh na teng suahkhia in"
+      "l": "Ka lunggulh na teng suahkhia in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka lunggulh na "
+       },
+       {
+        "ch": "A",
+        "tx": "teng suahkhia in"
+       }
+      ]
      },
      {
       "c": "Bm F#m",
-      "l": "Lungsim tawng dong a en Pa tung ah"
+      "l": "Lungsim tawng dong a en Pa tung ah",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Lungsim tawng dong "
+       },
+       {
+        "ch": "F#m",
+        "tx": "a en Pa tung ah"
+       }
+      ]
      },
      {
       "c": "G A",
-      "l": "A hing biakna kong pia"
+      "l": "A hing biakna kong pia",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A hing "
+       },
+       {
+        "ch": "A",
+        "tx": "biakna kong pia"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Ka hinna khempeuh tawh"
+      "l": "Ka hinna khempeuh tawh",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka hinna khempeuh tawh"
+       }
+      ]
      }
     ]
    }
@@ -2034,27 +4946,87 @@ var SONGS = [
     "lines": [
      {
       "c": "G#m E",
-      "l": "Gupna letsong nong pia"
+      "l": "Gupna letsong nong pia",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Gupna "
+       },
+       {
+        "ch": "E",
+        "tx": "letsong nong pia"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Na hehpihna lian hi"
+      "l": "Na hehpihna lian hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Na "
+       },
+       {
+        "ch": "E",
+        "tx": "hehpihna lian hi"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Nong itna'n agape itna"
+      "l": "Nong itna'n agape itna",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nong itna'n "
+       },
+       {
+        "ch": "F#",
+        "tx": "agape itna"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Khasiangtho in huhpa"
+      "l": "Khasiangtho in huhpa",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Khasiangtho "
+       },
+       {
+        "ch": "E",
+        "tx": "in huhpa"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Vangliatna tawh ki dim"
+      "l": "Vangliatna tawh ki dim",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Vangliatna "
+       },
+       {
+        "ch": "E",
+        "tx": "tawh ki dim"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Hehnepna ki cing Khasiangtho"
+      "l": "Hehnepna ki cing Khasiangtho",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Hehnepna ki "
+       },
+       {
+        "ch": "F#",
+        "tx": "cing Khasiangtho"
+       }
+      ]
      }
     ]
    },
@@ -2063,27 +5035,87 @@ var SONGS = [
     "lines": [
      {
       "c": "G#m E",
-      "l": "Sihna a zo Topa"
+      "l": "Sihna a zo Topa",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Sihna a "
+       },
+       {
+        "ch": "E",
+        "tx": "zo Topa"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Nungta tawntung Kumpi"
+      "l": "Nungta tawntung Kumpi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nungta "
+       },
+       {
+        "ch": "E",
+        "tx": "tawntung Kumpi"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Na khempeuh a semthei Topa"
+      "l": "Na khempeuh a semthei Topa",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Na khempeuh a "
+       },
+       {
+        "ch": "F#",
+        "tx": "semthei Topa"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "A thahat gualzo Pa"
+      "l": "A thahat gualzo Pa",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "A thahat "
+       },
+       {
+        "ch": "E",
+        "tx": "gualzo Pa"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Pasian Tapa Zeisu"
+      "l": "Pasian Tapa Zeisu",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Pasian "
+       },
+       {
+        "ch": "E",
+        "tx": "Tapa Zeisu"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Hun khempeuh ah nang na hoih hi"
+      "l": "Hun khempeuh ah nang na hoih hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Hun khempeuh ah "
+       },
+       {
+        "ch": "F#",
+        "tx": "nang na hoih hi"
+       }
+      ]
      }
     ]
    },
@@ -2092,27 +5124,87 @@ var SONGS = [
     "lines": [
      {
       "c": "G#m E",
-      "l": "Lungdam koh biakpiakna"
+      "l": "Lungdam koh biakpiakna",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Lungdam koh "
+       },
+       {
+        "ch": "E",
+        "tx": "biakpiakna"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Na mai ah kong lui hi"
+      "l": "Na mai ah kong lui hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Na mai ah "
+       },
+       {
+        "ch": "E",
+        "tx": "kong lui hi"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "A siangtho namtui in hong sang in"
+      "l": "A siangtho namtui in hong sang in",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "A siangtho "
+       },
+       {
+        "ch": "F#",
+        "tx": "namtui in hong sang in"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Nong sepsakna te hang"
+      "l": "Nong sepsakna te hang",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nong "
+       },
+       {
+        "ch": "E",
+        "tx": "sepsakna te hang"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Nang tung ah lungdam ing"
+      "l": "Nang tung ah lungdam ing",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang tung ah "
+       },
+       {
+        "ch": "E",
+        "tx": "lungdam ing"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Ka khantawn in nang kong phat ding"
+      "l": "Ka khantawn in nang kong phat ding",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Ka khantawn in "
+       },
+       {
+        "ch": "F#",
+        "tx": "nang kong phat ding"
+       }
+      ]
      }
     ]
    },
@@ -2121,19 +5213,91 @@ var SONGS = [
     "lines": [
      {
       "c": "G#m E B F#",
-      "l": "Nang na ki lawm hi"
+      "l": "Nang na ki lawm hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang "
+       },
+       {
+        "ch": "E",
+        "tx": "na "
+       },
+       {
+        "ch": "B",
+        "tx": "ki "
+       },
+       {
+        "ch": "F#",
+        "tx": "lawm hi"
+       }
+      ]
      },
      {
       "c": "G#m E B F#",
-      "l": "Nang na siangtho hi"
+      "l": "Nang na siangtho hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang "
+       },
+       {
+        "ch": "E",
+        "tx": "na "
+       },
+       {
+        "ch": "B",
+        "tx": "siangtho "
+       },
+       {
+        "ch": "F#",
+        "tx": "hi"
+       }
+      ]
      },
      {
       "c": "G#m E B F#",
-      "l": "Nang na thuman hi"
+      "l": "Nang na thuman hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang "
+       },
+       {
+        "ch": "E",
+        "tx": "na "
+       },
+       {
+        "ch": "B",
+        "tx": "thuman "
+       },
+       {
+        "ch": "F#",
+        "tx": "hi"
+       }
+      ]
      },
      {
       "c": "G#m E B F#",
-      "l": "Nang bang omlo hi"
+      "l": "Nang bang omlo hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang "
+       },
+       {
+        "ch": "E",
+        "tx": "bang "
+       },
+       {
+        "ch": "B",
+        "tx": "omlo "
+       },
+       {
+        "ch": "F#",
+        "tx": "hi"
+       }
+      ]
      }
     ]
    },
@@ -2151,27 +5315,87 @@ var SONGS = [
     "lines": [
      {
       "c": "G#m E",
-      "l": "Nang bang a hoih Pasian"
+      "l": "Nang bang a hoih Pasian",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang bang a "
+       },
+       {
+        "ch": "E",
+        "tx": "hoih Pasian"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Nang bang a lian Pasian"
+      "l": "Nang bang a lian Pasian",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang bang a "
+       },
+       {
+        "ch": "E",
+        "tx": "lian Pasian"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Nang bang Pasian adang omkei"
+      "l": "Nang bang Pasian adang omkei",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang bang Pasian "
+       },
+       {
+        "ch": "F#",
+        "tx": "adang omkei"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Na min hong pahtawi ung"
+      "l": "Na min hong pahtawi ung",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Na min hong "
+       },
+       {
+        "ch": "E",
+        "tx": "pahtawi ung"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Na min hong liansak ung"
+      "l": "Na min hong liansak ung",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Na min hong "
+       },
+       {
+        "ch": "E",
+        "tx": "liansak ung"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Nang bang Pasian adang omkei"
+      "l": "Nang bang Pasian adang omkei",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang bang Pasian "
+       },
+       {
+        "ch": "F#",
+        "tx": "adang omkei"
+       }
+      ]
      }
     ]
    },
@@ -2240,35 +5464,95 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Bangmah a pianma in na om hi"
+      "l": "Bangmah a pianma in na om hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Bangmah a pianma in na om hi"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Na khempeuh te nang sung pan piang hi"
+      "l": "Na khempeuh te nang sung pan piang hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Na khempeuh te nang sung pan piang hi"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Hong piang sak Pa na hi"
+      "l": "Hong piang sak Pa na hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hong piang sak Pa na hi"
+       }
+      ]
      },
      {
       "c": "Em A",
-      "l": "Ka mailam hunte, nang sung ah om hi"
+      "l": "Ka mailam hunte, nang sung ah om hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Ka mailam hunte, "
+       },
+       {
+        "ch": "A",
+        "tx": "nang sung ah om hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Nong geel sak nate thuk in zai lua hi"
+      "l": "Nong geel sak nate thuk in zai lua hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nong geel sak nate thuk in zai lua hi"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Kei ading in lamdang in hoih pen hi"
+      "l": "Kei ading in lamdang in hoih pen hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Kei ading in lamdang in hoih pen hi"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "A piang nakhempeuh sung pan"
+      "l": "A piang nakhempeuh sung pan",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A piang nakhempeuh sung pan"
+       }
+      ]
      },
      {
       "c": "Em E A",
-      "l": "Kei hong puah in, kei nong seek hi"
+      "l": "Kei hong puah in, kei nong seek hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Kei hong puah "
+       },
+       {
+        "ch": "E",
+        "tx": "in, kei nong "
+       },
+       {
+        "ch": "A",
+        "tx": "seek hi"
+       }
+      ]
      }
     ]
    },
@@ -2277,55 +5561,165 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Na deih bangbang in"
+      "l": "Na deih bangbang in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Na deih bangbang in"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Kei tung hong piang hen"
+      "l": "Kei tung hong piang hen",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kei tung hong piang hen"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Na deih bang bang in"
+      "l": "Na deih bang bang in",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Na deih bang bang in"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Hong zang in hong zeek in"
+      "l": "Hong zang in hong zeek in",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Hong zang in hong zeek in"
+       }
+      ]
      },
      {
       "c": "G Em A",
-      "l": "Na khutsung ah ka om hi"
+      "l": "Na khutsung ah ka om hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Na "
+       },
+       {
+        "ch": "Em",
+        "tx": "khutsung ah "
+       },
+       {
+        "ch": "A",
+        "tx": "ka om hi"
+       }
+      ]
      },
      {
       "c": "G Em A",
-      "l": "Ka nuntakna nang a hi"
+      "l": "Ka nuntakna nang a hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ka "
+       },
+       {
+        "ch": "Em",
+        "tx": "nuntakna "
+       },
+       {
+        "ch": "A",
+        "tx": "nang a hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Na geel bangbang in"
+      "l": "Na geel bangbang in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Na geel bangbang in"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Kei tung hong piang hen"
+      "l": "Kei tung hong piang hen",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kei tung hong piang hen"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Na geel bang bang in"
+      "l": "Na geel bang bang in",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Na geel bang bang in"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Kei ading hoih pen hi"
+      "l": "Kei ading hoih pen hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Kei ading hoih pen hi"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Ka mailam ding na thei hi"
+      "l": "Ka mailam ding na thei hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ka mailam ding na thei hi"
+       }
+      ]
      },
      {
       "c": "Em A D",
-      "l": "Ka nuntakna hong nei Pa"
+      "l": "Ka nuntakna hong nei Pa",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Ka "
+       },
+       {
+        "ch": "A",
+        "tx": "nuntakna "
+       },
+       {
+        "ch": "D",
+        "tx": "hong nei Pa"
+       }
+      ]
      },
      {
       "c": "Em A D",
-      "l": "Na deih bang"
+      "l": "Na deih bang",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Na "
+       },
+       {
+        "ch": "A",
+        "tx": "deih "
+       },
+       {
+        "ch": "D",
+        "tx": "bang"
+       }
+      ]
      }
     ]
    },
@@ -2334,19 +5728,47 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Na deihte ken deih"
+      "l": "Na deihte ken deih",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Na deihte ken deih"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Na gente ken um"
+      "l": "Na gente ken um",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Na gente ken um"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Nang beelseek Pa"
+      "l": "Nang beelseek Pa",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nang beelseek Pa"
+       }
+      ]
      },
      {
       "c": "Em A",
-      "l": "To Zeisu nang thu hing"
+      "l": "To Zeisu nang thu hing",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "To Zeisu "
+       },
+       {
+        "ch": "A",
+        "tx": "nang thu hing"
+       }
+      ]
      }
     ]
    }
@@ -2402,39 +5824,141 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Hi ciang hong tunpih Topa'n"
+      "l": "Hi ciang hong tunpih Topa'n",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hi ciang hong tunpih Topa'n"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Hi mun ah hong nusia ken teh"
+      "l": "Hi mun ah hong nusia ken teh",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hi mun "
+       },
+       {
+        "ch": "A",
+        "tx": "ah hong "
+       },
+       {
+        "ch": "D",
+        "tx": "nusia ken teh"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "A sawt lo in, mei bang theng lel ding"
+      "l": "A sawt lo in, mei bang theng lel ding",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "A sawt lo in, "
+       },
+       {
+        "ch": "Bm",
+        "tx": "mei bang theng lel ding"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Beidonna, cihmawhna te"
+      "l": "Beidonna, cihmawhna te",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Beidonna, "
+       },
+       {
+        "ch": "A",
+        "tx": "cihmawhna "
+       },
+       {
+        "ch": "D",
+        "tx": "te"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Tuni ading amah ki cing"
+      "l": "Tuni ading amah ki cing",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Tuni ading amah ki cing"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Zing ciang ading amah om hi"
+      "l": "Zing ciang ading amah om hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Zing ciang "
+       },
+       {
+        "ch": "A",
+        "tx": "ading "
+       },
+       {
+        "ch": "D",
+        "tx": "amah om hi"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "A patna leh a tawpna Pasian"
+      "l": "A patna leh a tawpna Pasian",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "A patna leh "
+       },
+       {
+        "ch": "Bm",
+        "tx": "a tawpna Pasian"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "A vekpi'n na khut sung om hi"
+      "l": "A vekpi'n na khut sung om hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A "
+       },
+       {
+        "ch": "A",
+        "tx": "vekpi'n na khut "
+       },
+       {
+        "ch": "D",
+        "tx": "sung om hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "A vekpi'n na khut sung om hi"
+      "l": "A vekpi'n na khut sung om hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A "
+       },
+       {
+        "ch": "A",
+        "tx": "vekpi'n na khut "
+       },
+       {
+        "ch": "D",
+        "tx": "sung om hi"
+       }
+      ]
      }
     ]
    },
@@ -2443,39 +5967,105 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Tuni dong nong cing, nong kem hi"
+      "l": "Tuni dong nong cing, nong kem hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Tuni dong nong cing, nong kem hi"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Tuni dong nek leh dawn nong pia"
+      "l": "Tuni dong nek leh dawn nong pia",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Tuni dong nek leh dawn nong pia"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Silh leh teen nong guan"
+      "l": "Silh leh teen nong guan",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Silh leh teen nong guan"
+       }
+      ]
      },
      {
       "c": "Em A",
-      "l": "Zat ding sum leh paai nong sik hi"
+      "l": "Zat ding sum leh paai nong sik hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Zat ding sum leh "
+       },
+       {
+        "ch": "A",
+        "tx": "paai nong sik hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Tuni dong nong nusia kei hi"
+      "l": "Tuni dong nong nusia kei hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Tuni dong nong nusia kei hi"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Tuni dong diik ding huih nong pia"
+      "l": "Tuni dong diik ding huih nong pia",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Tuni dong diik ding huih nong pia"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Ka mailam hun zong"
+      "l": "Ka mailam hun zong",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ka mailam hun zong"
+       }
+      ]
      },
      {
       "c": "Em A",
-      "l": "A hoih penpen nong geel sak hi"
+      "l": "A hoih penpen nong geel sak hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "A hoih penpen "
+       },
+       {
+        "ch": "A",
+        "tx": "nong geel sak hi"
+       }
+      ]
      },
      {
       "c": "A D",
-      "l": "Ka lungdamna lian lua hi Topa"
+      "l": "Ka lungdamna lian lua hi Topa",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Ka lungdamna "
+       },
+       {
+        "ch": "D",
+        "tx": "lian lua hi Topa"
+       }
+      ]
      }
     ]
    },
@@ -2484,19 +6074,67 @@ var SONGS = [
     "lines": [
      {
       "c": "D Bm",
-      "l": "Nisim nong piak, ka cidamna"
+      "l": "Nisim nong piak, ka cidamna",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nisim nong piak, "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ka cidamna"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Sum leh paai tawh lei zo kei ning"
+      "l": "Sum leh paai tawh lei zo kei ning",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Sum leh "
+       },
+       {
+        "ch": "A",
+        "tx": "paai tawh lei "
+       },
+       {
+        "ch": "D",
+        "tx": "zo kei ning"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Nisim nong piak, ka lungnopna"
+      "l": "Nisim nong piak, ka lungnopna",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nisim nong piak, "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ka lungnopna"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Hih leitung hong piak theih hi kei"
+      "l": "Hih leitung hong piak theih hi kei",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hih "
+       },
+       {
+        "ch": "A",
+        "tx": "leitung hong piak "
+       },
+       {
+        "ch": "D",
+        "tx": "theih hi kei"
+       }
+      ]
      }
     ]
    },
@@ -2565,35 +6203,107 @@ var SONGS = [
     "lines": [
      {
       "c": "D A",
-      "l": "Mitphiat kal sung nangawn"
+      "l": "Mitphiat kal sung nangawn",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Mitphiat kal "
+       },
+       {
+        "ch": "A",
+        "tx": "sung nangawn"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Nang lo in hi thei kei ing"
+      "l": "Nang lo in hi thei kei ing",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nang lo in "
+       },
+       {
+        "ch": "D",
+        "tx": "hi thei kei ing"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Kam leh muk, khut leh khe"
+      "l": "Kam leh muk, khut leh khe",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Kam leh muk, khut leh khe"
+       }
+      ]
      },
      {
       "c": "G A",
-      "l": "Nang lo in tang thei kei"
+      "l": "Nang lo in tang thei kei",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nang lo in "
+       },
+       {
+        "ch": "A",
+        "tx": "tang thei kei"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Nisim hong hopih in"
+      "l": "Nisim hong hopih in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nisim hong "
+       },
+       {
+        "ch": "A",
+        "tx": "hopih in"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Nisim tha hong guan zel in"
+      "l": "Nisim tha hong guan zel in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nisim tha "
+       },
+       {
+        "ch": "D",
+        "tx": "hong guan zel in"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Nisim hong makaih in"
+      "l": "Nisim hong makaih in",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Nisim hong makaih in"
+       }
+      ]
      },
      {
       "c": "G A",
-      "l": "Hong huhpa Kha Siangtho"
+      "l": "Hong huhpa Kha Siangtho",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hong huhpa "
+       },
+       {
+        "ch": "A",
+        "tx": "Kha Siangtho"
+       }
+      ]
      }
     ]
    },
@@ -2602,35 +6312,127 @@ var SONGS = [
     "lines": [
      {
       "c": "D Bm",
-      "l": "Van Lau Kha Siangtho hong leng in"
+      "l": "Van Lau Kha Siangtho hong leng in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Van Lau Kha "
+       },
+       {
+        "ch": "Bm",
+        "tx": "Siangtho hong leng in"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Ka siang ah hong khawl den aw"
+      "l": "Ka siang ah hong khawl den aw",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ka siang "
+       },
+       {
+        "ch": "A",
+        "tx": "ah hong "
+       },
+       {
+        "ch": "D",
+        "tx": "khawl den aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Nong ompih loh in hi thei keng"
+      "l": "Nong ompih loh in hi thei keng",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nong ompih loh "
+       },
+       {
+        "ch": "Bm",
+        "tx": "in hi thei keng"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Na vang mubang ken ngai lua ing"
+      "l": "Na vang mubang ken ngai lua ing",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Na vang "
+       },
+       {
+        "ch": "A",
+        "tx": "mubang ken "
+       },
+       {
+        "ch": "D",
+        "tx": "ngai lua ing"
+       }
+      ]
      },
      {
       "c": "A Bm",
-      "l": "Ka kha'n nuam sa, ka kha tawldam"
+      "l": "Ka kha'n nuam sa, ka kha tawldam",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Ka kha'n nuam sa, "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ka kha tawldam"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Na vagliatna'n hong tuam ciang"
+      "l": "Na vagliatna'n hong tuam ciang",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Na "
+       },
+       {
+        "ch": "D",
+        "tx": "vagliatna'n hong tuam ciang"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Van Lau Kha Siangtho hong leeng in"
+      "l": "Van Lau Kha Siangtho hong leeng in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Van Lau Kha "
+       },
+       {
+        "ch": "Bm",
+        "tx": "Siangtho hong leeng in"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Ka siang ah hong tawlnga den in"
+      "l": "Ka siang ah hong tawlnga den in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ka siang "
+       },
+       {
+        "ch": "A",
+        "tx": "ah hong "
+       },
+       {
+        "ch": "D",
+        "tx": "tawlnga den in"
+       }
+      ]
      }
     ]
    },
@@ -2639,67 +6441,255 @@ var SONGS = [
     "lines": [
      {
       "c": "D Bm",
-      "l": "Hong lawng aw"
+      "l": "Hong lawng aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "lawng aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Hong lawng aw"
+      "l": "Hong lawng aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "lawng aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Hong lawng kik aw"
+      "l": "Hong lawng kik aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong lawng "
+       },
+       {
+        "ch": "Bm",
+        "tx": "kik aw"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kha Siangtho kei hong lawng aw"
+      "l": "Kha Siangtho kei hong lawng aw",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kha "
+       },
+       {
+        "ch": "A",
+        "tx": "Siangtho kei "
+       },
+       {
+        "ch": "D",
+        "tx": "hong lawng aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Hong sem aw"
+      "l": "Hong sem aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "sem aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Hong sem aw"
+      "l": "Hong sem aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "sem aw"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Na sep nop bang"
+      "l": "Na sep nop bang",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Na "
+       },
+       {
+        "ch": "A",
+        "tx": "sep "
+       },
+       {
+        "ch": "D",
+        "tx": "nop bang"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kei tung ah na hong sem aw"
+      "l": "Kei tung ah na hong sem aw",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kei tung "
+       },
+       {
+        "ch": "A",
+        "tx": "ah na "
+       },
+       {
+        "ch": "D",
+        "tx": "hong sem aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Hong khel aw"
+      "l": "Hong khel aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "khel aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Hong khel aw"
+      "l": "Hong khel aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "khel aw"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kei hong khel aw"
+      "l": "Kei hong khel aw",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kei "
+       },
+       {
+        "ch": "A",
+        "tx": "hong "
+       },
+       {
+        "ch": "D",
+        "tx": "khel aw"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kha Siangtho kei hong khel aw"
+      "l": "Kha Siangtho kei hong khel aw",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kha "
+       },
+       {
+        "ch": "A",
+        "tx": "Siangtho kei "
+       },
+       {
+        "ch": "D",
+        "tx": "hong khel aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Hong huh aw"
+      "l": "Hong huh aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "huh aw"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Hong huh aw"
+      "l": "Hong huh aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "huh aw"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kei hong huh aw"
+      "l": "Kei hong huh aw",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kei "
+       },
+       {
+        "ch": "A",
+        "tx": "hong "
+       },
+       {
+        "ch": "D",
+        "tx": "huh aw"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kha Siangtho kei hong huh aw"
+      "l": "Kha Siangtho kei hong huh aw",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kha "
+       },
+       {
+        "ch": "A",
+        "tx": "Siangtho kei "
+       },
+       {
+        "ch": "D",
+        "tx": "hong huh aw"
+       }
+      ]
      }
     ]
    }
@@ -2759,43 +6749,151 @@ var SONGS = [
     "lines": [
      {
       "c": "Bb F",
-      "l": "Ka kha'n hong lunggulh hi Topa"
+      "l": "Ka kha'n hong lunggulh hi Topa",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Ka kha'n hong "
+       },
+       {
+        "ch": "F",
+        "tx": "lunggulh hi Topa"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Nang omna mun bek nuam sa ing"
+      "l": "Nang omna mun bek nuam sa ing",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang omna mun "
+       },
+       {
+        "ch": "F",
+        "tx": "bek nuam sa ing"
+       }
+      ]
      },
      {
       "c": "Bb C",
-      "l": "Nang lo in lungnopna"
+      "l": "Nang lo in lungnopna",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang lo in "
+       },
+       {
+        "ch": "C",
+        "tx": "lungnopna"
+       }
+      ]
      },
      {
       "c": "Am Dm",
-      "l": "Kicing koi mah om kei"
+      "l": "Kicing koi mah om kei",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Kicing koi "
+       },
+       {
+        "ch": "Dm",
+        "tx": "mah om kei"
+       }
+      ]
      },
      {
       "c": "Bb Gm C",
-      "l": "Nang sung ah bittak hong sel aw"
+      "l": "Nang sung ah bittak hong sel aw",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang sung "
+       },
+       {
+        "ch": "Gm",
+        "tx": "ah bittak "
+       },
+       {
+        "ch": "C",
+        "tx": "hong sel aw"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Ka lametna bulpi na hi"
+      "l": "Ka lametna bulpi na hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Ka lametna "
+       },
+       {
+        "ch": "F",
+        "tx": "bulpi na hi"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Kong lunggulhna khang semsem hi"
+      "l": "Kong lunggulhna khang semsem hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Kong lunggulhna "
+       },
+       {
+        "ch": "F",
+        "tx": "khang semsem hi"
+       }
+      ]
      },
      {
       "c": "Bb C",
-      "l": "Nang bek kei hong huhpa"
+      "l": "Nang bek kei hong huhpa",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang bek kei "
+       },
+       {
+        "ch": "C",
+        "tx": "hong huhpa"
+       }
+      ]
      },
      {
       "c": "Am Dm",
-      "l": "Hehnem siam penpen pa"
+      "l": "Hehnem siam penpen pa",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Hehnem siam "
+       },
+       {
+        "ch": "Dm",
+        "tx": "penpen pa"
+       }
+      ]
      },
      {
       "c": "Bb Gm C",
-      "l": "Ka lawm hoih penpen nang na hi"
+      "l": "Ka lawm hoih penpen nang na hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Ka lawm "
+       },
+       {
+        "ch": "Gm",
+        "tx": "hoih penpen "
+       },
+       {
+        "ch": "C",
+        "tx": "nang na hi"
+       }
+      ]
      }
     ]
    },
@@ -2804,43 +6902,151 @@ var SONGS = [
     "lines": [
      {
       "c": "Bb F",
-      "l": "Sakhi te'n luitui luang sialsial"
+      "l": "Sakhi te'n luitui luang sialsial",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Sakhi te'n "
+       },
+       {
+        "ch": "F",
+        "tx": "luitui luang sialsial"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "A lunggulh bang'n nang kong lunggulh"
+      "l": "A lunggulh bang'n nang kong lunggulh",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "A lunggulh bang'n "
+       },
+       {
+        "ch": "F",
+        "tx": "nang kong lunggulh"
+       }
+      ]
      },
      {
       "c": "Bb C",
-      "l": "Nang bek ka thahatna"
+      "l": "Nang bek ka thahatna",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang bek ka "
+       },
+       {
+        "ch": "C",
+        "tx": "thahatna"
+       }
+      ]
      },
      {
       "c": "Am Dm",
-      "l": "Ka bangkim nang na hi"
+      "l": "Ka bangkim nang na hi",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Ka bangkim "
+       },
+       {
+        "ch": "Dm",
+        "tx": "nang na hi"
+       }
+      ]
      },
      {
       "c": "Bb Gm C",
-      "l": "Nang om le cin ka deih teng cing"
+      "l": "Nang om le cin ka deih teng cing",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang om "
+       },
+       {
+        "ch": "Gm",
+        "tx": "le cin ka "
+       },
+       {
+        "ch": "C",
+        "tx": "deih teng cing"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Nang lo tawh kei bang ka suak diam"
+      "l": "Nang lo tawh kei bang ka suak diam",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang lo tawh kei "
+       },
+       {
+        "ch": "F",
+        "tx": "bang ka suak diam"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Nang lo tawh bang ka sem zo diam"
+      "l": "Nang lo tawh bang ka sem zo diam",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang lo tawh bang "
+       },
+       {
+        "ch": "F",
+        "tx": "ka sem zo diam"
+       }
+      ]
      },
      {
       "c": "Bb C",
-      "l": "Nang lo'n kalsuan thei keng"
+      "l": "Nang lo'n kalsuan thei keng",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang lo'n "
+       },
+       {
+        "ch": "C",
+        "tx": "kalsuan thei keng"
+       }
+      ]
      },
      {
       "c": "Am Dm",
-      "l": "Nang lo'n mainawt thei kei"
+      "l": "Nang lo'n mainawt thei kei",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Nang lo'n "
+       },
+       {
+        "ch": "Dm",
+        "tx": "mainawt thei kei"
+       }
+      ]
      },
      {
       "c": "Bb Gm C",
-      "l": "Ka kisap pen nang bek na hi"
+      "l": "Ka kisap pen nang bek na hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Ka "
+       },
+       {
+        "ch": "Gm",
+        "tx": "kisap pen nang "
+       },
+       {
+        "ch": "C",
+        "tx": "bek na hi"
+       }
+      ]
      }
     ]
    },
@@ -2849,27 +7055,99 @@ var SONGS = [
     "lines": [
      {
       "c": "F C/E",
-      "l": "Khasiangtho aw, kei hong dim aw"
+      "l": "Khasiangtho aw, kei hong dim aw",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Khasiangtho aw, "
+       },
+       {
+        "ch": "C/E",
+        "tx": "kei hong dim aw"
+       }
+      ]
      },
      {
       "c": "Dm C Bb Gm",
-      "l": "Na aw nem tawh, kei hong hopih aw"
+      "l": "Na aw nem tawh, kei hong hopih aw",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Na aw "
+       },
+       {
+        "ch": "C",
+        "tx": "nem tawh, "
+       },
+       {
+        "ch": "Bb",
+        "tx": "kei hong "
+       },
+       {
+        "ch": "Gm",
+        "tx": "hopih aw"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Lampi hong hilh aw"
+      "l": "Lampi hong hilh aw",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Lampi hong hilh aw"
+       }
+      ]
      },
      {
       "c": "C/E Dm Gm",
-      "l": "Ka thanem ciang'n tha hong guan aw"
+      "l": "Ka thanem ciang'n tha hong guan aw",
+      "segs": [
+       {
+        "ch": "C/E",
+        "tx": "Ka "
+       },
+       {
+        "ch": "Dm",
+        "tx": "thanem ciang'n tha "
+       },
+       {
+        "ch": "Gm",
+        "tx": "hong guan aw"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Nang bek kong kisam pha hi"
+      "l": "Nang bek kong kisam pha hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nang bek kong "
+       },
+       {
+        "ch": "G",
+        "tx": "kisam pha hi"
+       }
+      ]
      },
      {
       "c": "Bb C Bb",
-      "l": "Ka lunggulh pen na hi"
+      "l": "Ka lunggulh pen na hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Ka "
+       },
+       {
+        "ch": "C",
+        "tx": "lunggulh pen "
+       },
+       {
+        "ch": "Bb",
+        "tx": "na hi"
+       }
+      ]
      }
     ]
    },
@@ -2878,19 +7156,59 @@ var SONGS = [
     "lines": [
      {
       "c": "Bb F",
-      "l": "Khasiangtho hong ki bua aw"
+      "l": "Khasiangtho hong ki bua aw",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Khasiangtho "
+       },
+       {
+        "ch": "F",
+        "tx": "hong ki bua aw"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Na vangliatna hong musak aw"
+      "l": "Na vangliatna hong musak aw",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Na vangliatna "
+       },
+       {
+        "ch": "F",
+        "tx": "hong musak aw"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Khasiangtho kei hong lawng aw"
+      "l": "Khasiangtho kei hong lawng aw",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Khasiangtho "
+       },
+       {
+        "ch": "F",
+        "tx": "kei hong lawng aw"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Ka khamit te hong honsak aw"
+      "l": "Ka khamit te hong honsak aw",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Ka khamit te "
+       },
+       {
+        "ch": "F",
+        "tx": "hong honsak aw"
+       }
+      ]
      }
     ]
    }
@@ -2941,31 +7259,89 @@ var SONGS = [
     "lines": [
      {
       "c": "F",
-      "l": "Bang hang in kei ka kampha a"
+      "l": "Bang hang in kei ka kampha a",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Bang hang in kei ka kampha a"
+       }
+      ]
      },
      {
       "c": "Bb Gm",
-      "l": "Bang hang in ken nuam ka sa"
+      "l": "Bang hang in ken nuam ka sa",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Bang hang in "
+       },
+       {
+        "ch": "Gm",
+        "tx": "ken nuam ka sa"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Bang hang in kei ka minthang a"
+      "l": "Bang hang in kei ka minthang a",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Bang hang in kei ka minthang a"
+       }
+      ]
      },
      {
       "c": "Gm C",
-      "l": "Bang thupi sak pen nong dot leh"
+      "l": "Bang thupi sak pen nong dot leh",
+      "segs": [
+       {
+        "ch": "Gm",
+        "tx": "Bang thupi sak "
+       },
+       {
+        "ch": "C",
+        "tx": "pen nong dot leh"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Ngai sin tua thu hong gen ning maw"
+      "l": "Ngai sin tua thu hong gen ning maw",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Ngai sin tua thu hong gen ning maw"
+       }
+      ]
      },
      {
       "c": "Bb Gm",
-      "l": "La ka sak theina hang maw"
+      "l": "La ka sak theina hang maw",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "La ka sak "
+       },
+       {
+        "ch": "Gm",
+        "tx": "theina hang maw"
+       }
+      ]
      },
      {
       "c": "C F",
-      "l": "Ka Honpa lawmpa Kumpipa hang ai ve"
+      "l": "Ka Honpa lawmpa Kumpipa hang ai ve",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ka Honpa lawmpa "
+       },
+       {
+        "ch": "F",
+        "tx": "Kumpipa hang ai ve"
+       }
+      ]
      }
     ]
    },
@@ -2974,31 +7350,89 @@ var SONGS = [
     "lines": [
      {
       "c": "F",
-      "l": "Ka khuakzin na a bei khit teh"
+      "l": "Ka khuakzin na a bei khit teh",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Ka khuakzin na a bei khit teh"
+       }
+      ]
      },
      {
       "c": "Bb Gm",
-      "l": "Hua mun ah ka tun tak teh"
+      "l": "Hua mun ah ka tun tak teh",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Hua mun ah "
+       },
+       {
+        "ch": "Gm",
+        "tx": "ka tun tak teh"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Zeisu maitang ka muh tak teh"
+      "l": "Zeisu maitang ka muh tak teh",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Zeisu maitang ka muh tak teh"
+       }
+      ]
      },
      {
       "c": "Gm C",
-      "l": "A khe mai ah bok ding kai ve"
+      "l": "A khe mai ah bok ding kai ve",
+      "segs": [
+       {
+        "ch": "Gm",
+        "tx": "A khe mai ah "
+       },
+       {
+        "ch": "C",
+        "tx": "bok ding kai ve"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Tua hun teh thugen thei kei ning"
+      "l": "Tua hun teh thugen thei kei ning",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Tua hun teh thugen thei kei ning"
+       }
+      ]
      },
      {
       "c": "Bb Gm",
-      "l": "Lasa thei kei kha mah ning"
+      "l": "Lasa thei kei kha mah ning",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Lasa thei "
+       },
+       {
+        "ch": "Gm",
+        "tx": "kei kha mah ning"
+       }
+      ]
      },
      {
       "c": "C F",
-      "l": "Ahih hang ka sut pelmawh ding khat hi ai ve"
+      "l": "Ahih hang ka sut pelmawh ding khat hi ai ve",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ahih hang ka sut "
+       },
+       {
+        "ch": "F",
+        "tx": "pelmawh ding khat hi ai ve"
+       }
+      ]
      }
     ]
    },
@@ -3007,23 +7441,101 @@ var SONGS = [
     "lines": [
      {
       "c": "Bb F",
-      "l": "Hong it ing Zeisu, hong it ing Zeisu"
+      "l": "Hong it ing Zeisu, hong it ing Zeisu",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Hong it ing Zeisu, "
+       },
+       {
+        "ch": "F",
+        "tx": "hong it ing Zeisu"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Kong itna nisim in khang sem sem hi"
+      "l": "Kong itna nisim in khang sem sem hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Kong itna nisim "
+       },
+       {
+        "ch": "C",
+        "tx": "in khang sem sem hi"
+       }
+      ]
      },
      {
       "c": "F Bb",
-      "l": "Ken bang thupi sak pen pen nong dot leh"
+      "l": "Ken bang thupi sak pen pen nong dot leh",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Ken bang thupi sak "
+       },
+       {
+        "ch": "Bb",
+        "tx": "pen pen nong dot leh"
+       }
+      ]
      },
      {
       "c": "F Dm Gm C F",
-      "l": "Hong it ing Zeisu, nang zong kei nong it hi"
+      "l": "Hong it ing Zeisu, nang zong kei nong it hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Hong it "
+       },
+       {
+        "ch": "Dm",
+        "tx": "ing "
+       },
+       {
+        "ch": "Gm",
+        "tx": "Zeisu, nang "
+       },
+       {
+        "ch": "C",
+        "tx": "zong kei "
+       },
+       {
+        "ch": "F",
+        "tx": "nong it hi"
+       }
+      ]
      },
      {
       "c": "Bb F Dm Gm C F",
-      "l": "Hong it ing Zeisu, nang zong kei nong it hi"
+      "l": "Hong it ing Zeisu, nang zong kei nong it hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Hong "
+       },
+       {
+        "ch": "F",
+        "tx": "it ing "
+       },
+       {
+        "ch": "Dm",
+        "tx": "Zeisu, "
+       },
+       {
+        "ch": "Gm",
+        "tx": "nang zong "
+       },
+       {
+        "ch": "C",
+        "tx": "kei nong "
+       },
+       {
+        "ch": "F",
+        "tx": "it hi"
+       }
+      ]
      }
     ]
    },
@@ -3032,23 +7544,101 @@ var SONGS = [
     "lines": [
      {
       "c": "Bb F",
-      "l": "Hong it ing Zeisu, hong it ing Zeisu"
+      "l": "Hong it ing Zeisu, hong it ing Zeisu",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Hong it ing Zeisu, "
+       },
+       {
+        "ch": "F",
+        "tx": "hong it ing Zeisu"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Nuam sing Zeisu, kei nong hot zen zen"
+      "l": "Nuam sing Zeisu, kei nong hot zen zen",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nuam sing Zeisu, "
+       },
+       {
+        "ch": "C",
+        "tx": "kei nong hot zen zen"
+       }
+      ]
      },
      {
       "c": "F Bb",
-      "l": "Tua ni zingsang hong tung pak leh ut sing"
+      "l": "Tua ni zingsang hong tung pak leh ut sing",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Tua ni zingsang hong "
+       },
+       {
+        "ch": "Bb",
+        "tx": "tung pak leh ut sing"
+       }
+      ]
      },
      {
       "c": "F Dm Gm C F",
-      "l": "Hong it ing Zeisu, nang zong kei nong it hi"
+      "l": "Hong it ing Zeisu, nang zong kei nong it hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Hong it "
+       },
+       {
+        "ch": "Dm",
+        "tx": "ing "
+       },
+       {
+        "ch": "Gm",
+        "tx": "Zeisu, nang "
+       },
+       {
+        "ch": "C",
+        "tx": "zong kei "
+       },
+       {
+        "ch": "F",
+        "tx": "nong it hi"
+       }
+      ]
      },
      {
       "c": "Bb F Dm Gm C F",
-      "l": "Hong it ing Zeisu, nang zong kei nong it hi"
+      "l": "Hong it ing Zeisu, nang zong kei nong it hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Hong "
+       },
+       {
+        "ch": "F",
+        "tx": "it ing "
+       },
+       {
+        "ch": "Dm",
+        "tx": "Zeisu, "
+       },
+       {
+        "ch": "Gm",
+        "tx": "nang zong "
+       },
+       {
+        "ch": "C",
+        "tx": "kei nong "
+       },
+       {
+        "ch": "F",
+        "tx": "it hi"
+       }
+      ]
      }
     ]
    }
@@ -3103,19 +7693,75 @@ var SONGS = [
     "lines": [
      {
       "c": "F#m D A",
-      "l": "A lamdang kei nong itna"
+      "l": "A lamdang kei nong itna",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "A "
+       },
+       {
+        "ch": "D",
+        "tx": "lamdang kei "
+       },
+       {
+        "ch": "A",
+        "tx": "nong itna"
+       }
+      ]
      },
      {
       "c": "F#m D A",
-      "l": "Kei thuak ding teng nong thuak"
+      "l": "Kei thuak ding teng nong thuak",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Kei thuak "
+       },
+       {
+        "ch": "D",
+        "tx": "ding teng "
+       },
+       {
+        "ch": "A",
+        "tx": "nong thuak"
+       }
+      ]
      },
      {
       "c": "F#m D A",
-      "l": "Si bang sansa ka mawhna"
+      "l": "Si bang sansa ka mawhna",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Si bang "
+       },
+       {
+        "ch": "D",
+        "tx": "sansa "
+       },
+       {
+        "ch": "A",
+        "tx": "ka mawhna"
+       }
+      ]
      },
      {
       "c": "F#m D A",
-      "l": "Vuk bang nong ngo sak zo"
+      "l": "Vuk bang nong ngo sak zo",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Vuk bang "
+       },
+       {
+        "ch": "D",
+        "tx": "nong ngo "
+       },
+       {
+        "ch": "A",
+        "tx": "sak zo"
+       }
+      ]
      }
     ]
    },
@@ -3124,19 +7770,75 @@ var SONGS = [
     "lines": [
      {
       "c": "F#m D A",
-      "l": "A lamdang nong hehpihna"
+      "l": "A lamdang nong hehpihna",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "A "
+       },
+       {
+        "ch": "D",
+        "tx": "lamdang nong "
+       },
+       {
+        "ch": "A",
+        "tx": "hehpihna"
+       }
+      ]
      },
      {
       "c": "F#m D A",
-      "l": "Tawntung ading kicing hi"
+      "l": "Tawntung ading kicing hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Tawntung "
+       },
+       {
+        "ch": "D",
+        "tx": "ading "
+       },
+       {
+        "ch": "A",
+        "tx": "kicing hi"
+       }
+      ]
      },
      {
       "c": "F#m D A",
-      "l": "Nong sep sak hi a vekpi'n"
+      "l": "Nong sep sak hi a vekpi'n",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Nong sep "
+       },
+       {
+        "ch": "D",
+        "tx": "sak hi "
+       },
+       {
+        "ch": "A",
+        "tx": "a vekpi'n"
+       }
+      ]
      },
      {
       "c": "F#m D A",
-      "l": "Na thumanna kip hi"
+      "l": "Na thumanna kip hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Na "
+       },
+       {
+        "ch": "D",
+        "tx": "thumanna "
+       },
+       {
+        "ch": "A",
+        "tx": "kip hi"
+       }
+      ]
      }
     ]
    },
@@ -3145,15 +7847,37 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "En un, leitung mawhna teng"
+      "l": "En un, leitung mawhna teng",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "En un, leitung mawhna teng"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "A puakhia Pasian Tuuno"
+      "l": "A puakhia Pasian Tuuno",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "A puakhia Pasian Tuuno"
+       }
+      ]
      },
      {
       "c": "F#m E",
-      "l": "Kilawm hi, na kilawm hi"
+      "l": "Kilawm hi, na kilawm hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Kilawm hi, "
+       },
+       {
+        "ch": "E",
+        "tx": "na kilawm hi"
+       }
+      ]
      }
     ]
    },
@@ -3162,27 +7886,71 @@ var SONGS = [
     "lines": [
      {
       "c": "A",
-      "l": "Min khempeuh lak pan ngaih pen"
+      "l": "Min khempeuh lak pan ngaih pen",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Min khempeuh lak pan ngaih pen"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Phat ding in kilawm pen"
+      "l": "Phat ding in kilawm pen",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Phat ding in kilawm pen"
+       }
+      ]
      },
      {
       "c": "F#m E",
-      "l": "To Zeisu, To Zeisu"
+      "l": "To Zeisu, To Zeisu",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "To Zeisu, "
+       },
+       {
+        "ch": "E",
+        "tx": "To Zeisu"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Kumpi te tung Kumpi"
+      "l": "Kumpi te tung Kumpi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Kumpi te tung Kumpi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Pahtawi ding kilawm pen"
+      "l": "Pahtawi ding kilawm pen",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Pahtawi ding kilawm pen"
+       }
+      ]
      },
      {
       "c": "F#m E",
-      "l": "Pasian Tuuno, na kilawm hi"
+      "l": "Pasian Tuuno, na kilawm hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Pasian "
+       },
+       {
+        "ch": "E",
+        "tx": "Tuuno, na kilawm hi"
+       }
+      ]
      }
     ]
    },
@@ -3209,15 +7977,57 @@ var SONGS = [
     "lines": [
      {
       "c": "F#m D A",
-      "l": "Phat ding pahtawi ding, kilawm Tuuno Zeisu"
+      "l": "Phat ding pahtawi ding, kilawm Tuuno Zeisu",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Phat ding "
+       },
+       {
+        "ch": "D",
+        "tx": "pahtawi ding, kilawm "
+       },
+       {
+        "ch": "A",
+        "tx": "Tuuno Zeisu"
+       }
+      ]
      },
      {
       "c": "F#m D A",
-      "l": "Phat ding pahtawi ding, kilawm Zeisu"
+      "l": "Phat ding pahtawi ding, kilawm Zeisu",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Phat ding "
+       },
+       {
+        "ch": "D",
+        "tx": "pahtawi ding, "
+       },
+       {
+        "ch": "A",
+        "tx": "kilawm Zeisu"
+       }
+      ]
      },
      {
       "c": "F#m D A",
-      "l": "Phat ding pahtawi ding, kilawm Tuuno Zeisu"
+      "l": "Phat ding pahtawi ding, kilawm Tuuno Zeisu",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Phat ding "
+       },
+       {
+        "ch": "D",
+        "tx": "pahtawi ding, kilawm "
+       },
+       {
+        "ch": "A",
+        "tx": "Tuuno Zeisu"
+       }
+      ]
      }
     ]
    }
@@ -3277,27 +8087,87 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Ka kha aw na Topa phat in"
+      "l": "Ka kha aw na Topa phat in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka kha aw na Topa phat in"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Na thahatna khempeuh tawh"
+      "l": "Na thahatna khempeuh tawh",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Na "
+       },
+       {
+        "ch": "D",
+        "tx": "thahatna khempeuh tawh"
+       }
+      ]
      },
      {
       "c": "D Bm A",
-      "l": "A ngei bang lo in, naakpi tak phat in"
+      "l": "A ngei bang lo in, naakpi tak phat in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "A ngei bang "
+       },
+       {
+        "ch": "Bm",
+        "tx": "lo in, "
+       },
+       {
+        "ch": "A",
+        "tx": "naakpi tak phat in"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Nang hong nei hong bawl amah hi"
+      "l": "Nang hong nei hong bawl amah hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nang hong nei hong bawl amah hi"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Hong damsak, hong laamsak Pa hi"
+      "l": "Hong damsak, hong laamsak Pa hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hong damsak, hong "
+       },
+       {
+        "ch": "D",
+        "tx": "laamsak Pa hi"
+       }
+      ]
      },
      {
       "c": "D A D",
-      "l": "Amin phat cim ken, na thahatna amah hi"
+      "l": "Amin phat cim ken, na thahatna amah hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Amin phat cim "
+       },
+       {
+        "ch": "A",
+        "tx": "ken, na "
+       },
+       {
+        "ch": "D",
+        "tx": "thahatna amah hi"
+       }
+      ]
      }
     ]
    },
@@ -3306,19 +8176,59 @@ var SONGS = [
     "lines": [
      {
       "c": "Bm G",
-      "l": "A migitna mangngilh ngei ken"
+      "l": "A migitna mangngilh ngei ken",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "A migitna "
+       },
+       {
+        "ch": "G",
+        "tx": "mangngilh ngei ken"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Hong hehpihna phawk den in"
+      "l": "Hong hehpihna phawk den in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Hong "
+       },
+       {
+        "ch": "A",
+        "tx": "hehpihna phawk den in"
+       }
+      ]
      },
      {
       "c": "Bm G",
-      "l": "Amin siangtho pahtawi in"
+      "l": "Amin siangtho pahtawi in",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Amin siangtho "
+       },
+       {
+        "ch": "G",
+        "tx": "pahtawi in"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Ka kha aw Topa phat in"
+      "l": "Ka kha aw Topa phat in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka kha aw "
+       },
+       {
+        "ch": "A",
+        "tx": "Topa phat in"
+       }
+      ]
      }
     ]
    },
@@ -3327,31 +8237,81 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Ka lungsim ka pumpi ka kha aw"
+      "l": "Ka lungsim ka pumpi ka kha aw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka lungsim ka pumpi ka kha aw"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Na Topa minphatna la sa in"
+      "l": "Na Topa minphatna la sa in",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Na Topa minphatna la sa in"
+       }
+      ]
      },
      {
       "c": "G A",
-      "l": "Hong itna kip hi, a khang a khang in, kipden hi"
+      "l": "Hong itna kip hi, a khang a khang in, kipden hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hong itna kip hi, a "
+       },
+       {
+        "ch": "A",
+        "tx": "khang a khang in, kipden hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Ka lu zang pan, ka khemuk dong ah"
+      "l": "Ka lu zang pan, ka khemuk dong ah",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka lu zang pan, ka khemuk dong ah"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Dikna leh hehpihna'n hong tuam hi"
+      "l": "Dikna leh hehpihna'n hong tuam hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Dikna leh hehpihna'n hong tuam hi"
+       }
+      ]
      },
      {
       "c": "G A",
-      "l": "Ka sung ka pua aw, na Topa phat in, a tawntung"
+      "l": "Ka sung ka pua aw, na Topa phat in, a tawntung",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ka sung ka pua aw, na "
+       },
+       {
+        "ch": "A",
+        "tx": "Topa phat in, a tawntung"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Ka kha aw Topa phat in"
+      "l": "Ka kha aw Topa phat in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka kha aw Topa phat in"
+       }
+      ]
      }
     ]
    },
@@ -3428,19 +8388,59 @@ var SONGS = [
     "lines": [
      {
       "c": "A Bm",
-      "l": "Topa kei nong ompihna in"
+      "l": "Topa kei nong ompihna in",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Topa kei nong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ompihna in"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Ka nunna ka kisap pen hi"
+      "l": "Ka nunna ka kisap pen hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka nunna ka "
+       },
+       {
+        "ch": "A",
+        "tx": "kisap pen hi"
+       }
+      ]
      },
      {
       "c": "A Bm",
-      "l": "Topa kei nong ompihna in"
+      "l": "Topa kei nong ompihna in",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Topa kei nong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ompihna in"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Kei ading thupi pen hi"
+      "l": "Kei ading thupi pen hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Kei ading "
+       },
+       {
+        "ch": "A",
+        "tx": "thupi pen hi"
+       }
+      ]
      }
     ]
    },
@@ -3449,19 +8449,59 @@ var SONGS = [
     "lines": [
      {
       "c": "A Bm",
-      "l": "Topa kei nong ompihna in"
+      "l": "Topa kei nong ompihna in",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Topa kei nong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ompihna in"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Launa teng nong hepkhiat sak hi"
+      "l": "Launa teng nong hepkhiat sak hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Launa teng nong "
+       },
+       {
+        "ch": "A",
+        "tx": "hepkhiat sak hi"
+       }
+      ]
      },
      {
       "c": "A Bm",
-      "l": "Topa kei nong ompihna in"
+      "l": "Topa kei nong ompihna in",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Topa kei nong "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ompihna in"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Na khempeuh tung gualzawhna hi"
+      "l": "Na khempeuh tung gualzawhna hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Na khempeuh tung "
+       },
+       {
+        "ch": "A",
+        "tx": "gualzawhna hi"
+       }
+      ]
      }
     ]
    },
@@ -3470,35 +8510,123 @@ var SONGS = [
     "lines": [
      {
       "c": "A Bm",
-      "l": "Mualsang pen ah nang na om hi"
+      "l": "Mualsang pen ah nang na om hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Mualsang pen ah "
+       },
+       {
+        "ch": "Bm",
+        "tx": "nang na om hi"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Guamthuk sung zong nang na om hi"
+      "l": "Guamthuk sung zong nang na om hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Guamthuk sung zong "
+       },
+       {
+        "ch": "A",
+        "tx": "nang na om hi"
+       }
+      ]
      },
      {
       "c": "F#m F# Bm",
-      "l": "Ka nopsak hun ka dah hun ciang in"
+      "l": "Ka nopsak hun ka dah hun ciang in",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Ka nopsak "
+       },
+       {
+        "ch": "F#",
+        "tx": "hun ka dah "
+       },
+       {
+        "ch": "Bm",
+        "tx": "hun ciang in"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Topa kei nong ompih den hi"
+      "l": "Topa kei nong ompih den hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Topa kei nong "
+       },
+       {
+        "ch": "A",
+        "tx": "ompih den hi"
+       }
+      ]
      },
      {
       "c": "A Bm",
-      "l": "Midik leh misia cih deidan neilo"
+      "l": "Midik leh misia cih deidan neilo",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Midik leh misia "
+       },
+       {
+        "ch": "Bm",
+        "tx": "cih deidan neilo"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Mi khempeuh tung nitang guah zu sak hi"
+      "l": "Mi khempeuh tung nitang guah zu sak hi",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Mi khempeuh tung "
+       },
+       {
+        "ch": "A",
+        "tx": "nitang guah zu sak hi"
+       }
+      ]
      },
      {
       "c": "F#m F# Bm",
-      "l": "A thahat a thanem mi khempeuh tung"
+      "l": "A thahat a thanem mi khempeuh tung",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "A thahat "
+       },
+       {
+        "ch": "F#",
+        "tx": "a thanem "
+       },
+       {
+        "ch": "Bm",
+        "tx": "mi khempeuh tung"
+       }
+      ]
      },
      {
       "c": "E A",
-      "l": "Kikhel ngeilo Topa itna"
+      "l": "Kikhel ngeilo Topa itna",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Kikhel ngeilo "
+       },
+       {
+        "ch": "A",
+        "tx": "Topa itna"
+       }
+      ]
      }
     ]
    },
@@ -3574,35 +8702,107 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Van a leeng vasate'n"
+      "l": "Van a leeng vasate'n",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Van a leeng vasate'n"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Khai tuh lo, an zong la lo pi"
+      "l": "Khai tuh lo, an zong la lo pi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Khai tuh lo, an "
+       },
+       {
+        "ch": "D",
+        "tx": "zong la lo pi"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Vantung a ka Pa in"
+      "l": "Vantung a ka Pa in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Vantung a "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ka Pa in"
+       }
+      ]
      },
      {
       "c": "A D",
-      "l": "Khat bek mawk kiat sak tuan kei"
+      "l": "Khat bek mawk kiat sak tuan kei",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Khat bek mawk "
+       },
+       {
+        "ch": "D",
+        "tx": "kiat sak tuan kei"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Bang hang in ka lungkham in"
+      "l": "Bang hang in ka lungkham in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Bang hang in ka lungkham in"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Lunghimawh in om ding ka hiam?"
+      "l": "Lunghimawh in om ding ka hiam?",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Lunghimawh in "
+       },
+       {
+        "ch": "D",
+        "tx": "om ding ka hiam?"
+       }
+      ]
      },
      {
       "c": "D Bm",
-      "l": "Vantung a ka Pa in"
+      "l": "Vantung a ka Pa in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Vantung a "
+       },
+       {
+        "ch": "Bm",
+        "tx": "ka Pa in"
+       }
+      ]
      },
      {
       "c": "A D",
-      "l": "Hong tasam sak lo ngei ding"
+      "l": "Hong tasam sak lo ngei ding",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Hong tasam "
+       },
+       {
+        "ch": "D",
+        "tx": "sak lo ngei ding"
+       }
+      ]
      }
     ]
    },
@@ -3611,35 +8811,107 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Ka kisap khempeuh"
+      "l": "Ka kisap khempeuh",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka kisap khempeuh"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Vantung ah ka Pa in nei hi"
+      "l": "Vantung ah ka Pa in nei hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Vantung ah ka "
+       },
+       {
+        "ch": "D",
+        "tx": "Pa in nei hi"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Ka lunggulh khempeuh"
+      "l": "Ka lunggulh khempeuh",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Ka lunggulh khempeuh"
+       }
+      ]
      },
      {
       "c": "A D",
-      "l": "Aman thei hong sik den hi"
+      "l": "Aman thei hong sik den hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Aman thei "
+       },
+       {
+        "ch": "D",
+        "tx": "hong sik den hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Tapa khat neih sun"
+      "l": "Tapa khat neih sun",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Tapa khat neih sun"
+       }
+      ]
      },
      {
       "c": "G D A/C# Bm",
-      "l": "Haza lo in hong pia Pa in"
+      "l": "Haza lo in hong pia Pa in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Haza "
+       },
+       {
+        "ch": "D",
+        "tx": "lo in "
+       },
+       {
+        "ch": "A/C#",
+        "tx": "hong pia "
+       },
+       {
+        "ch": "Bm",
+        "tx": "Pa in"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Adang na khempeuh zong"
+      "l": "Adang na khempeuh zong",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Adang na khempeuh zong"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Hong pia lo in, om ding a hiam?"
+      "l": "Hong pia lo in, om ding a hiam?",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hong pia lo in, "
+       },
+       {
+        "ch": "D",
+        "tx": "om ding a hiam?"
+       }
+      ]
      }
     ]
    },
@@ -3665,11 +8937,39 @@ var SONGS = [
     "lines": [
      {
       "c": "D G D",
-      "l": "Pasian gam leh dikna, zong masa ning"
+      "l": "Pasian gam leh dikna, zong masa ning",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Pasian gam "
+       },
+       {
+        "ch": "G",
+        "tx": "leh dikna, "
+       },
+       {
+        "ch": "D",
+        "tx": "zong masa ning"
+       }
+      ]
      },
      {
       "c": "Bm A D",
-      "l": "Adang na khempeuh te, hong piakthuah ding hi"
+      "l": "Adang na khempeuh te, hong piakthuah ding hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Adang na "
+       },
+       {
+        "ch": "A",
+        "tx": "khempeuh te, hong "
+       },
+       {
+        "ch": "D",
+        "tx": "piakthuah ding hi"
+       }
+      ]
      }
     ]
    },
@@ -3678,11 +8978,39 @@ var SONGS = [
     "lines": [
      {
       "c": "D G D",
-      "l": "Adang na khempeuh te, hong piakthuah ding hi"
+      "l": "Adang na khempeuh te, hong piakthuah ding hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Adang na "
+       },
+       {
+        "ch": "G",
+        "tx": "khempeuh te, hong "
+       },
+       {
+        "ch": "D",
+        "tx": "piakthuah ding hi"
+       }
+      ]
      },
      {
       "c": "Bm A D",
-      "l": "Adang na khempeuh te, hong piakthuah ding hi"
+      "l": "Adang na khempeuh te, hong piakthuah ding hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Adang na "
+       },
+       {
+        "ch": "A",
+        "tx": "khempeuh te, hong "
+       },
+       {
+        "ch": "D",
+        "tx": "piakthuah ding hi"
+       }
+      ]
      }
     ]
    }
@@ -3754,43 +9082,127 @@ var SONGS = [
     "lines": [
      {
       "c": "C",
-      "l": "Kei mimawh ka nuntak na"
+      "l": "Kei mimawh ka nuntak na",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Kei mimawh ka nuntak na"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Nong itna ka ngaihsut ciang"
+      "l": "Nong itna ka ngaihsut ciang",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Nong itna ka ngaihsut ciang"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Hampha lua ing e, ka to Zeisu hangin"
+      "l": "Hampha lua ing e, ka to Zeisu hangin",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Hampha lua "
+       },
+       {
+        "ch": "G",
+        "tx": "ing e, ka to "
+       },
+       {
+        "ch": "C",
+        "tx": "Zeisu hangin"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Amah na asem dingin"
+      "l": "Amah na asem dingin",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Amah na asem dingin"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Ka nunna hong tel man in"
+      "l": "Ka nunna hong tel man in",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Ka nunna hong tel man in"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Mi nasem hilo, Topa nasem ka hi"
+      "l": "Mi nasem hilo, Topa nasem ka hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Mi nasem "
+       },
+       {
+        "ch": "G",
+        "tx": "hilo, Topa "
+       },
+       {
+        "ch": "C",
+        "tx": "nasem ka hi"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Leitung hamphatna tuam tuam"
+      "l": "Leitung hamphatna tuam tuam",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Leitung hamphatna tuam tuam"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Ka et khak, ka khuadak ciang"
+      "l": "Ka et khak, ka khuadak ciang",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Ka et khak, ka khuadak ciang"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Khat vei vei ciangin, ka tha nem khazel e"
+      "l": "Khat vei vei ciangin, ka tha nem khazel e",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Khat vei vei "
+       },
+       {
+        "ch": "G",
+        "tx": "ciangin, ka tha "
+       },
+       {
+        "ch": "C",
+        "tx": "nem khazel e"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Na khempeuh apiang sakpa"
+      "l": "Na khempeuh apiang sakpa",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Na khempeuh apiang sakpa"
+       }
+      ]
      }
     ]
    },
@@ -3799,35 +9211,99 @@ var SONGS = [
     "lines": [
      {
       "c": "C",
-      "l": "Honpa Zeisu hotkhiatna, theilo khuamialpi sungah"
+      "l": "Honpa Zeisu hotkhiatna, theilo khuamialpi sungah",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Honpa Zeisu hotkhiatna, theilo khuamialpi sungah"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Mawhna sungah, siding ka om laitak"
+      "l": "Mawhna sungah, siding ka om laitak",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Mawhna sungah, siding ka om laitak"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Tu-in honpa Zeisu hang, suahtakna tu'n ka ngahzo"
+      "l": "Tu-in honpa Zeisu hang, suahtakna tu'n ka ngahzo",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Tu-in honpa "
+       },
+       {
+        "ch": "G",
+        "tx": "Zeisu hang, "
+       },
+       {
+        "ch": "C",
+        "tx": "suahtakna tu'n ka ngahzo"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Hampha zensing maw, nuam lawm lawm sing maw"
+      "l": "Hampha zensing maw, nuam lawm lawm sing maw",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Hampha zensing maw, nuam lawm lawm sing maw"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Kei lel tak kanunna aw, nak hamphat zen mah sing maw"
+      "l": "Kei lel tak kanunna aw, nak hamphat zen mah sing maw",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Kei lel tak kanunna aw, nak hamphat zen mah sing maw"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Mi hizah lai ah, kei tang tel banglel tak"
+      "l": "Mi hizah lai ah, kei tang tel banglel tak",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Mi hizah "
+       },
+       {
+        "ch": "G",
+        "tx": "lai ah, kei tang "
+       },
+       {
+        "ch": "C",
+        "tx": "tel banglel tak"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Ama hong theihkhak kahih, hong phawkkhak kahih sese"
+      "l": "Ama hong theihkhak kahih, hong phawkkhak kahih sese",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ama hong theihkhak kahih, hong phawkkhak kahih sese"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Nuam zen mah singmaw, nuam lawm lawm sing maw"
+      "l": "Nuam zen mah singmaw, nuam lawm lawm sing maw",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Nuam zen mah singmaw, nuam lawm lawm sing maw"
+       }
+      ]
      }
     ]
    },
@@ -3836,19 +9312,55 @@ var SONGS = [
     "lines": [
      {
       "c": "A#",
-      "l": "Na nasem dingin"
+      "l": "Na nasem dingin",
+      "segs": [
+       {
+        "ch": "A#",
+        "tx": "Na nasem dingin"
+       }
+      ]
      },
      {
       "c": "F G",
-      "l": "Nong teel manin, nuam lua ing"
+      "l": "Nong teel manin, nuam lua ing",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nong teel "
+       },
+       {
+        "ch": "G",
+        "tx": "manin, nuam lua ing"
+       }
+      ]
      },
      {
       "c": "A#",
-      "l": "Na nasem dingin"
+      "l": "Na nasem dingin",
+      "segs": [
+       {
+        "ch": "A#",
+        "tx": "Na nasem dingin"
+       }
+      ]
      },
      {
       "c": "F G A",
-      "l": "Nong teel manin, hampha lua ing"
+      "l": "Nong teel manin, hampha lua ing",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nong teel "
+       },
+       {
+        "ch": "G",
+        "tx": "manin, "
+       },
+       {
+        "ch": "A",
+        "tx": "hampha lua ing"
+       }
+      ]
      }
     ]
    },
@@ -3857,51 +9369,183 @@ var SONGS = [
     "lines": [
      {
       "c": "D A",
-      "l": "A bawlpa ka neih a kipan"
+      "l": "A bawlpa ka neih a kipan",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "A bawlpa ka "
+       },
+       {
+        "ch": "A",
+        "tx": "neih a kipan"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "Hampha lua ing e"
+      "l": "Hampha lua ing e",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Hampha lua ing e"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "A hau pen ka hih lam ka kiphawk hi"
+      "l": "A hau pen ka hih lam ka kiphawk hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A hau pen "
+       },
+       {
+        "ch": "G",
+        "tx": "ka hih lam "
+       },
+       {
+        "ch": "C",
+        "tx": "ka kiphawk hi"
+       }
+      ]
      },
      {
       "c": "F#m Bm",
-      "l": "Hampha zen mah sing maw"
+      "l": "Hampha zen mah sing maw",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Hampha zen "
+       },
+       {
+        "ch": "Bm",
+        "tx": "mah sing maw"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Topa itna lian lua e, zailua sa'ng"
+      "l": "Topa itna lian lua e, zailua sa'ng",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Topa "
+       },
+       {
+        "ch": "A",
+        "tx": "itna lian lua "
+       },
+       {
+        "ch": "D",
+        "tx": "e, zailua sa'ng"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Hampha lua ing e"
+      "l": "Hampha lua ing e",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Hampha "
+       },
+       {
+        "ch": "G",
+        "tx": "lua ing e"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Lungdam lua ing e"
+      "l": "Lungdam lua ing e",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Lungdam "
+       },
+       {
+        "ch": "A",
+        "tx": "lua ing e"
+       }
+      ]
      },
      {
       "c": "Em Am",
-      "l": "Hampha zen mah sing maw"
+      "l": "Hampha zen mah sing maw",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Hampha zen "
+       },
+       {
+        "ch": "Am",
+        "tx": "mah sing maw"
+       }
+      ]
      },
      {
       "c": "F#m Bm",
-      "l": "A nungta ka to Zeisu hangin"
+      "l": "A nungta ka to Zeisu hangin",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "A nungta ka "
+       },
+       {
+        "ch": "Bm",
+        "tx": "to Zeisu hangin"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Topa itna lian lua e, zailua sa'ng"
+      "l": "Topa itna lian lua e, zailua sa'ng",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Topa "
+       },
+       {
+        "ch": "G",
+        "tx": "itna lian lua "
+       },
+       {
+        "ch": "C",
+        "tx": "e, zailua sa'ng"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Mi hampha penpen tu'n, ka hi"
+      "l": "Mi hampha penpen tu'n, ka hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Mi "
+       },
+       {
+        "ch": "A",
+        "tx": "hampha penpen "
+       },
+       {
+        "ch": "D",
+        "tx": "tu'n, ka hi"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Lungdam lua ing e"
+      "l": "Lungdam lua ing e",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Lungdam "
+       },
+       {
+        "ch": "G",
+        "tx": "lua ing e"
+       }
+      ]
      }
     ]
    },
@@ -3910,19 +9554,75 @@ var SONGS = [
     "lines": [
      {
       "c": "Em Am",
-      "l": "A nungta ka to Zeisu hangin"
+      "l": "A nungta ka to Zeisu hangin",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "A nungta ka "
+       },
+       {
+        "ch": "Am",
+        "tx": "to Zeisu hangin"
+       }
+      ]
      },
      {
       "c": "G A D Bm",
-      "l": "Hampha zenmah singmaw, hampha zensing"
+      "l": "Hampha zenmah singmaw, hampha zensing",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hampha "
+       },
+       {
+        "ch": "A",
+        "tx": "zenmah "
+       },
+       {
+        "ch": "D",
+        "tx": "singmaw, "
+       },
+       {
+        "ch": "Bm",
+        "tx": "hampha zensing"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Mi hampha penpen tu'n, ka hi"
+      "l": "Mi hampha penpen tu'n, ka hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Mi "
+       },
+       {
+        "ch": "G",
+        "tx": "hampha penpen "
+       },
+       {
+        "ch": "C",
+        "tx": "tu'n, ka hi"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Hampha zenmah singmaw, hampha lua ing"
+      "l": "Hampha zenmah singmaw, hampha lua ing",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hampha "
+       },
+       {
+        "ch": "A",
+        "tx": "zenmah singmaw, "
+       },
+       {
+        "ch": "D",
+        "tx": "hampha lua ing"
+       }
+      ]
      }
     ]
    }
@@ -3998,31 +9698,105 @@ var SONGS = [
     "lines": [
      {
       "c": "E",
-      "l": "Itna tawh ki dim Pasian"
+      "l": "Itna tawh ki dim Pasian",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Itna tawh ki dim Pasian"
+       }
+      ]
      },
      {
       "c": "A B E",
-      "l": "Na thuman tawntung hi"
+      "l": "Na thuman tawntung hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Na "
+       },
+       {
+        "ch": "B",
+        "tx": "thuman "
+       },
+       {
+        "ch": "E",
+        "tx": "tawntung hi"
+       }
+      ]
      },
      {
       "c": "C#m B",
-      "l": "Sim zawh loh ding nong piak, thupha ki cing"
+      "l": "Sim zawh loh ding nong piak, thupha ki cing",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Sim zawh loh ding nong "
+       },
+       {
+        "ch": "B",
+        "tx": "piak, thupha ki cing"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Na hehpihna hang bek tawh"
+      "l": "Na hehpihna hang bek tawh",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Na hehpihna hang bek tawh"
+       }
+      ]
      },
      {
       "c": "A B E",
-      "l": "Hih ciang nong tonpih hi"
+      "l": "Hih ciang nong tonpih hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Hih ciang "
+       },
+       {
+        "ch": "B",
+        "tx": "nong "
+       },
+       {
+        "ch": "E",
+        "tx": "tonpih hi"
+       }
+      ]
      },
      {
       "c": "F#m B",
-      "l": "Na khut tawh kei nong len, kip tawntung hi"
+      "l": "Na khut tawh kei nong len, kip tawntung hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Na khut tawh kei nong "
+       },
+       {
+        "ch": "B",
+        "tx": "len, kip tawntung hi"
+       }
+      ]
      },
      {
       "c": "A B E",
-      "l": "Lungdamna tawh, na min kong pahtawi hi"
+      "l": "Lungdamna tawh, na min kong pahtawi hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Lungdamna "
+       },
+       {
+        "ch": "B",
+        "tx": "tawh, na min kong "
+       },
+       {
+        "ch": "E",
+        "tx": "pahtawi hi"
+       }
+      ]
      }
     ]
    },
@@ -4031,31 +9805,105 @@ var SONGS = [
     "lines": [
      {
       "c": "E",
-      "l": "Ka mai ah a pai Pasian"
+      "l": "Ka mai ah a pai Pasian",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka mai ah a pai Pasian"
+       }
+      ]
      },
      {
       "c": "A B E",
-      "l": "Nong makaih tawntung hi"
+      "l": "Nong makaih tawntung hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Nong "
+       },
+       {
+        "ch": "B",
+        "tx": "makaih "
+       },
+       {
+        "ch": "E",
+        "tx": "tawntung hi"
+       }
+      ]
      },
      {
       "c": "C#m B",
-      "l": "Ka lampite, nong hon sak tawntung hi"
+      "l": "Ka lampite, nong hon sak tawntung hi",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Ka lampite, nong "
+       },
+       {
+        "ch": "B",
+        "tx": "hon sak tawntung hi"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Ka ngaihsutna kheng vaal in"
+      "l": "Ka ngaihsutna kheng vaal in",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Ka ngaihsutna kheng vaal in"
+       }
+      ]
      },
      {
       "c": "A B E",
-      "l": "Ka theih na sang hoih zaw'n"
+      "l": "Ka theih na sang hoih zaw'n",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Ka theih "
+       },
+       {
+        "ch": "B",
+        "tx": "na sang "
+       },
+       {
+        "ch": "E",
+        "tx": "hoih zaw'n"
+       }
+      ]
      },
      {
       "c": "F#m B",
-      "l": "Na lian tampi, nong sepsak khin zo hi"
+      "l": "Na lian tampi, nong sepsak khin zo hi",
+      "segs": [
+       {
+        "ch": "F#m",
+        "tx": "Na lian tampi, nong "
+       },
+       {
+        "ch": "B",
+        "tx": "sepsak khin zo hi"
+       }
+      ]
      },
      {
       "c": "A B E",
-      "l": "Lungdamna tawh na min kong pahtawi hi"
+      "l": "Lungdamna tawh na min kong pahtawi hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Lungdamna "
+       },
+       {
+        "ch": "B",
+        "tx": "tawh na min kong "
+       },
+       {
+        "ch": "E",
+        "tx": "pahtawi hi"
+       }
+      ]
      }
     ]
    },
@@ -4064,31 +9912,105 @@ var SONGS = [
     "lines": [
      {
       "c": "A E",
-      "l": "Hong cing hong kem den Pasian"
+      "l": "Hong cing hong kem den Pasian",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Hong cing hong "
+       },
+       {
+        "ch": "E",
+        "tx": "kem den Pasian"
+       }
+      ]
      },
      {
       "c": "B C#m",
-      "l": "Na khempeuh ah na hoih hi"
+      "l": "Na khempeuh ah na hoih hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Na khempeuh "
+       },
+       {
+        "ch": "C#m",
+        "tx": "ah na hoih hi"
+       }
+      ]
      },
      {
       "c": "A E B",
-      "l": "Na molhtum leh ciangkhut in, ka lungmuanna"
+      "l": "Na molhtum leh ciangkhut in, ka lungmuanna",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Na molhtum "
+       },
+       {
+        "ch": "E",
+        "tx": "leh ciangkhut in, "
+       },
+       {
+        "ch": "B",
+        "tx": "ka lungmuanna"
+       }
+      ]
      },
      {
       "c": "A E",
-      "l": "Ka muh ngei nai loh thupha"
+      "l": "Ka muh ngei nai loh thupha",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Ka muh ngei "
+       },
+       {
+        "ch": "E",
+        "tx": "nai loh thupha"
+       }
+      ]
      },
      {
       "c": "B C#m",
-      "l": "Ka zaak ngei nai loh thupha"
+      "l": "Ka zaak ngei nai loh thupha",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Ka zaak ngei "
+       },
+       {
+        "ch": "C#m",
+        "tx": "nai loh thupha"
+       }
+      ]
      },
      {
       "c": "A E B",
-      "l": "Mite'n piang theih ding, a up zawh loh thupha"
+      "l": "Mite'n piang theih ding, a up zawh loh thupha",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Mite'n piang "
+       },
+       {
+        "ch": "E",
+        "tx": "theih ding, a up "
+       },
+       {
+        "ch": "B",
+        "tx": "zawh loh thupha"
+       }
+      ]
      },
      {
       "c": "C#m",
-      "l": "Kei nong piak thuah lai hi"
+      "l": "Kei nong piak thuah lai hi",
+      "segs": [
+       {
+        "ch": "C#m",
+        "tx": "Kei nong piak thuah lai hi"
+       }
+      ]
      }
     ]
    },
@@ -4110,19 +10032,83 @@ var SONGS = [
     "lines": [
      {
       "c": "A E B C#m",
-      "l": "Nang a ding a haksa, Na khat bek zong om kei"
+      "l": "Nang a ding a haksa, Na khat bek zong om kei",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Nang a ding "
+       },
+       {
+        "ch": "E",
+        "tx": "a haksa, "
+       },
+       {
+        "ch": "B",
+        "tx": "Na khat bek "
+       },
+       {
+        "ch": "C#m",
+        "tx": "zong om kei"
+       }
+      ]
      },
      {
       "c": "A E B C#m",
-      "l": "Seplah a nei lo Pasian"
+      "l": "Seplah a nei lo Pasian",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Seplah "
+       },
+       {
+        "ch": "E",
+        "tx": "a "
+       },
+       {
+        "ch": "B",
+        "tx": "nei lo "
+       },
+       {
+        "ch": "C#m",
+        "tx": "Pasian"
+       }
+      ]
      },
      {
       "c": "A E B",
-      "l": "A piang theilo nate, A pian theih loh laitak"
+      "l": "A piang theilo nate, A pian theih loh laitak",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "A piang theilo "
+       },
+       {
+        "ch": "E",
+        "tx": "nate, A pian "
+       },
+       {
+        "ch": "B",
+        "tx": "theih loh laitak"
+       }
+      ]
      },
      {
       "c": "A E B",
-      "l": "A piang sak thei ka Pasian"
+      "l": "A piang sak thei ka Pasian",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "A piang "
+       },
+       {
+        "ch": "E",
+        "tx": "sak thei "
+       },
+       {
+        "ch": "B",
+        "tx": "ka Pasian"
+       }
+      ]
      }
     ]
    },
@@ -4203,19 +10189,67 @@ var SONGS = [
     "lines": [
      {
       "c": "B G#m",
-      "l": "A kipat cil a om khin Pa, Na khempeuh piang sak Pa"
+      "l": "A kipat cil a om khin Pa, Na khempeuh piang sak Pa",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "A kipat cil a om khin "
+       },
+       {
+        "ch": "G#m",
+        "tx": "Pa, Na khempeuh piang sak Pa"
+       }
+      ]
      },
      {
       "c": "A E B",
-      "l": "Hun khempeuh nei Pa ukna sang pen nang a"
+      "l": "Hun khempeuh nei Pa ukna sang pen nang a",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Hun khempeuh "
+       },
+       {
+        "ch": "E",
+        "tx": "nei Pa ukna "
+       },
+       {
+        "ch": "B",
+        "tx": "sang pen nang a"
+       }
+      ]
      },
      {
       "c": "B G#m",
-      "l": "Vanglian in thahat tawntung Pa, sihna tung gualzo Pa"
+      "l": "Vanglian in thahat tawntung Pa, sihna tung gualzo Pa",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Vanglian in thahat tawntung "
+       },
+       {
+        "ch": "G#m",
+        "tx": "Pa, sihna tung gualzo Pa"
+       }
+      ]
      },
      {
       "c": "A E F#",
-      "l": "Na thumanna a khang, a khang in kip hi"
+      "l": "Na thumanna a khang, a khang in kip hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Na "
+       },
+       {
+        "ch": "E",
+        "tx": "thumanna a khang, a "
+       },
+       {
+        "ch": "F#",
+        "tx": "khang in kip hi"
+       }
+      ]
      }
     ]
    },
@@ -4224,19 +10258,59 @@ var SONGS = [
     "lines": [
      {
       "c": "G#m E",
-      "l": "Na itna bei ngeilo, kang ngeilo, ki khel ngeilo hi"
+      "l": "Na itna bei ngeilo, kang ngeilo, ki khel ngeilo hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Na itna bei ngeilo, kang "
+       },
+       {
+        "ch": "E",
+        "tx": "ngeilo, ki khel ngeilo hi"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Thuman Pa, citak Pa, itna tawh dim"
+      "l": "Thuman Pa, citak Pa, itna tawh dim",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Thuman Pa, citak "
+       },
+       {
+        "ch": "F#",
+        "tx": "Pa, itna tawh dim"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Haksatna, zawngkhalna, gentheihna te'n zong"
+      "l": "Haksatna, zawngkhalna, gentheihna te'n zong",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Haksatna, "
+       },
+       {
+        "ch": "E",
+        "tx": "zawngkhalna, gentheihna te'n zong"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Hong khen zolo ding"
+      "l": "Hong khen zolo ding",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Hong khen "
+       },
+       {
+        "ch": "F#",
+        "tx": "zolo ding"
+       }
+      ]
      }
     ]
    },
@@ -4245,27 +10319,83 @@ var SONGS = [
     "lines": [
      {
       "c": "B",
-      "l": "Nang na hoih hi a tawntung in"
+      "l": "Nang na hoih hi a tawntung in",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang na hoih hi a tawntung in"
+       }
+      ]
      },
      {
       "c": "F#",
-      "l": "Phat ding in na ki lawm hi"
+      "l": "Phat ding in na ki lawm hi",
+      "segs": [
+       {
+        "ch": "F#",
+        "tx": "Phat ding in na ki lawm hi"
+       }
+      ]
      },
      {
       "c": "G#m E B F#",
-      "l": "Minphatna, liatna sang pen pen nang a hi"
+      "l": "Minphatna, liatna sang pen pen nang a hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Minphatna, "
+       },
+       {
+        "ch": "E",
+        "tx": "liatna "
+       },
+       {
+        "ch": "B",
+        "tx": "sang pen pen "
+       },
+       {
+        "ch": "F#",
+        "tx": "nang a hi"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Van leh lei te'n nang hong phat hi"
+      "l": "Van leh lei te'n nang hong phat hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Van leh lei te'n nang hong phat hi"
+       }
+      ]
      },
      {
       "c": "F#",
-      "l": "Na min lian in siangtho hi"
+      "l": "Na min lian in siangtho hi",
+      "segs": [
+       {
+        "ch": "F#",
+        "tx": "Na min lian in siangtho hi"
+       }
+      ]
      },
      {
       "c": "G#m E B",
-      "l": "Na khempeuh ah Zeisu bek lian bel ta hen"
+      "l": "Na khempeuh ah Zeisu bek lian bel ta hen",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Na khempeuh "
+       },
+       {
+        "ch": "E",
+        "tx": "ah Zeisu bek "
+       },
+       {
+        "ch": "B",
+        "tx": "lian bel ta hen"
+       }
+      ]
      }
     ]
    },
@@ -4287,35 +10417,115 @@ var SONGS = [
     "lines": [
      {
       "c": "G#m E",
-      "l": "Nang bang a thahat om kei"
+      "l": "Nang bang a thahat om kei",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang bang a "
+       },
+       {
+        "ch": "E",
+        "tx": "thahat om kei"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Nang bang a vanglian om kei"
+      "l": "Nang bang a vanglian om kei",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang bang a "
+       },
+       {
+        "ch": "F#",
+        "tx": "vanglian om kei"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Nang bang Pasian dang om nawn kei"
+      "l": "Nang bang Pasian dang om nawn kei",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang bang Pasian "
+       },
+       {
+        "ch": "E",
+        "tx": "dang om nawn kei"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "A dang om kei"
+      "l": "A dang om kei",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "A dang "
+       },
+       {
+        "ch": "F#",
+        "tx": "om kei"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Nang bang a hoih dang om kei"
+      "l": "Nang bang a hoih dang om kei",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang bang a "
+       },
+       {
+        "ch": "E",
+        "tx": "hoih dang om kei"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "Nang bang a ki lawm om kei"
+      "l": "Nang bang a ki lawm om kei",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Nang bang a "
+       },
+       {
+        "ch": "F#",
+        "tx": "ki lawm om kei"
+       }
+      ]
      },
      {
       "c": "G#m E",
-      "l": "Nang bang a Pasian dang om nawn kei"
+      "l": "Nang bang a Pasian dang om nawn kei",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Nang bang a "
+       },
+       {
+        "ch": "E",
+        "tx": "Pasian dang om nawn kei"
+       }
+      ]
      },
      {
       "c": "B F#",
-      "l": "A dang om kei"
+      "l": "A dang om kei",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "A dang "
+       },
+       {
+        "ch": "F#",
+        "tx": "om kei"
+       }
+      ]
      }
     ]
    },
@@ -4387,19 +10597,59 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Man neilo ka nunna, it taak lo kei bang lel"
+      "l": "Man neilo ka nunna, it taak lo kei bang lel",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Man neilo ka nunna, it taak lo kei bang lel"
+       }
+      ]
      },
      {
       "c": "C G D",
-      "l": "Nang phawk tham ding'n kei bang ka hiam"
+      "l": "Nang phawk tham ding'n kei bang ka hiam",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nang phawk "
+       },
+       {
+        "ch": "G",
+        "tx": "tham ding'n kei "
+       },
+       {
+        "ch": "D",
+        "tx": "bang ka hiam"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Tungman bang ka nunna, belsek Pa nang na hi"
+      "l": "Tungman bang ka nunna, belsek Pa nang na hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Tungman bang ka nunna, belsek Pa nang na hi"
+       }
+      ]
      },
      {
       "c": "C G D",
-      "l": "Nang deihna bang in hong sek in"
+      "l": "Nang deihna bang in hong sek in",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nang "
+       },
+       {
+        "ch": "G",
+        "tx": "deihna bang in "
+       },
+       {
+        "ch": "D",
+        "tx": "hong sek in"
+       }
+      ]
      }
     ]
    },
@@ -4408,19 +10658,59 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Ki niamkhiatna tak tawh, na khephung ah kong zuan"
+      "l": "Ki niamkhiatna tak tawh, na khephung ah kong zuan",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ki niamkhiatna tak tawh, na khephung ah kong zuan"
+       }
+      ]
      },
      {
       "c": "C G D",
-      "l": "Nangma khut khah lo len kip ning"
+      "l": "Nangma khut khah lo len kip ning",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nangma "
+       },
+       {
+        "ch": "G",
+        "tx": "khut khah lo "
+       },
+       {
+        "ch": "D",
+        "tx": "len kip ning"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Kei hong nusia ngei lo, ka it pen nang na hi"
+      "l": "Kei hong nusia ngei lo, ka it pen nang na hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kei hong nusia ngei lo, ka it pen nang na hi"
+       }
+      ]
      },
      {
       "c": "C G D",
-      "l": "A tawntung'n phat ding ki lawm hi"
+      "l": "A tawntung'n phat ding ki lawm hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A "
+       },
+       {
+        "ch": "G",
+        "tx": "tawntung'n phat ding "
+       },
+       {
+        "ch": "D",
+        "tx": "ki lawm hi"
+       }
+      ]
      }
     ]
    },
@@ -4429,11 +10719,39 @@ var SONGS = [
     "lines": [
      {
       "c": "Em D/F# G",
-      "l": "Singkhuam tung sihna thuak in nong tanh zo"
+      "l": "Singkhuam tung sihna thuak in nong tanh zo",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Singkhuam tung "
+       },
+       {
+        "ch": "D/F#",
+        "tx": "sihna thuak "
+       },
+       {
+        "ch": "G",
+        "tx": "in nong tanh zo"
+       }
+      ]
      },
      {
       "c": "Em D/F# G",
-      "l": "Sihna zo in na thokik hi"
+      "l": "Sihna zo in na thokik hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Sihna "
+       },
+       {
+        "ch": "D/F#",
+        "tx": "zo in na "
+       },
+       {
+        "ch": "G",
+        "tx": "thokik hi"
+       }
+      ]
      }
     ]
    },
@@ -4442,35 +10760,91 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Nuntak tawntung kei nong pia zo"
+      "l": "Nuntak tawntung kei nong pia zo",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nuntak tawntung kei nong pia zo"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Nong hehpihna lamdang zen si"
+      "l": "Nong hehpihna lamdang zen si",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Nong hehpihna lamdang zen si"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Na thumanna lian hi"
+      "l": "Na thumanna lian hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Na thumanna lian hi"
+       }
+      ]
      },
      {
       "c": "Em D",
-      "l": "Kei nong it zenzen nuam lua ing"
+      "l": "Kei nong it zenzen nuam lua ing",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Kei nong it "
+       },
+       {
+        "ch": "D",
+        "tx": "zenzen nuam lua ing"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Ka husanna a nei Pasian"
+      "l": "Ka husanna a nei Pasian",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka husanna a nei Pasian"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "A sangpen ah kong lamto hi"
+      "l": "A sangpen ah kong lamto hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "A sangpen ah kong lamto hi"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Ka hihna khempeuh leh"
+      "l": "Ka hihna khempeuh leh",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ka hihna khempeuh leh"
+       }
+      ]
      },
      {
       "c": "Em D",
-      "l": "Ka lungsim khempeuh kong pia hi"
+      "l": "Ka lungsim khempeuh kong pia hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Ka lungsim "
+       },
+       {
+        "ch": "D",
+        "tx": "khempeuh kong pia hi"
+       }
+      ]
      }
     ]
    },
@@ -4479,11 +10853,31 @@ var SONGS = [
     "lines": [
      {
       "c": "D Dsus",
-      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah"
+      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Halle…Halle… Hallelujah, "
+       },
+       {
+        "ch": "Dsus",
+        "tx": "Halle…Halle… Hallelujah"
+       }
+      ]
      },
      {
       "c": "D Dsus",
-      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah"
+      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Halle…Halle… Hallelujah, "
+       },
+       {
+        "ch": "Dsus",
+        "tx": "Halle…Halle… Hallelujah"
+       }
+      ]
      }
     ]
    },
@@ -4492,11 +10886,31 @@ var SONGS = [
     "lines": [
      {
       "c": "D A",
-      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah"
+      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Halle…Halle… Hallelujah, "
+       },
+       {
+        "ch": "A",
+        "tx": "Halle…Halle… Hallelujah"
+       }
+      ]
      },
      {
       "c": "Bm G",
-      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah"
+      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Halle…Halle… Hallelujah, "
+       },
+       {
+        "ch": "G",
+        "tx": "Halle…Halle… Hallelujah"
+       }
+      ]
      }
     ]
    },
@@ -4505,11 +10919,27 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Ka hihna khempeuh leh"
+      "l": "Ka hihna khempeuh leh",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ka hihna khempeuh leh"
+       }
+      ]
      },
      {
       "c": "Em D",
-      "l": "Ka lungsim khempeuh kong pia hi"
+      "l": "Ka lungsim khempeuh kong pia hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Ka lungsim "
+       },
+       {
+        "ch": "D",
+        "tx": "khempeuh kong pia hi"
+       }
+      ]
      }
     ]
    }
@@ -4547,15 +10977,57 @@ var SONGS = [
     "lines": [
      {
       "c": "D/F# G A",
-      "l": "Ka mawh mai zo, nang hong ki pampaih man in"
+      "l": "Ka mawh mai zo, nang hong ki pampaih man in",
+      "segs": [
+       {
+        "ch": "D/F#",
+        "tx": "Ka mawh mai "
+       },
+       {
+        "ch": "G",
+        "tx": "zo, nang hong ki "
+       },
+       {
+        "ch": "A",
+        "tx": "pampaih man in"
+       }
+      ]
      },
      {
       "c": "D/F# G A",
-      "l": "Hong ki sang zo, mawhsiat nong thuak man"
+      "l": "Hong ki sang zo, mawhsiat nong thuak man",
+      "segs": [
+       {
+        "ch": "D/F#",
+        "tx": "Hong ki sang "
+       },
+       {
+        "ch": "G",
+        "tx": "zo, mawhsiat "
+       },
+       {
+        "ch": "A",
+        "tx": "nong thuak man"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Kei ka nungta hi, na kha kei sung hong teeng hi"
+      "l": "Kei ka nungta hi, na kha kei sung hong teeng hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kei ka nungta "
+       },
+       {
+        "ch": "A",
+        "tx": "hi, na kha kei "
+       },
+       {
+        "ch": "D",
+        "tx": "sung hong teeng hi"
+       }
+      ]
      },
      {
       "c": "",
@@ -4568,23 +11040,77 @@ var SONGS = [
     "lines": [
      {
       "c": "D G",
-      "l": "Lamdang lua hi, nong itna in"
+      "l": "Lamdang lua hi, nong itna in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Lamdang lua hi, "
+       },
+       {
+        "ch": "G",
+        "tx": "nong itna in"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Ka kumpipa kei taang hong si"
+      "l": "Ka kumpipa kei taang hong si",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka kumpipa "
+       },
+       {
+        "ch": "A",
+        "tx": "kei taang hong si"
+       }
+      ]
      },
      {
       "c": "D G",
-      "l": "Lamdang itna, hih thumaan hi"
+      "l": "Lamdang itna, hih thumaan hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Lamdang itna, "
+       },
+       {
+        "ch": "G",
+        "tx": "hih thumaan hi"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Nang liat sakna'n ka lungdamna"
+      "l": "Nang liat sakna'n ka lungdamna",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nang liat sakna'n "
+       },
+       {
+        "ch": "A",
+        "tx": "ka lungdamna"
+       }
+      ]
      },
      {
       "c": "G A D",
-      "l": "Sepna peuh ah, kong lian sak hi"
+      "l": "Sepna peuh ah, kong lian sak hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Sepna "
+       },
+       {
+        "ch": "A",
+        "tx": "peuh ah, kong "
+       },
+       {
+        "ch": "D",
+        "tx": "lian sak hi"
+       }
+      ]
      }
     ]
    },
@@ -4593,19 +11119,43 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Ka Kumpipa"
+      "l": "Ka Kumpipa",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka Kumpipa"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Ka Kumpipa"
+      "l": "Ka Kumpipa",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka Kumpipa"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Zeisu ka Kumpipa"
+      "l": "Zeisu ka Kumpipa",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Zeisu ka Kumpipa"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Zeisu ka Kumpipa"
+      "l": "Zeisu ka Kumpipa",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Zeisu ka Kumpipa"
+       }
+      ]
      }
     ]
    },
@@ -4614,7 +11164,21 @@ var SONGS = [
     "lines": [
      {
       "c": "G A D",
-      "l": "Sepna peuh ah, kong lian sak hi"
+      "l": "Sepna peuh ah, kong lian sak hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Sepna "
+       },
+       {
+        "ch": "A",
+        "tx": "peuh ah, kong "
+       },
+       {
+        "ch": "D",
+        "tx": "lian sak hi"
+       }
+      ]
      }
     ]
    }
@@ -4682,19 +11246,63 @@ var SONGS = [
     "lines": [
      {
       "c": "C",
-      "l": "Huihnun ki lamdang, muhzia hong ki khel"
+      "l": "Huihnun ki lamdang, muhzia hong ki khel",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Huihnun ki lamdang, muhzia hong ki khel"
+       }
+      ]
      },
      {
       "c": "G F C",
-      "l": "Kidal kihenna a vekpi'n tolhkhia"
+      "l": "Kidal kihenna a vekpi'n tolhkhia",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kidal "
+       },
+       {
+        "ch": "F",
+        "tx": "kihenna a "
+       },
+       {
+        "ch": "C",
+        "tx": "vekpi'n tolhkhia"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Lungdamna tuipi bang'n khang in dimlet ta"
+      "l": "Lungdamna tuipi bang'n khang in dimlet ta",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Lungdamna tuipi "
+       },
+       {
+        "ch": "C",
+        "tx": "bang'n khang in dimlet ta"
+       }
+      ]
      },
      {
       "c": "G F C",
-      "l": "Khasiangtho omna ah suahtakna om"
+      "l": "Khasiangtho omna ah suahtakna om",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Khasiangtho "
+       },
+       {
+        "ch": "F",
+        "tx": "omna ah "
+       },
+       {
+        "ch": "C",
+        "tx": "suahtakna om"
+       }
+      ]
      }
     ]
    },
@@ -4703,23 +11311,93 @@ var SONGS = [
     "lines": [
      {
       "c": "Am F C",
-      "l": "Hih mun ah khasiangtho munpia in kong muak hi"
+      "l": "Hih mun ah khasiangtho munpia in kong muak hi",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Hih mun ah "
+       },
+       {
+        "ch": "F",
+        "tx": "khasiangtho munpia "
+       },
+       {
+        "ch": "C",
+        "tx": "in kong muak hi"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Na nasepna lianpi mu ding in kong ngak hi"
+      "l": "Na nasepna lianpi mu ding in kong ngak hi",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Na nasepna "
+       },
+       {
+        "ch": "F",
+        "tx": "lianpi mu ding "
+       },
+       {
+        "ch": "C",
+        "tx": "in kong ngak hi"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Shekinah vangliatna'n hong luah in hong dim ciang"
+      "l": "Shekinah vangliatna'n hong luah in hong dim ciang",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Shekinah "
+       },
+       {
+        "ch": "F",
+        "tx": "vangliatna'n hong luah "
+       },
+       {
+        "ch": "C",
+        "tx": "in hong dim ciang"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Launa zumna ten mun ngah nawnlo"
+      "l": "Launa zumna ten mun ngah nawnlo",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Launa "
+       },
+       {
+        "ch": "F",
+        "tx": "zumna ten mun "
+       },
+       {
+        "ch": "C",
+        "tx": "ngah nawnlo"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Zeisu ki lamto sangpen mun ah"
+      "l": "Zeisu ki lamto sangpen mun ah",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Zeisu ki "
+       },
+       {
+        "ch": "F",
+        "tx": "lamto "
+       },
+       {
+        "ch": "C",
+        "tx": "sangpen mun ah"
+       }
+      ]
      }
     ]
    },
@@ -4728,23 +11406,93 @@ var SONGS = [
     "lines": [
      {
       "c": "Am F C",
-      "l": "Ka muh ngei nailoh na lamdang te ka mu ding"
+      "l": "Ka muh ngei nailoh na lamdang te ka mu ding",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Ka muh ngei "
+       },
+       {
+        "ch": "F",
+        "tx": "nailoh na lamdang "
+       },
+       {
+        "ch": "C",
+        "tx": "te ka mu ding"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Ka theih ngei nailoh thu lian tampi ka thei ding"
+      "l": "Ka theih ngei nailoh thu lian tampi ka thei ding",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Ka theih ngei "
+       },
+       {
+        "ch": "F",
+        "tx": "nailoh thu lian "
+       },
+       {
+        "ch": "C",
+        "tx": "tampi ka thei ding"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Huhpa khasiangtho tawh ki thuah den peuh leng"
+      "l": "Huhpa khasiangtho tawh ki thuah den peuh leng",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Huhpa "
+       },
+       {
+        "ch": "F",
+        "tx": "khasiangtho tawh ki "
+       },
+       {
+        "ch": "C",
+        "tx": "thuah den peuh leng"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Zawh lah ding na khat beek zong om kei"
+      "l": "Zawh lah ding na khat beek zong om kei",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Zawh lah ding "
+       },
+       {
+        "ch": "F",
+        "tx": "na khat "
+       },
+       {
+        "ch": "C",
+        "tx": "beek zong om kei"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Sihna vangliatna ki valhtum ta"
+      "l": "Sihna vangliatna ki valhtum ta",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Sihna "
+       },
+       {
+        "ch": "F",
+        "tx": "vangliatna ki "
+       },
+       {
+        "ch": "C",
+        "tx": "valhtum ta"
+       }
+      ]
      }
     ]
    },
@@ -4753,35 +11501,163 @@ var SONGS = [
     "lines": [
      {
       "c": "Am F C",
-      "l": "A hatlo mite tun thahat zo ta"
+      "l": "A hatlo mite tun thahat zo ta",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "A hatlo "
+       },
+       {
+        "ch": "F",
+        "tx": "mite tun "
+       },
+       {
+        "ch": "C",
+        "tx": "thahat zo ta"
+       }
+      ]
      },
      {
       "c": "F Am G C",
-      "l": "A damlo mite'n damna ngah zo ta"
+      "l": "A damlo mite'n damna ngah zo ta",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A "
+       },
+       {
+        "ch": "Am",
+        "tx": "damlo mite'n "
+       },
+       {
+        "ch": "G",
+        "tx": "damna "
+       },
+       {
+        "ch": "C",
+        "tx": "ngah zo ta"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "A suakta lo te tun suakta zo ta"
+      "l": "A suakta lo te tun suakta zo ta",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "A suakta "
+       },
+       {
+        "ch": "F",
+        "tx": "lo te tun "
+       },
+       {
+        "ch": "C",
+        "tx": "suakta zo ta"
+       }
+      ]
      },
      {
       "c": "F Am G C",
-      "l": "Aw khasiangtho in na hong sep ciang"
+      "l": "Aw khasiangtho in na hong sep ciang",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Aw "
+       },
+       {
+        "ch": "Am",
+        "tx": "khasiangtho "
+       },
+       {
+        "ch": "G",
+        "tx": "in na "
+       },
+       {
+        "ch": "C",
+        "tx": "hong sep ciang"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Dawite kihem khia guallel in tai kek ta"
+      "l": "Dawite kihem khia guallel in tai kek ta",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Dawite "
+       },
+       {
+        "ch": "F",
+        "tx": "kihem khia guallel "
+       },
+       {
+        "ch": "C",
+        "tx": "in tai kek ta"
+       }
+      ]
      },
      {
       "c": "F Am G C",
-      "l": "Haksat buaina te tun tuisuak ta"
+      "l": "Haksat buaina te tun tuisuak ta",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Haksat "
+       },
+       {
+        "ch": "Am",
+        "tx": "buaina "
+       },
+       {
+        "ch": "G",
+        "tx": "te tun "
+       },
+       {
+        "ch": "C",
+        "tx": "tuisuak ta"
+       }
+      ]
      },
      {
       "c": "Am F C",
-      "l": "Thuumna tauna te tun phatna'n kikhek"
+      "l": "Thuumna tauna te tun phatna'n kikhek",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Thuumna "
+       },
+       {
+        "ch": "F",
+        "tx": "tauna te tun "
+       },
+       {
+        "ch": "C",
+        "tx": "phatna'n kikhek"
+       }
+      ]
      },
      {
       "c": "F Am G C",
-      "l": "Shekinah vangliatna'n hong tuam ciang"
+      "l": "Shekinah vangliatna'n hong tuam ciang",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Shekinah "
+       },
+       {
+        "ch": "Am",
+        "tx": "vangliatna'n "
+       },
+       {
+        "ch": "G",
+        "tx": "hong "
+       },
+       {
+        "ch": "C",
+        "tx": "tuam ciang"
+       }
+      ]
      }
     ]
    }
@@ -4836,35 +11712,99 @@ var SONGS = [
     "lines": [
      {
       "c": "C",
-      "l": "Kim leh pam lungzinna te'n"
+      "l": "Kim leh pam lungzinna te'n",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Kim leh pam lungzinna te'n"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Tuihual bang in hong nawk zong"
+      "l": "Tuihual bang in hong nawk zong",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Tuihual bang in hong nawk zong"
+       }
+      ]
      },
      {
       "c": "C Am",
-      "l": "Ka dinna Zeisu suangpi"
+      "l": "Ka dinna Zeisu suangpi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ka dinna "
+       },
+       {
+        "ch": "Am",
+        "tx": "Zeisu suangpi"
+       }
+      ]
      },
      {
       "c": "Dm G",
-      "l": "Kip in, ki ling ngei kei"
+      "l": "Kip in, ki ling ngei kei",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Kip in, ki "
+       },
+       {
+        "ch": "G",
+        "tx": "ling ngei kei"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Zeisu bek mitsuan den ning"
+      "l": "Zeisu bek mitsuan den ning",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Zeisu bek mitsuan den ning"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Tuihual tung lam ka pai ding"
+      "l": "Tuihual tung lam ka pai ding",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Tuihual tung lam ka pai ding"
+       }
+      ]
      },
      {
       "c": "C Am",
-      "l": "Lau ding bangmah nei nawn keng"
+      "l": "Lau ding bangmah nei nawn keng",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Lau ding "
+       },
+       {
+        "ch": "Am",
+        "tx": "bangmah nei nawn keng"
+       }
+      ]
      },
      {
       "c": "G C",
-      "l": "Zeisu in ka khut len hi"
+      "l": "Zeisu in ka khut len hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Zeisu in "
+       },
+       {
+        "ch": "C",
+        "tx": "ka khut len hi"
+       }
+      ]
      }
     ]
    },
@@ -4873,31 +11813,81 @@ var SONGS = [
     "lines": [
      {
       "c": "F",
-      "l": "A kip suangpi Zeisu"
+      "l": "A kip suangpi Zeisu",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A kip suangpi Zeisu"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Kei mah dinna hi"
+      "l": "Kei mah dinna hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Kei mah dinna hi"
+       }
+      ]
      },
      {
       "c": "F G",
-      "l": "Leitung haksatna te tung ka gualzo hi"
+      "l": "Leitung haksatna te tung ka gualzo hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Leitung haksatna "
+       },
+       {
+        "ch": "G",
+        "tx": "te tung ka gualzo hi"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Leitung a uk pa sang"
+      "l": "Leitung a uk pa sang",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Leitung a uk pa sang"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Ka sung a om Pa lian zaw"
+      "l": "Ka sung a om Pa lian zaw",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Ka sung a om Pa lian zaw"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Na khempeuh a Ukpa"
+      "l": "Na khempeuh a Ukpa",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Na khempeuh "
+       },
+       {
+        "ch": "G",
+        "tx": "a Ukpa"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Ka sung ah om hi"
+      "l": "Ka sung ah om hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ka sung ah om hi"
+       }
+      ]
      }
     ]
    },
@@ -4906,19 +11896,59 @@ var SONGS = [
     "lines": [
      {
       "c": "Am F",
-      "l": "Guah zu in, tui hong khan hang"
+      "l": "Guah zu in, tui hong khan hang",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Guah zu in, "
+       },
+       {
+        "ch": "F",
+        "tx": "tui hong khan hang"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Ki ling lo, ki sia kei ning"
+      "l": "Ki ling lo, ki sia kei ning",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ki ling lo, "
+       },
+       {
+        "ch": "G",
+        "tx": "ki sia kei ning"
+       }
+      ]
      },
      {
       "c": "Am F",
-      "l": "Huihpi tuihual khempeuh sung"
+      "l": "Huihpi tuihual khempeuh sung",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Huihpi "
+       },
+       {
+        "ch": "F",
+        "tx": "tuihual khempeuh sung"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Zeisu in hong ompih hi"
+      "l": "Zeisu in hong ompih hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Zeisu in "
+       },
+       {
+        "ch": "G",
+        "tx": "hong ompih hi"
+       }
+      ]
      }
     ]
    },
@@ -4927,11 +11957,27 @@ var SONGS = [
     "lines": [
      {
       "c": "C G",
-      "l": "Na khempeuh a Ukpa"
+      "l": "Na khempeuh a Ukpa",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Na khempeuh "
+       },
+       {
+        "ch": "G",
+        "tx": "a Ukpa"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Ka sung ah om hi"
+      "l": "Ka sung ah om hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ka sung ah om hi"
+       }
+      ]
      }
     ]
    }
@@ -4986,19 +12032,63 @@ var SONGS = [
     "lines": [
      {
       "c": "C G/B Am",
-      "l": "Ni kha leh aksi te, Dah in mial khipkhep hi"
+      "l": "Ni kha leh aksi te, Dah in mial khipkhep hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ni kha leh "
+       },
+       {
+        "ch": "G/B",
+        "tx": "aksi te, Dah in "
+       },
+       {
+        "ch": "Am",
+        "tx": "mial khipkhep hi"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Leitung Gumpa hong niam tuak suk hi"
+      "l": "Leitung Gumpa hong niam tuak suk hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Leitung Gumpa hong niam tuak suk hi"
+       }
+      ]
      },
      {
       "c": "C G/B Am",
-      "l": "Singtung ki khai dingdiang, a sisan hong bualai"
+      "l": "Singtung ki khai dingdiang, a sisan hong bualai",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Singtung ki khai "
+       },
+       {
+        "ch": "G/B",
+        "tx": "dingdiang, a "
+       },
+       {
+        "ch": "Am",
+        "tx": "sisan hong bualai"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Hamsiatna teng amah tung kisuan"
+      "l": "Hamsiatna teng amah tung kisuan",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Hamsiatna teng "
+       },
+       {
+        "ch": "C",
+        "tx": "amah tung kisuan"
+       }
+      ]
      }
     ]
    },
@@ -5029,19 +12119,63 @@ var SONGS = [
     "lines": [
      {
       "c": "C G/B Am",
-      "l": "A laitah hun nangawn, vanpi'n zong en ngamlo"
+      "l": "A laitah hun nangawn, vanpi'n zong en ngamlo",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A laitah hun "
+       },
+       {
+        "ch": "G/B",
+        "tx": "nangawn, vanpi'n "
+       },
+       {
+        "ch": "Am",
+        "tx": "zong en ngamlo"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Pasian tapa khuamial sung hong kisial"
+      "l": "Pasian tapa khuamial sung hong kisial",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Pasian tapa khuamial sung hong kisial"
+       }
+      ]
      },
      {
       "c": "C G/B Am",
-      "l": "Hansung ah sihna tawh, gal hong kido in ah"
+      "l": "Hansung ah sihna tawh, gal hong kido in ah",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Hansung ah "
+       },
+       {
+        "ch": "G/B",
+        "tx": "sihna tawh, gal hong "
+       },
+       {
+        "ch": "Am",
+        "tx": "kido in ah"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Hell vangliatna susia tawntung man ding"
+      "l": "Hell vangliatna susia tawntung man ding",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Hell vangliatna "
+       },
+       {
+        "ch": "C",
+        "tx": "susia tawntung man ding"
+       }
+      ]
      }
     ]
    },
@@ -5050,27 +12184,71 @@ var SONGS = [
     "lines": [
      {
       "c": "C G",
-      "l": "Leite hong ki ling in"
+      "l": "Leite hong ki ling in",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Leite hong "
+       },
+       {
+        "ch": "G",
+        "tx": "ki ling in"
+       }
+      ]
      },
      {
       "c": "Am",
-      "l": "Han kong suang ki khuk khia"
+      "l": "Han kong suang ki khuk khia",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Han kong suang ki khuk khia"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "A kicing hong itna'n guallel ngeilo"
+      "l": "A kicing hong itna'n guallel ngeilo",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A kicing hong itna'n guallel ngeilo"
+       }
+      ]
      },
      {
       "c": "C/E G",
-      "l": "Sihna gu koi om hiam"
+      "l": "Sihna gu koi om hiam",
+      "segs": [
+       {
+        "ch": "C/E",
+        "tx": "Sihna gu "
+       },
+       {
+        "ch": "G",
+        "tx": "koi om hiam"
+       }
+      ]
      },
      {
       "c": "Am",
-      "l": "A thokik Kumpipa"
+      "l": "A thokik Kumpipa",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "A thokik Kumpipa"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Sihna tung gualzo khin ta"
+      "l": "Sihna tung gualzo khin ta",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Sihna tung gualzo khin ta"
+       }
+      ]
      }
     ]
    },
@@ -5079,19 +12257,59 @@ var SONGS = [
     "lines": [
      {
       "c": "C G",
-      "l": "A tawntung'n a-mah minthang hi"
+      "l": "A tawntung'n a-mah minthang hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A tawntung'n "
+       },
+       {
+        "ch": "G",
+        "tx": "a-mah minthang hi"
+       }
+      ]
      },
      {
       "c": "Am F",
-      "l": "A tawntung'n a-mah ki lamto"
+      "l": "A tawntung'n a-mah ki lamto",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "A tawntung'n "
+       },
+       {
+        "ch": "F",
+        "tx": "a-mah ki lamto"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "A tawntung'n a-mah nungta"
+      "l": "A tawntung'n a-mah nungta",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A tawntung'n "
+       },
+       {
+        "ch": "G",
+        "tx": "a-mah nungta"
+       }
+      ]
      },
      {
       "c": "Am F",
-      "l": "Amah hing hi, amah hing hi"
+      "l": "Amah hing hi, amah hing hi",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Amah hing hi, "
+       },
+       {
+        "ch": "F",
+        "tx": "amah hing hi"
+       }
+      ]
      }
     ]
    },
@@ -5100,19 +12318,59 @@ var SONGS = [
     "lines": [
      {
       "c": "C G Am",
-      "l": "Sa ni hallelujah, sa ni hallelujah"
+      "l": "Sa ni hallelujah, sa ni hallelujah",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Sa ni "
+       },
+       {
+        "ch": "G",
+        "tx": "hallelujah, sa ni "
+       },
+       {
+        "ch": "Am",
+        "tx": "hallelujah"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Sa ni hallelujah, Tuuno gualzo khin zo"
+      "l": "Sa ni hallelujah, Tuuno gualzo khin zo",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Sa ni hallelujah, Tuuno gualzo khin zo"
+       }
+      ]
      },
      {
       "c": "C G Dm",
-      "l": "Sa ni hallelujah, sa ni hallelujah"
+      "l": "Sa ni hallelujah, sa ni hallelujah",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Sa ni "
+       },
+       {
+        "ch": "G",
+        "tx": "hallelujah, sa ni "
+       },
+       {
+        "ch": "Dm",
+        "tx": "hallelujah"
+       }
+      ]
      },
      {
       "c": "F",
-      "l": "Sa ni hallelujah, Tuuno gualzo khin zo"
+      "l": "Sa ni hallelujah, Tuuno gualzo khin zo",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Sa ni hallelujah, Tuuno gualzo khin zo"
+       }
+      ]
      }
     ]
    }
@@ -5155,23 +12413,61 @@ var SONGS = [
     "lines": [
      {
       "c": "D G",
-      "l": "Khua hun ki khel in, huih nunzia ki dang zong"
+      "l": "Khua hun ki khel in, huih nunzia ki dang zong",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Khua hun ki khel in, "
+       },
+       {
+        "ch": "G",
+        "tx": "huih nunzia ki dang zong"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Nong itna kip in ki khel ngei kei"
+      "l": "Nong itna kip in ki khel ngei kei",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Nong itna kip in ki khel ngei kei"
+       }
+      ]
      },
      {
       "c": "D G",
-      "l": "Mual te kiling in, van leh lei mang thang zong"
+      "l": "Mual te kiling in, van leh lei mang thang zong",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Mual te kiling in, "
+       },
+       {
+        "ch": "G",
+        "tx": "van leh lei mang thang zong"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Na kammal mangthang ngei lo ding"
+      "l": "Na kammal mangthang ngei lo ding",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Na kammal mangthang ngei lo ding"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Mangthang ngei lo ding"
+      "l": "Mangthang ngei lo ding",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Mangthang ngei lo ding"
+       }
+      ]
      }
     ]
    },
@@ -5180,19 +12476,43 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Ih lang hong pang galhiam kiplo ding"
+      "l": "Ih lang hong pang galhiam kiplo ding",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ih lang hong pang galhiam kiplo ding"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Khuamial thukpi ih nawk hang ih lau kei ding"
+      "l": "Khuamial thukpi ih nawk hang ih lau kei ding",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Khuamial thukpi ih nawk hang ih lau kei ding"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Ei lam hong om Pa muanhuai hi"
+      "l": "Ei lam hong om Pa muanhuai hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ei lam hong om Pa muanhuai hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Guallel ngeilo hi"
+      "l": "Guallel ngeilo hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Guallel ngeilo hi"
+       }
+      ]
      }
     ]
    },
@@ -5201,27 +12521,71 @@ var SONGS = [
     "lines": [
      {
       "c": "D G",
-      "l": "Lau neilo, lelh neilo, a galhang Zeisu"
+      "l": "Lau neilo, lelh neilo, a galhang Zeisu",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Lau neilo, lelh "
+       },
+       {
+        "ch": "G",
+        "tx": "neilo, a galhang Zeisu"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Sihna tuancil in a gualzo Pa"
+      "l": "Sihna tuancil in a gualzo Pa",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Sihna tuancil in a gualzo Pa"
+       }
+      ]
      },
      {
       "c": "D G",
-      "l": "A hangsan, a muan huai, a thahat Zeisu"
+      "l": "A hangsan, a muan huai, a thahat Zeisu",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "A hangsan, a muan "
+       },
+       {
+        "ch": "G",
+        "tx": "huai, a thahat Zeisu"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Na khempeuh Nang a ding baih lua"
+      "l": "Na khempeuh Nang a ding baih lua",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Na khempeuh Nang a ding baih lua"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Ei lam hong om Pa muanhuai hi"
+      "l": "Ei lam hong om Pa muanhuai hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Ei lam hong om Pa muanhuai hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Guallel ngeilo hi"
+      "l": "Guallel ngeilo hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Guallel ngeilo hi"
+       }
+      ]
      }
     ]
    },
@@ -5230,15 +12594,33 @@ var SONGS = [
     "lines": [
      {
       "c": "G",
-      "l": "Mangthang ngei lo ding"
+      "l": "Mangthang ngei lo ding",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Mangthang ngei lo ding"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Guallel ngeilo hi"
+      "l": "Guallel ngeilo hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Guallel ngeilo hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Guallel ngeilo hi"
+      "l": "Guallel ngeilo hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Guallel ngeilo hi"
+       }
+      ]
      }
     ]
    }
@@ -5289,27 +12671,71 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Sehnel gambang ka khual zin na"
+      "l": "Sehnel gambang ka khual zin na",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Sehnel gambang ka khual zin na"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Itna ciktui lunggulh ing"
+      "l": "Itna ciktui lunggulh ing",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Itna ciktui lunggulh ing"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Topa ka kha keu zel e"
+      "l": "Topa ka kha keu zel e",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Topa ka "
+       },
+       {
+        "ch": "D",
+        "tx": "kha keu zel e"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Kim leh paam lah khim bang zing"
+      "l": "Kim leh paam lah khim bang zing",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kim leh paam lah khim bang zing"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Ka zak aw khempeuh te zong"
+      "l": "Ka zak aw khempeuh te zong",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Ka zak aw khempeuh te zong"
+       }
+      ]
      },
      {
       "c": "G D",
-      "l": "Lungkiat na aw vive hi"
+      "l": "Lungkiat na aw vive hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Lungkiat na "
+       },
+       {
+        "ch": "D",
+        "tx": "aw vive hi"
+       }
+      ]
      }
     ]
    },
@@ -5318,15 +12744,33 @@ var SONGS = [
     "lines": [
      {
       "c": "Em",
-      "l": "Dotna tampi'n hong bawm"
+      "l": "Dotna tampi'n hong bawm",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Dotna tampi'n hong bawm"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Zaitha nem in lungsung hawm in"
+      "l": "Zaitha nem in lungsung hawm in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Zaitha nem in lungsung hawm in"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Lametna khempeuh a bei ciang"
+      "l": "Lametna khempeuh a bei ciang",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Lametna khempeuh a bei ciang"
+       }
+      ]
      }
     ]
    },
@@ -5335,35 +12779,87 @@ var SONGS = [
     "lines": [
      {
       "c": "D",
-      "l": "Mualte khin sakthei pa nang kong deih hi"
+      "l": "Mualte khin sakthei pa nang kong deih hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Mualte khin sakthei pa nang kong deih hi"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Huihpi tuihual a uk Topa"
+      "l": "Huihpi tuihual a uk Topa",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Huihpi tuihual a uk Topa"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Kulhpi cim sak"
+      "l": "Kulhpi cim sak",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kulhpi cim sak"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Guh keute a hing sak kik pa"
+      "l": "Guh keute a hing sak kik pa",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Guh keute a hing sak kik pa"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Ka mailam hunte na khut sung om hi"
+      "l": "Ka mailam hunte na khut sung om hi",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka mailam hunte na khut sung om hi"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "A patna leh a tawpna Pasian"
+      "l": "A patna leh a tawpna Pasian",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "A patna leh a tawpna Pasian"
+       }
+      ]
      },
      {
       "c": "G A",
-      "l": "A tawntung in kong kisam den hi"
+      "l": "A tawntung in kong kisam den hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A tawntung in "
+       },
+       {
+        "ch": "A",
+        "tx": "kong kisam den hi"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Topa"
+      "l": "Topa",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Topa"
+       }
+      ]
      }
     ]
    },
@@ -5372,19 +12868,55 @@ var SONGS = [
     "lines": [
      {
       "c": "D G",
-      "l": "Na kammal ka galhiam hoih pen"
+      "l": "Na kammal ka galhiam hoih pen",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Na kammal ka "
+       },
+       {
+        "ch": "G",
+        "tx": "galhiam hoih pen"
+       }
+      ]
      },
      {
       "c": "Bm G",
-      "l": "Na thu in ka zuih ding lampi"
+      "l": "Na thu in ka zuih ding lampi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Na thu in ka "
+       },
+       {
+        "ch": "G",
+        "tx": "zuih ding lampi"
+       }
+      ]
      },
      {
       "c": "Bm G",
-      "l": "Na min in ka gualzawhna hi"
+      "l": "Na min in ka gualzawhna hi",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Na min in ka "
+       },
+       {
+        "ch": "G",
+        "tx": "gualzawhna hi"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Ka hatna hi"
+      "l": "Ka hatna hi",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Ka hatna hi"
+       }
+      ]
      }
     ]
    },
@@ -5453,19 +12985,59 @@ var SONGS = [
     "lines": [
      {
       "c": "F C",
-      "l": "Jehovah Jireh, hong sik Pa na hi"
+      "l": "Jehovah Jireh, hong sik Pa na hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Jehovah Jireh, "
+       },
+       {
+        "ch": "C",
+        "tx": "hong sik Pa na hi"
+       }
+      ]
      },
      {
       "c": "Dm Bb",
-      "l": "Jehovah Rapha, ka damna Pasian"
+      "l": "Jehovah Rapha, ka damna Pasian",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Jehovah Rapha, "
+       },
+       {
+        "ch": "Bb",
+        "tx": "ka damna Pasian"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Jehovah Shalom, ka nopna na hi"
+      "l": "Jehovah Shalom, ka nopna na hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Jehovah Shalom, "
+       },
+       {
+        "ch": "C",
+        "tx": "ka nopna na hi"
+       }
+      ]
      },
      {
       "c": "Dm Bb",
-      "l": "Jehovah Nissi, ka zawhna Pasian"
+      "l": "Jehovah Nissi, ka zawhna Pasian",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Jehovah Nissi, "
+       },
+       {
+        "ch": "Bb",
+        "tx": "ka zawhna Pasian"
+       }
+      ]
      }
     ]
    },
@@ -5474,19 +13046,67 @@ var SONGS = [
     "lines": [
      {
       "c": "F Dm",
-      "l": "Yahweh, Yahweh"
+      "l": "Yahweh, Yahweh",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Yahweh, "
+       },
+       {
+        "ch": "Dm",
+        "tx": "Yahweh"
+       }
+      ]
      },
      {
       "c": "Bb C F",
-      "l": "Nang bang Pasian kua mah omlo hi"
+      "l": "Nang bang Pasian kua mah omlo hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang bang "
+       },
+       {
+        "ch": "C",
+        "tx": "Pasian kua mah "
+       },
+       {
+        "ch": "F",
+        "tx": "omlo hi"
+       }
+      ]
      },
      {
       "c": "F Dm",
-      "l": "Elohim, Elohim"
+      "l": "Elohim, Elohim",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Elohim, "
+       },
+       {
+        "ch": "Dm",
+        "tx": "Elohim"
+       }
+      ]
      },
      {
       "c": "Bb C F",
-      "l": "Hong bawl Pasian nang bang omlo hi"
+      "l": "Hong bawl Pasian nang bang omlo hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Hong bawl "
+       },
+       {
+        "ch": "C",
+        "tx": "Pasian nang bang "
+       },
+       {
+        "ch": "F",
+        "tx": "omlo hi"
+       }
+      ]
      }
     ]
    },
@@ -5508,19 +13128,59 @@ var SONGS = [
     "lines": [
      {
       "c": "F C",
-      "l": "Shaddai, a vanglian Pasian"
+      "l": "Shaddai, a vanglian Pasian",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Shaddai, a "
+       },
+       {
+        "ch": "C",
+        "tx": "vanglian Pasian"
+       }
+      ]
      },
      {
       "c": "Dm Bb",
-      "l": "Adonai, Topa hong nei Pa"
+      "l": "Adonai, Topa hong nei Pa",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Adonai, "
+       },
+       {
+        "ch": "Bb",
+        "tx": "Topa hong nei Pa"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "Emmanuel, hong ompih den Pa"
+      "l": "Emmanuel, hong ompih den Pa",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Emmanuel, hong "
+       },
+       {
+        "ch": "C",
+        "tx": "ompih den Pa"
+       }
+      ]
      },
      {
       "c": "Dm Bb",
-      "l": "Agape itna nei Pasian"
+      "l": "Agape itna nei Pasian",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Agape "
+       },
+       {
+        "ch": "Bb",
+        "tx": "itna nei Pasian"
+       }
+      ]
      }
     ]
    },
@@ -5529,7 +13189,21 @@ var SONGS = [
     "lines": [
      {
       "c": "Bb C F",
-      "l": "Hong bawl Pasian nang bang omlo hi"
+      "l": "Hong bawl Pasian nang bang omlo hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Hong bawl "
+       },
+       {
+        "ch": "C",
+        "tx": "Pasian nang bang "
+       },
+       {
+        "ch": "F",
+        "tx": "omlo hi"
+       }
+      ]
      }
     ]
    }
@@ -5587,19 +13261,63 @@ var EXTRA = [
     "lines": [
      {
       "c": "F Dm",
-      "l": "A bei theilo hehpihna leh"
+      "l": "A bei theilo hehpihna leh",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A bei theilo "
+       },
+       {
+        "ch": "Dm",
+        "tx": "hehpihna leh"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Itna in ki zom den a"
+      "l": "Itna in ki zom den a",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Itna in "
+       },
+       {
+        "ch": "F",
+        "tx": "ki zom den a"
+       }
+      ]
      },
      {
       "c": "F Dm",
-      "l": "Zing ni suak bang in thak zel a"
+      "l": "Zing ni suak bang in thak zel a",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Zing ni suak bang "
+       },
+       {
+        "ch": "Dm",
+        "tx": "in thak zel a"
+       }
+      ]
      },
      {
       "c": "Gm G C",
-      "l": "Ni a suah pelmawh bang hi"
+      "l": "Ni a suah pelmawh bang hi",
+      "segs": [
+       {
+        "ch": "Gm",
+        "tx": "Ni a "
+       },
+       {
+        "ch": "G",
+        "tx": "suah "
+       },
+       {
+        "ch": "C",
+        "tx": "pelmawh bang hi"
+       }
+      ]
      }
     ]
    },
@@ -5608,35 +13326,123 @@ var EXTRA = [
     "lines": [
      {
       "c": "F Dm",
-      "l": "Itna kip leh hehpihna in"
+      "l": "Itna kip leh hehpihna in",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Itna kip leh "
+       },
+       {
+        "ch": "Dm",
+        "tx": "hehpihna in"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Mihing ta te tung ah"
+      "l": "Mihing ta te tung ah",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Mihing ta "
+       },
+       {
+        "ch": "F",
+        "tx": "te tung ah"
+       }
+      ]
      },
      {
       "c": "F Dm",
-      "l": "Na bawl lamdang na te hang in"
+      "l": "Na bawl lamdang na te hang in",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Na bawl lamdang "
+       },
+       {
+        "ch": "Dm",
+        "tx": "na te hang in"
+       }
+      ]
      },
      {
       "c": "Gm G C",
-      "l": "Topa nang kong phat uh hi"
+      "l": "Topa nang kong phat uh hi",
+      "segs": [
+       {
+        "ch": "Gm",
+        "tx": "Topa "
+       },
+       {
+        "ch": "G",
+        "tx": "nang kong "
+       },
+       {
+        "ch": "C",
+        "tx": "phat uh hi"
+       }
+      ]
      },
      {
       "c": "F Dm",
-      "l": "Leivui pan in nong lamto a"
+      "l": "Leivui pan in nong lamto a",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Leivui pan in "
+       },
+       {
+        "ch": "Dm",
+        "tx": "nong lamto a"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Ninphual pan in nong domto hi"
+      "l": "Ninphual pan in nong domto hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Ninphual pan in "
+       },
+       {
+        "ch": "F",
+        "tx": "nong domto hi"
+       }
+      ]
      },
      {
       "c": "F Dm",
-      "l": "Pahtawi na leh minthan na tawh"
+      "l": "Pahtawi na leh minthan na tawh",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Pahtawi na "
+       },
+       {
+        "ch": "Dm",
+        "tx": "leh minthan na tawh"
+       }
+      ]
      },
      {
       "c": "F C F",
-      "l": "Ka nunna nong heisak hi"
+      "l": "Ka nunna nong heisak hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Ka "
+       },
+       {
+        "ch": "C",
+        "tx": "nunna nong "
+       },
+       {
+        "ch": "F",
+        "tx": "heisak hi"
+       }
+      ]
      }
     ]
    },
@@ -5645,19 +13451,63 @@ var EXTRA = [
     "lines": [
      {
       "c": "F Dm",
-      "l": "Nang na hoih hi, nang na hoih hi"
+      "l": "Nang na hoih hi, nang na hoih hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nang na hoih hi, "
+       },
+       {
+        "ch": "Dm",
+        "tx": "nang na hoih hi"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Na itna kip tawntung hi"
+      "l": "Na itna kip tawntung hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Na itna "
+       },
+       {
+        "ch": "F",
+        "tx": "kip tawntung hi"
+       }
+      ]
      },
      {
       "c": "F Dm",
-      "l": "Na kilawm hi, na kilawm hi"
+      "l": "Na kilawm hi, na kilawm hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Na kilawm hi, "
+       },
+       {
+        "ch": "Dm",
+        "tx": "na kilawm hi"
+       }
+      ]
      },
      {
       "c": "Gm G C",
-      "l": "Phat ding in na kilawm hi"
+      "l": "Phat ding in na kilawm hi",
+      "segs": [
+       {
+        "ch": "Gm",
+        "tx": "Phat ding "
+       },
+       {
+        "ch": "G",
+        "tx": "in na "
+       },
+       {
+        "ch": "C",
+        "tx": "kilawm hi"
+       }
+      ]
      }
     ]
    },
@@ -5666,19 +13516,63 @@ var EXTRA = [
     "lines": [
      {
       "c": "F Dm",
-      "l": "Nang na lian hi, na thumaan hi"
+      "l": "Nang na lian hi, na thumaan hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nang na lian hi, "
+       },
+       {
+        "ch": "Dm",
+        "tx": "na thumaan hi"
+       }
+      ]
      },
      {
       "c": "Bb F",
-      "l": "Nang tawh ki bang omlo hi"
+      "l": "Nang tawh ki bang omlo hi",
+      "segs": [
+       {
+        "ch": "Bb",
+        "tx": "Nang tawh ki "
+       },
+       {
+        "ch": "F",
+        "tx": "bang omlo hi"
+       }
+      ]
      },
      {
       "c": "F Dm",
-      "l": "Nong lahsa thu lamdang te hang"
+      "l": "Nong lahsa thu lamdang te hang",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nong lahsa thu "
+       },
+       {
+        "ch": "Dm",
+        "tx": "lamdang te hang"
+       }
+      ]
      },
      {
       "c": "Gm G C",
-      "l": "Ka dai om mawk thei kei hi"
+      "l": "Ka dai om mawk thei kei hi",
+      "segs": [
+       {
+        "ch": "Gm",
+        "tx": "Ka dai "
+       },
+       {
+        "ch": "G",
+        "tx": "om mawk "
+       },
+       {
+        "ch": "C",
+        "tx": "thei kei hi"
+       }
+      ]
      }
     ]
    }
@@ -5733,19 +13627,47 @@ var EXTRA = [
     "lines": [
      {
       "c": "D",
-      "l": "Van leh lei khempeuh piangsak Pa"
+      "l": "Van leh lei khempeuh piangsak Pa",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Van leh lei khempeuh piangsak Pa"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Kumpi khempeuh te kumpi"
+      "l": "Kumpi khempeuh te kumpi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kumpi khempeuh te kumpi"
+       }
+      ]
      },
      {
       "c": "Em G",
-      "l": "Van tokhom nusia in, nong kumsuk zah dong ding'n"
+      "l": "Van tokhom nusia in, nong kumsuk zah dong ding'n",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Van tokhom nusia in, "
+       },
+       {
+        "ch": "G",
+        "tx": "nong kumsuk zah dong ding'n"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Kua hi lel ka hiam"
+      "l": "Kua hi lel ka hiam",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kua hi lel ka hiam"
+       }
+      ]
      }
     ]
    },
@@ -5754,15 +13676,33 @@ var EXTRA = [
     "lines": [
      {
       "c": "D",
-      "l": "Kei tang simmawh gentheih thuak ding'n"
+      "l": "Kei tang simmawh gentheih thuak ding'n",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kei tang simmawh gentheih thuak ding'n"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Kei nong tatkhiat zah ding'n, nong iplah zah ding in"
+      "l": "Kei nong tatkhiat zah ding'n, nong iplah zah ding in",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Kei nong tatkhiat zah ding'n, nong iplah zah ding in"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Kei lel bang ka hiam"
+      "l": "Kei lel bang ka hiam",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kei lel bang ka hiam"
+       }
+      ]
      }
     ]
    },
@@ -5771,35 +13711,83 @@ var EXTRA = [
     "lines": [
      {
       "c": "D",
-      "l": "Nong itna si nong luan na"
+      "l": "Nong itna si nong luan na",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nong itna si nong luan na"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Hehpihna'n kei hong bat na"
+      "l": "Hehpihna'n kei hong bat na",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Hehpihna'n kei hong bat na"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "Ka hoih ka dik man hi kei"
+      "l": "Ka hoih ka dik man hi kei",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "Ka hoih ka dik man hi kei"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Ka sep man zong hi kei"
+      "l": "Ka sep man zong hi kei",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka sep man zong hi kei"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Pa aw ci'n kong sap theihna"
+      "l": "Pa aw ci'n kong sap theihna",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Pa aw ci'n kong sap theihna"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "A hang dang bangmah om kei"
+      "l": "A hang dang bangmah om kei",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "A hang dang bangmah om kei"
+       }
+      ]
      },
      {
       "c": "A",
-      "l": "A hang omlo itna tawh"
+      "l": "A hang omlo itna tawh",
+      "segs": [
+       {
+        "ch": "A",
+        "tx": "A hang omlo itna tawh"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Kei nong it man na hi zaw"
+      "l": "Kei nong it man na hi zaw",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Kei nong it man na hi zaw"
+       }
+      ]
      }
     ]
    },
@@ -5808,27 +13796,71 @@ var EXTRA = [
     "lines": [
      {
       "c": "Bm",
-      "l": "Nang hang'n tun man nei tangh"
+      "l": "Nang hang'n tun man nei tangh",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Nang hang'n tun man nei tangh"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Nong it ka tel sem ciang"
+      "l": "Nong it ka tel sem ciang",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nong it ka tel sem ciang"
+       }
+      ]
      },
      {
       "c": "D F#m",
-      "l": "Ka hamphat lam ki phawk ingh"
+      "l": "Ka hamphat lam ki phawk ingh",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka hamphat "
+       },
+       {
+        "ch": "F#m",
+        "tx": "lam ki phawk ingh"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Nang hang'n suakta zo tangh"
+      "l": "Nang hang'n suakta zo tangh",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Nang hang'n suakta zo tangh"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Nong it ka muh sem ciang'n"
+      "l": "Nong it ka muh sem ciang'n",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nong it ka muh sem ciang'n"
+       }
+      ]
      },
      {
       "c": "D A",
-      "l": "Ka lungdamna khang sem"
+      "l": "Ka lungdamna khang sem",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Ka "
+       },
+       {
+        "ch": "A",
+        "tx": "lungdamna khang sem"
+       }
+      ]
      }
     ]
    },
@@ -5892,27 +13924,79 @@ var EXTRA = [
     "lines": [
      {
       "c": "B",
-      "l": "Thuman Pasian kikhel ngeilo"
+      "l": "Thuman Pasian kikhel ngeilo",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Thuman Pasian kikhel ngeilo"
+       }
+      ]
      },
      {
       "c": "E",
-      "l": "Na itna lian genzawh hilo"
+      "l": "Na itna lian genzawh hilo",
+      "segs": [
+       {
+        "ch": "E",
+        "tx": "Na itna lian genzawh hilo"
+       }
+      ]
      },
      {
       "c": "G#m E B",
-      "l": "Sangpen ah ki lamto, Nang bang Pasian om lo"
+      "l": "Sangpen ah ki lamto, Nang bang Pasian om lo",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Sangpen ah ki "
+       },
+       {
+        "ch": "E",
+        "tx": "lamto, Nang bang "
+       },
+       {
+        "ch": "B",
+        "tx": "Pasian om lo"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Na vangliatna tel zawh hilo"
+      "l": "Na vangliatna tel zawh hilo",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Na vangliatna tel zawh hilo"
+       }
+      ]
      },
      {
       "c": "F#",
-      "l": "Na kumpi gam ki ling ngeilo"
+      "l": "Na kumpi gam ki ling ngeilo",
+      "segs": [
+       {
+        "ch": "F#",
+        "tx": "Na kumpi gam ki ling ngeilo"
+       }
+      ]
      },
      {
       "c": "G#m E B",
-      "l": "Sihna'n hon len zolo, Leitung na zozo hi"
+      "l": "Sihna'n hon len zolo, Leitung na zozo hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Sihna'n hon len "
+       },
+       {
+        "ch": "E",
+        "tx": "zolo, Leitung "
+       },
+       {
+        "ch": "B",
+        "tx": "na zozo hi"
+       }
+      ]
      }
     ]
    },
@@ -5921,11 +14005,47 @@ var EXTRA = [
     "lines": [
      {
       "c": "G#m E B F#",
-      "l": "A tawntung Nang na hoih hi Topa"
+      "l": "A tawntung Nang na hoih hi Topa",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "A "
+       },
+       {
+        "ch": "E",
+        "tx": "tawntung Nang "
+       },
+       {
+        "ch": "B",
+        "tx": "na hoih "
+       },
+       {
+        "ch": "F#",
+        "tx": "hi Topa"
+       }
+      ]
      },
      {
       "c": "G#m E B F#",
-      "l": "Min khempeuh lak pan lian pen Zeisu"
+      "l": "Min khempeuh lak pan lian pen Zeisu",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Min "
+       },
+       {
+        "ch": "E",
+        "tx": "khempeuh lak "
+       },
+       {
+        "ch": "B",
+        "tx": "pan lian "
+       },
+       {
+        "ch": "F#",
+        "tx": "pen Zeisu"
+       }
+      ]
      }
     ]
    },
@@ -5934,27 +14054,79 @@ var EXTRA = [
     "lines": [
      {
       "c": "B",
-      "l": "Van leh lei khempeuh in, Na min hong phat hi"
+      "l": "Van leh lei khempeuh in, Na min hong phat hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Van leh lei khempeuh in, Na min hong phat hi"
+       }
+      ]
      },
      {
       "c": "F#",
-      "l": "Minam khempeuh'n, Nang hong bia uh hi"
+      "l": "Minam khempeuh'n, Nang hong bia uh hi",
+      "segs": [
+       {
+        "ch": "F#",
+        "tx": "Minam khempeuh'n, Nang hong bia uh hi"
+       }
+      ]
      },
      {
       "c": "G#m E B",
-      "l": "Na min thang hi, Nang na lian hi Topa"
+      "l": "Na min thang hi, Nang na lian hi Topa",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Na min thang "
+       },
+       {
+        "ch": "E",
+        "tx": "hi, Nang na "
+       },
+       {
+        "ch": "B",
+        "tx": "lian hi Topa"
+       }
+      ]
      },
      {
       "c": "B",
-      "l": "Vanglian na khut te in, na lianpi sem zo"
+      "l": "Vanglian na khut te in, na lianpi sem zo",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Vanglian na khut te in, na lianpi sem zo"
+       }
+      ]
      },
      {
       "c": "F#",
-      "l": "Mailam hunte, Na khut sung om hi"
+      "l": "Mailam hunte, Na khut sung om hi",
+      "segs": [
+       {
+        "ch": "F#",
+        "tx": "Mailam hunte, Na khut sung om hi"
+       }
+      ]
      },
      {
       "c": "G#m E B",
-      "l": "A hoih Pasian Nang a ding nungta ing"
+      "l": "A hoih Pasian Nang a ding nungta ing",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "A hoih "
+       },
+       {
+        "ch": "E",
+        "tx": "Pasian Nang a "
+       },
+       {
+        "ch": "B",
+        "tx": "ding nungta ing"
+       }
+      ]
      }
     ]
    },
@@ -5963,15 +14135,45 @@ var EXTRA = [
     "lines": [
      {
       "c": "B",
-      "l": "Leitung khempeuh Nang na uk hi"
+      "l": "Leitung khempeuh Nang na uk hi",
+      "segs": [
+       {
+        "ch": "B",
+        "tx": "Leitung khempeuh Nang na uk hi"
+       }
+      ]
      },
      {
       "c": "F#",
-      "l": "Ka hihna teng Nang kong pia hi"
+      "l": "Ka hihna teng Nang kong pia hi",
+      "segs": [
+       {
+        "ch": "F#",
+        "tx": "Ka hihna teng Nang kong pia hi"
+       }
+      ]
      },
      {
       "c": "G#m E B F#",
-      "l": "Ka lungsim khempeuh Nang bek kong it hi"
+      "l": "Ka lungsim khempeuh Nang bek kong it hi",
+      "segs": [
+       {
+        "ch": "G#m",
+        "tx": "Ka "
+       },
+       {
+        "ch": "E",
+        "tx": "lungsim khempeuh "
+       },
+       {
+        "ch": "B",
+        "tx": "Nang bek "
+       },
+       {
+        "ch": "F#",
+        "tx": "kong it hi"
+       }
+      ]
      }
     ]
    },
@@ -6048,19 +14250,59 @@ var EXTRA = [
     "lines": [
      {
       "c": "C G",
-      "l": "A piang thei lo nate, a piang theih loh lai tak in"
+      "l": "A piang thei lo nate, a piang theih loh lai tak in",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A piang thei lo nate, "
+       },
+       {
+        "ch": "G",
+        "tx": "a piang theih loh lai tak in"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "A piang sak thei Topa, nang kong bia hi"
+      "l": "A piang sak thei Topa, nang kong bia hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A piang sak thei "
+       },
+       {
+        "ch": "C",
+        "tx": "Topa, nang kong bia hi"
+       }
+      ]
      },
      {
       "c": "C G",
-      "l": "Ka sep theih loh nate, ka hih zawh loh nate"
+      "l": "Ka sep theih loh nate, ka hih zawh loh nate",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ka sep theih loh nate, "
+       },
+       {
+        "ch": "G",
+        "tx": "ka hih zawh loh nate"
+       }
+      ]
      },
      {
       "c": "F C",
-      "l": "A piang sak thei Topa, nang kong bia hi"
+      "l": "A piang sak thei Topa, nang kong bia hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "A piang sak thei "
+       },
+       {
+        "ch": "C",
+        "tx": "Topa, nang kong bia hi"
+       }
+      ]
      }
     ]
    },
@@ -6069,19 +14311,47 @@ var EXTRA = [
     "lines": [
      {
       "c": "Dm",
-      "l": "A thanem mi khempeuh"
+      "l": "A thanem mi khempeuh",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "A thanem mi khempeuh"
+       }
+      ]
      },
      {
       "c": "Em",
-      "l": "A zawngkhal mi khempeuh"
+      "l": "A zawngkhal mi khempeuh",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "A zawngkhal mi khempeuh"
+       }
+      ]
      },
      {
       "c": "F D",
-      "l": "Hong phong hong dom to Pasian"
+      "l": "Hong phong hong dom to Pasian",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Hong phong hong "
+       },
+       {
+        "ch": "D",
+        "tx": "dom to Pasian"
+       }
+      ]
      },
      {
       "c": "G",
-      "l": "Nang kong bia hi"
+      "l": "Nang kong bia hi",
+      "segs": [
+       {
+        "ch": "G",
+        "tx": "Nang kong bia hi"
+       }
+      ]
      }
     ]
    },
@@ -6090,31 +14360,89 @@ var EXTRA = [
     "lines": [
      {
       "c": "C",
-      "l": "Na khempeuh hih thei hi"
+      "l": "Na khempeuh hih thei hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Na khempeuh hih thei hi"
+       }
+      ]
      },
      {
       "c": "Am",
-      "l": "Na khempeuh sem thei hi"
+      "l": "Na khempeuh sem thei hi",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Na khempeuh sem thei hi"
+       }
+      ]
      },
      {
       "c": "Dm C G",
-      "l": "Na khempeuhte, piang sak in Na uk hi"
+      "l": "Na khempeuhte, piang sak in Na uk hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Na "
+       },
+       {
+        "ch": "C",
+        "tx": "khempeuhte, piang sak "
+       },
+       {
+        "ch": "G",
+        "tx": "in Na uk hi"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Nang kong pahtawi den ding"
+      "l": "Nang kong pahtawi den ding",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nang kong pahtawi den ding"
+       }
+      ]
      },
      {
       "c": "Am",
-      "l": "Topa Na hoih den hi"
+      "l": "Topa Na hoih den hi",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Topa Na hoih den hi"
+       }
+      ]
      },
      {
       "c": "Dm C G",
-      "l": "Nisim naisim, hong phat in kong bia ding"
+      "l": "Nisim naisim, hong phat in kong bia ding",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Nisim "
+       },
+       {
+        "ch": "C",
+        "tx": "naisim, hong phat "
+       },
+       {
+        "ch": "G",
+        "tx": "in kong bia ding"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "A hoih pen Zeisu"
+      "l": "A hoih pen Zeisu",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A hoih pen Zeisu"
+       }
+      ]
      }
     ]
    },
@@ -6149,7 +14477,13 @@ var EXTRA = [
      },
      {
       "c": "C",
-      "l": "A hoih pen Zeisu"
+      "l": "A hoih pen Zeisu",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "A hoih pen Zeisu"
+       }
+      ]
      }
     ]
    }
@@ -6182,19 +14516,83 @@ var EXTRA = [
     "lines": [
      {
       "c": "C G Am Em",
-      "l": "Topa nong hehpihna, It baang lo, kei a ding"
+      "l": "Topa nong hehpihna, It baang lo, kei a ding",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Topa nong "
+       },
+       {
+        "ch": "G",
+        "tx": "hehpihna, "
+       },
+       {
+        "ch": "Am",
+        "tx": "It baang "
+       },
+       {
+        "ch": "Em",
+        "tx": "lo, kei a ding"
+       }
+      ]
      },
      {
       "c": "F Dm G",
-      "l": "Kicing hi, bei hun neilo hi"
+      "l": "Kicing hi, bei hun neilo hi",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Kicing "
+       },
+       {
+        "ch": "Dm",
+        "tx": "hi, bei hun "
+       },
+       {
+        "ch": "G",
+        "tx": "neilo hi"
+       }
+      ]
      },
      {
       "c": "C G Am Em",
-      "l": "Kikhelhun, nei ngeilo, zingsim thaksuak den hi"
+      "l": "Kikhelhun, nei ngeilo, zingsim thaksuak den hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Kikhelhun, "
+       },
+       {
+        "ch": "G",
+        "tx": "nei ngeilo, "
+       },
+       {
+        "ch": "Am",
+        "tx": "zingsim "
+       },
+       {
+        "ch": "Em",
+        "tx": "thaksuak den hi"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Nong hehpihna, tehpih ding a dang omlo"
+      "l": "Nong hehpihna, tehpih ding a dang omlo",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nong "
+       },
+       {
+        "ch": "G",
+        "tx": "hehpihna, tehpih ding "
+       },
+       {
+        "ch": "C",
+        "tx": "a dang omlo"
+       }
+      ]
      }
     ]
    },
@@ -6216,19 +14614,87 @@ var EXTRA = [
     "lines": [
      {
       "c": "C G F C",
-      "l": "Hatsat hun ciang, nong ompih den hi"
+      "l": "Hatsat hun ciang, nong ompih den hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Hatsat "
+       },
+       {
+        "ch": "G",
+        "tx": "hun ciang, "
+       },
+       {
+        "ch": "F",
+        "tx": "nong "
+       },
+       {
+        "ch": "C",
+        "tx": "ompih den hi"
+       }
+      ]
      },
      {
       "c": "Dm G C G",
-      "l": "Hong huh in, lam nong, lak den hi"
+      "l": "Hong huh in, lam nong, lak den hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Hong huh "
+       },
+       {
+        "ch": "G",
+        "tx": "in, lam "
+       },
+       {
+        "ch": "C",
+        "tx": "nong, lak "
+       },
+       {
+        "ch": "G",
+        "tx": "den hi"
+       }
+      ]
      },
      {
       "c": "C G F C",
-      "l": "Ka dah hun ciang, nong hehnem den hi"
+      "l": "Ka dah hun ciang, nong hehnem den hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ka dah "
+       },
+       {
+        "ch": "G",
+        "tx": "hun ciang, "
+       },
+       {
+        "ch": "F",
+        "tx": "nong "
+       },
+       {
+        "ch": "C",
+        "tx": "hehnem den hi"
+       }
+      ]
      },
      {
       "c": "Dm G C",
-      "l": "Kei a ding, ka lawm hoih pen nang na hi"
+      "l": "Kei a ding, ka lawm hoih pen nang na hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Kei a ding, "
+       },
+       {
+        "ch": "G",
+        "tx": "ka lawm hoih "
+       },
+       {
+        "ch": "C",
+        "tx": "pen nang na hi"
+       }
+      ]
      }
     ]
    },
@@ -6237,19 +14703,87 @@ var EXTRA = [
     "lines": [
      {
       "c": "C G F C",
-      "l": "Ka mailam hun, na khut sung om hi"
+      "l": "Ka mailam hun, na khut sung om hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Ka "
+       },
+       {
+        "ch": "G",
+        "tx": "mailam hun, "
+       },
+       {
+        "ch": "F",
+        "tx": "na khut "
+       },
+       {
+        "ch": "C",
+        "tx": "sung om hi"
+       }
+      ]
      },
      {
       "c": "Dm G C G",
-      "l": "Nang sung ah, lungmuang, in om ning"
+      "l": "Nang sung ah, lungmuang, in om ning",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Nang sung "
+       },
+       {
+        "ch": "G",
+        "tx": "ah, "
+       },
+       {
+        "ch": "C",
+        "tx": "lungmuang, in "
+       },
+       {
+        "ch": "G",
+        "tx": "om ning"
+       }
+      ]
      },
      {
       "c": "C G F C",
-      "l": "Hong nusia ngei lo, mawh in khial mah ta leng"
+      "l": "Hong nusia ngei lo, mawh in khial mah ta leng",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Hong "
+       },
+       {
+        "ch": "G",
+        "tx": "nusia ngei lo, "
+       },
+       {
+        "ch": "F",
+        "tx": "mawh in khial "
+       },
+       {
+        "ch": "C",
+        "tx": "mah ta leng"
+       }
+      ]
      },
      {
       "c": "Dm G C",
-      "l": "A tawntung, nong ompih den hi"
+      "l": "A tawntung, nong ompih den hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "A "
+       },
+       {
+        "ch": "G",
+        "tx": "tawntung, nong "
+       },
+       {
+        "ch": "C",
+        "tx": "ompih den hi"
+       }
+      ]
      }
     ]
    },
@@ -6258,11 +14792,43 @@ var EXTRA = [
     "lines": [
      {
       "c": "C G Am Em",
-      "l": "Kikhelhun, nei ngeilo, zingsim thaksuak den hi"
+      "l": "Kikhelhun, nei ngeilo, zingsim thaksuak den hi",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Kikhelhun, "
+       },
+       {
+        "ch": "G",
+        "tx": "nei ngeilo, "
+       },
+       {
+        "ch": "Am",
+        "tx": "zingsim "
+       },
+       {
+        "ch": "Em",
+        "tx": "thaksuak den hi"
+       }
+      ]
      },
      {
       "c": "F G C",
-      "l": "Nong hehpihna, tehpih ding a dang omlo"
+      "l": "Nong hehpihna, tehpih ding a dang omlo",
+      "segs": [
+       {
+        "ch": "F",
+        "tx": "Nong "
+       },
+       {
+        "ch": "G",
+        "tx": "hehpihna, tehpih ding "
+       },
+       {
+        "ch": "C",
+        "tx": "a dang omlo"
+       }
+      ]
      }
     ]
    }
@@ -6334,19 +14900,83 @@ var EXTRA = [
     "lines": [
      {
       "c": "C Em Am",
-      "l": "La in sa ning Topa nong itna"
+      "l": "La in sa ning Topa nong itna",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "La in sa "
+       },
+       {
+        "ch": "Em",
+        "tx": "ning Topa "
+       },
+       {
+        "ch": "Am",
+        "tx": "nong itna"
+       }
+      ]
      },
      {
       "c": "Dm F A# G",
-      "l": "Naubang nong kem aa, nong nusia ngei kei hi"
+      "l": "Naubang nong kem aa, nong nusia ngei kei hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Naubang nong "
+       },
+       {
+        "ch": "F",
+        "tx": "kem aa, "
+       },
+       {
+        "ch": "A#",
+        "tx": "nong nusia "
+       },
+       {
+        "ch": "G",
+        "tx": "ngei kei hi"
+       }
+      ]
      },
      {
       "c": "C Em Am",
-      "l": "Abeisa ka hun leh mailam zong"
+      "l": "Abeisa ka hun leh mailam zong",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Abeisa "
+       },
+       {
+        "ch": "Em",
+        "tx": "ka hun leh "
+       },
+       {
+        "ch": "Am",
+        "tx": "mailam zong"
+       }
+      ]
      },
      {
       "c": "Dm F A# G",
-      "l": "Topa nang khut sung, a vekpi in om hi"
+      "l": "Topa nang khut sung, a vekpi in om hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Topa "
+       },
+       {
+        "ch": "F",
+        "tx": "nang khut sung, "
+       },
+       {
+        "ch": "A#",
+        "tx": "a vekpi "
+       },
+       {
+        "ch": "G",
+        "tx": "in om hi"
+       }
+      ]
      }
     ]
    },
@@ -6355,19 +14985,71 @@ var EXTRA = [
     "lines": [
      {
       "c": "Fmaj7 Em",
-      "l": "Leimi mawhna hang, gimthuakin singkhuam tungah"
+      "l": "Leimi mawhna hang, gimthuakin singkhuam tungah",
+      "segs": [
+       {
+        "ch": "Fmaj7",
+        "tx": "Leimi mawhna hang, "
+       },
+       {
+        "ch": "Em",
+        "tx": "gimthuakin singkhuam tungah"
+       }
+      ]
      },
      {
       "c": "Dm G C",
-      "l": "Na nunna pia in kei nong tan zo"
+      "l": "Na nunna pia in kei nong tan zo",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Na nunna "
+       },
+       {
+        "ch": "G",
+        "tx": "pia in kei "
+       },
+       {
+        "ch": "C",
+        "tx": "nong tan zo"
+       }
+      ]
      },
      {
       "c": "Fmaj7 Em A",
-      "l": "Lungkham haksatna, lungdamna tawh nong hei sak"
+      "l": "Lungkham haksatna, lungdamna tawh nong hei sak",
+      "segs": [
+       {
+        "ch": "Fmaj7",
+        "tx": "Lungkham "
+       },
+       {
+        "ch": "Em",
+        "tx": "haksatna, lungdamna "
+       },
+       {
+        "ch": "A",
+        "tx": "tawh nong hei sak"
+       }
+      ]
      },
      {
       "c": "Dm D7 G",
-      "l": "Ka nunna sun nibang Nong tan hi"
+      "l": "Ka nunna sun nibang Nong tan hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Ka nunna "
+       },
+       {
+        "ch": "D7",
+        "tx": "sun nibang "
+       },
+       {
+        "ch": "G",
+        "tx": "Nong tan hi"
+       }
+      ]
      }
     ]
    },
@@ -6376,35 +15058,103 @@ var EXTRA = [
     "lines": [
      {
       "c": "C",
-      "l": "Phat phat ning ka hu tawp dong in"
+      "l": "Phat phat ning ka hu tawp dong in",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Phat phat ning ka hu tawp dong in"
+       }
+      ]
      },
      {
       "c": "Am",
-      "l": "Nong itna thute sut sut ning"
+      "l": "Nong itna thute sut sut ning",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Nong itna thute sut sut ning"
+       }
+      ]
      },
      {
       "c": "Dm F",
-      "l": "It bang lo kei lel nong it a"
+      "l": "It bang lo kei lel nong it a",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "It bang lo kei "
+       },
+       {
+        "ch": "F",
+        "tx": "lel nong it a"
+       }
+      ]
      },
      {
       "c": "A# G",
-      "l": "Na sisan tawh nong tan"
+      "l": "Na sisan tawh nong tan",
+      "segs": [
+       {
+        "ch": "A#",
+        "tx": "Na sisan "
+       },
+       {
+        "ch": "G",
+        "tx": "tawh nong tan"
+       }
+      ]
      },
      {
       "c": "C",
-      "l": "Nong gupna thute gen khia ning"
+      "l": "Nong gupna thute gen khia ning",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Nong gupna thute gen khia ning"
+       }
+      ]
      },
      {
       "c": "Am",
-      "l": "Zeisu ka neih man nuam lua ing"
+      "l": "Zeisu ka neih man nuam lua ing",
+      "segs": [
+       {
+        "ch": "Am",
+        "tx": "Zeisu ka neih man nuam lua ing"
+       }
+      ]
      },
      {
       "c": "Dm F",
-      "l": "Tul ngeilo nong hehpihna"
+      "l": "Tul ngeilo nong hehpihna",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "Tul ngeilo "
+       },
+       {
+        "ch": "F",
+        "tx": "nong hehpihna"
+       }
+      ]
      },
      {
       "c": "Dm G C",
-      "l": "A lianpen itna tawh kei nong it hi"
+      "l": "A lianpen itna tawh kei nong it hi",
+      "segs": [
+       {
+        "ch": "Dm",
+        "tx": "A lianpen "
+       },
+       {
+        "ch": "G",
+        "tx": "itna tawh "
+       },
+       {
+        "ch": "C",
+        "tx": "kei nong it hi"
+       }
+      ]
      }
     ]
    },
@@ -6413,35 +15163,103 @@ var EXTRA = [
     "lines": [
      {
       "c": "D",
-      "l": "Phat phat ning ka hu tawp dong in"
+      "l": "Phat phat ning ka hu tawp dong in",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Phat phat ning ka hu tawp dong in"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Nong itna thute sut sut ning"
+      "l": "Nong itna thute sut sut ning",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Nong itna thute sut sut ning"
+       }
+      ]
      },
      {
       "c": "Em G",
-      "l": "It bang lo kei lel nong it a"
+      "l": "It bang lo kei lel nong it a",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "It bang lo kei "
+       },
+       {
+        "ch": "G",
+        "tx": "lel nong it a"
+       }
+      ]
      },
      {
       "c": "C A",
-      "l": "Na sisan tawh nong tan"
+      "l": "Na sisan tawh nong tan",
+      "segs": [
+       {
+        "ch": "C",
+        "tx": "Na sisan "
+       },
+       {
+        "ch": "A",
+        "tx": "tawh nong tan"
+       }
+      ]
      },
      {
       "c": "D",
-      "l": "Nong gupna thute gen khia ning"
+      "l": "Nong gupna thute gen khia ning",
+      "segs": [
+       {
+        "ch": "D",
+        "tx": "Nong gupna thute gen khia ning"
+       }
+      ]
      },
      {
       "c": "Bm",
-      "l": "Zeisu ka neih man nuam lua ing"
+      "l": "Zeisu ka neih man nuam lua ing",
+      "segs": [
+       {
+        "ch": "Bm",
+        "tx": "Zeisu ka neih man nuam lua ing"
+       }
+      ]
      },
      {
       "c": "Em G",
-      "l": "Tul ngeilo nong hehpihna"
+      "l": "Tul ngeilo nong hehpihna",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Tul ngeilo "
+       },
+       {
+        "ch": "G",
+        "tx": "nong hehpihna"
+       }
+      ]
      },
      {
       "c": "Em A D",
-      "l": "A lianpen itna tawh kei nong it hi"
+      "l": "A lianpen itna tawh kei nong it hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "A lianpen "
+       },
+       {
+        "ch": "A",
+        "tx": "itna tawh "
+       },
+       {
+        "ch": "D",
+        "tx": "kei nong it hi"
+       }
+      ]
      }
     ]
    },
@@ -6450,11 +15268,35 @@ var EXTRA = [
     "lines": [
      {
       "c": "Em G",
-      "l": "Tul ngeilo nong hehpihna"
+      "l": "Tul ngeilo nong hehpihna",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "Tul ngeilo "
+       },
+       {
+        "ch": "G",
+        "tx": "nong hehpihna"
+       }
+      ]
      },
      {
       "c": "Em A D",
-      "l": "A lianpen itna tawh kei nong it hi"
+      "l": "A lianpen itna tawh kei nong it hi",
+      "segs": [
+       {
+        "ch": "Em",
+        "tx": "A lianpen "
+       },
+       {
+        "ch": "A",
+        "tx": "itna tawh "
+       },
+       {
+        "ch": "D",
+        "tx": "kei nong it hi"
+       }
+      ]
      }
     ]
    }

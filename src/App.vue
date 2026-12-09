@@ -140,12 +140,21 @@
             <button v-if="transposeSteps !== 0" @click="transposeSteps = 0">Original Key ah kik in</button>
           </div>
           <p v-if="currentSong.chordKey && currentSong.key && !currentSong.key.startsWith(currentSong.chordKey)" class="note">Achord sheet pen Key {{ currentSong.chordKey }} ah hi (la key: {{ currentSong.key }}).</p>
+          <p class="note">Achord te pen a kikhengna word ah ki koih hi — original achord sheet a chord te order tawh kizui in.</p>
           <div class="chords" :style="{ fontSize: lyricSize + 'rem' }">
             <template v-for="(part, i) in currentSong.chords" :key="i">
               <div class="sec">{{ part.sec }}</div>
               <div v-for="(line, j) in part.lines" :key="j" class="chord-pair">
-                <div v-if="line.c" class="chordline">{{ transposeLine(line.c, transposeSteps) }}</div>
-                <div v-if="line.l" class="chordlyric">{{ line.l }}</div>
+                <div v-if="line.segs" class="chord-line">
+                  <span v-for="(seg, k) in line.segs" :key="k" class="chord-seg">
+                    <span class="chord-seg-ch">{{ transposeLine(seg.ch, transposeSteps) }}</span>
+                    <span class="chord-seg-tx">{{ seg.tx }}</span>
+                  </span>
+                </div>
+                <template v-else>
+                  <div v-if="line.c" class="chordline">{{ transposeLine(line.c, transposeSteps) }}</div>
+                  <div v-if="line.l" class="chordlyric">{{ line.l }}</div>
+                </template>
               </div>
             </template>
           </div>
@@ -307,7 +316,10 @@ function transpose(d) { transposeSteps.value = Math.min(11, Math.max(-11, transp
 async function copyChords() {
   if (!currentSong.value?.chords) return
   const s = currentSong.value
-  const text = s.title + ' — Key ' + transposedKey.value + '\n' + s.chords.map((p) => p.sec + '\n' + p.lines.map((ln) => (ln.c ? transposeLine(ln.c, transposeSteps.value) + '\n' : '') + (ln.l || '')).join('\n')).join('\n\n')
+  const text = s.title + ' — Key ' + transposedKey.value + '\n' + s.chords.map((p) => p.sec + '\n' + p.lines.map((ln) => {
+    if (ln.segs) return ln.segs.map((sg) => '[' + transposeLine(sg.ch, transposeSteps.value) + ']' + sg.tx).join('').replace(/[ \t]+$/, '')
+    return (ln.c ? transposeLine(ln.c, transposeSteps.value) + '\n' : '') + (ln.l || '')
+  }).join('\n')).join('\n\n')
   try { await navigator.clipboard.writeText(text); showToast('Achord copy ki zo hi ✓') }
   catch { showToast('Copy theih lo hi') }
 }
