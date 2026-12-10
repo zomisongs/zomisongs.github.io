@@ -5,9 +5,6 @@ var SONGS = [
   "artist": "Traditional",
   "sec": "top",
   "phuak": "Isaac Watts, George F. Handel",
-  "key": "D (Pasal)",
-  "bpm": 78,
-  "tsig": "4/4",
   "yt": "VM-iTXKp91w",
   "url": "https://zomiworshipcollective.com/lyrics/leitung-lungdam-topa-hong-pai-traditional/",
   "lyrics": [
@@ -27,441 +24,7 @@ var SONGS = [
     "Verse 4",
     "Hong hehpihna thupha bel in\nLeitung hong uk ding hi\nA minthang siang-tho hong itna\nMi khempeuh theisak hi\nMi khempeuh theisak hi\nMi khem, Mi khem, peuh theisak hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "D G A D",
-      "l": ""
-     },
-     {
-      "c": "G A D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D G A D",
-      "l": "Leitung lungdam Topa hong pai",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Leitung "
-       },
-       {
-        "ch": "G",
-        "tx": "lungdam "
-       },
-       {
-        "ch": "A",
-        "tx": "Topa "
-       },
-       {
-        "ch": "D",
-        "tx": "hong pai"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kumpi za ngah ding hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kumpi "
-       },
-       {
-        "ch": "A",
-        "tx": "za ngah "
-       },
-       {
-        "ch": "D",
-        "tx": "ding hi"
-       }
-      ]
-     },
-     {
-      "c": "G D G D",
-      "l": "Lungsim khempeuh bawlphatsak hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Lungsim "
-       },
-       {
-        "ch": "D",
-        "tx": "khempeuh "
-       },
-       {
-        "ch": "G",
-        "tx": "bawlphatsak "
-       },
-       {
-        "ch": "D",
-        "tx": "hi"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Van leh lei lasak ngai, Van leh lei lasak ngai",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Van leh lei lasak ngai, "
-       },
-       {
-        "ch": "A",
-        "tx": "Van leh lei lasak ngai"
-       }
-      ]
-     },
-     {
-      "c": "G Em A D",
-      "l": "Van leh, van leh, lei la sak ngai",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Van leh, "
-       },
-       {
-        "ch": "Em",
-        "tx": "van leh, "
-       },
-       {
-        "ch": "A",
-        "tx": "lei la "
-       },
-       {
-        "ch": "D",
-        "tx": "sak ngai"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "D G A D",
-      "l": "Leitung nuam na'ng Zeisu maang hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Leitung "
-       },
-       {
-        "ch": "G",
-        "tx": "nuam na'ng "
-       },
-       {
-        "ch": "A",
-        "tx": "Zeisu "
-       },
-       {
-        "ch": "D",
-        "tx": "maang hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Mihing te'n lasa hen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Mihing "
-       },
-       {
-        "ch": "A",
-        "tx": "te'n "
-       },
-       {
-        "ch": "D",
-        "tx": "lasa hen"
-       }
-      ]
-     },
-     {
-      "c": "G D G D",
-      "l": "Lo lai tui pi, suangpi mualpi'n",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Lo lai "
-       },
-       {
-        "ch": "D",
-        "tx": "tui pi, "
-       },
-       {
-        "ch": "G",
-        "tx": "suangpi "
-       },
-       {
-        "ch": "D",
-        "tx": "mualpi'n"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Kidem in ham uh hen, Kidem in ham uh hen",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kidem in ham uh hen, "
-       },
-       {
-        "ch": "A",
-        "tx": "Kidem in ham uh hen"
-       }
-      ]
-     },
-     {
-      "c": "G Em A D",
-      "l": "Kidem, kidem, in ham uh hen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kidem, "
-       },
-       {
-        "ch": "Em",
-        "tx": "kidem, "
-       },
-       {
-        "ch": "A",
-        "tx": "in ham "
-       },
-       {
-        "ch": "D",
-        "tx": "uh hen"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 3",
-    "lines": [
-     {
-      "c": "D G A D",
-      "l": "Nung ciang mawhna, a khan loh na'ng",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nung ciang "
-       },
-       {
-        "ch": "G",
-        "tx": "mawhna, "
-       },
-       {
-        "ch": "A",
-        "tx": "a khan "
-       },
-       {
-        "ch": "D",
-        "tx": "loh na'ng"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Ling in bawlsia lo ding",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ling in "
-       },
-       {
-        "ch": "A",
-        "tx": "bawlsia "
-       },
-       {
-        "ch": "D",
-        "tx": "lo ding"
-       }
-      ]
-     },
-     {
-      "c": "G D G D",
-      "l": "A pha lo na, a pha bel in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A pha "
-       },
-       {
-        "ch": "D",
-        "tx": "lo na, "
-       },
-       {
-        "ch": "G",
-        "tx": "a pha "
-       },
-       {
-        "ch": "D",
-        "tx": "bel in"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Bawl pha ding hong pai ding",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Bawl pha ding hong pai ding"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Bawl pha ding hong pai ding",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Bawl pha ding hong pai ding"
-       }
-      ]
-     },
-     {
-      "c": "G Em A D",
-      "l": "Bawl pha, bawl pha ding hong pai ding",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Bawl pha, "
-       },
-       {
-        "ch": "Em",
-        "tx": "bawl pha "
-       },
-       {
-        "ch": "A",
-        "tx": "ding hong "
-       },
-       {
-        "ch": "D",
-        "tx": "pai ding"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 4",
-    "lines": [
-     {
-      "c": "D G A D",
-      "l": "Hong hehpihna thupha bel in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "G",
-        "tx": "hehpihna "
-       },
-       {
-        "ch": "A",
-        "tx": "thupha "
-       },
-       {
-        "ch": "D",
-        "tx": "bel in"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Leitung hong uk ding hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Leitung "
-       },
-       {
-        "ch": "A",
-        "tx": "hong uk "
-       },
-       {
-        "ch": "D",
-        "tx": "ding hi"
-       }
-      ]
-     },
-     {
-      "c": "G D G D",
-      "l": "A minthang siang-tho hong itna",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A "
-       },
-       {
-        "ch": "D",
-        "tx": "minthang "
-       },
-       {
-        "ch": "G",
-        "tx": "siang-tho hong "
-       },
-       {
-        "ch": "D",
-        "tx": "itna"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Mi khempeuh theisak hi, Mi khempeuh theisak hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Mi khempeuh theisak hi, "
-       },
-       {
-        "ch": "A",
-        "tx": "Mi khempeuh theisak hi"
-       }
-      ]
-     },
-     {
-      "c": "G Em A D",
-      "l": "Mi khem, Mi khem, peuh theisak hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Mi khem, "
-       },
-       {
-        "ch": "Em",
-        "tx": "Mi khem, "
-       },
-       {
-        "ch": "A",
-        "tx": "peuh "
-       },
-       {
-        "ch": "D",
-        "tx": "theisak hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 2,
@@ -469,9 +32,6 @@ var SONGS = [
   "artist": "Sian Lun",
   "sec": "top",
   "phuak": "Sian",
-  "key": "G (Numei)",
-  "bpm": 67,
-  "tsig": "4/4",
   "yt": "FKpIwRdXnKU",
   "url": "https://zomiworshipcollective.com/lyrics/pasian-hong-pai/",
   "lyrics": [
@@ -491,433 +51,7 @@ var SONGS = [
     "Bridge (x2)",
     "Khuamial sungah khua hong vak zo\nGumpa hang in, tu'n khua mu zo\nHencipna pan hong khah khia zo\nGumpa hang in, tu'n suakta zo"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "G C G D/F# Em",
-      "l": ""
-     },
-     {
-      "c": "Am C D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "G C",
-      "l": "Pasian Tapa'n van inn nuam",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Pasian "
-       },
-       {
-        "ch": "C",
-        "tx": "Tapa'n van inn nuam"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Nusia'n lei mi hong suak",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nusia'n lei mi hong suak"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Suah nang inn omlo",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Suah nang inn omlo"
-       }
-      ]
-     },
-     {
-      "c": "Am D",
-      "l": "Zin buk khat nangawn awng nawn lo",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Zin buk khat "
-       },
-       {
-        "ch": "D",
-        "tx": "nangawn awng nawn lo"
-       }
-      ]
-     },
-     {
-      "c": "G C",
-      "l": "Leitung mite gum ding Pa",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Leitung "
-       },
-       {
-        "ch": "C",
-        "tx": "mite gum ding Pa"
-       }
-      ]
-     },
-     {
-      "c": "G D/F# Em",
-      "l": "Bawng an kuang sung hong ki sial",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Bawng an "
-       },
-       {
-        "ch": "D/F#",
-        "tx": "kuang sung "
-       },
-       {
-        "ch": "Em",
-        "tx": "hong ki sial"
-       }
-      ]
-     },
-     {
-      "c": "Am D",
-      "l": "Ki niamkhiatna tak tawh hong pai zo hi",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Ki niamkhiatna tak "
-       },
-       {
-        "ch": "D",
-        "tx": "tawh hong pai zo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "G C",
-      "l": "Minthanna puanpi suah in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Minthanna "
-       },
-       {
-        "ch": "C",
-        "tx": "puanpi suah in"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Leitung hon ding hong tuak",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Leitung hon ding hong tuak"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Hauhna, vangliatna",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hauhna, vangliatna"
-       }
-      ]
-     },
-     {
-      "c": "Am D",
-      "l": "Nopsakna te'n zong khaam zo lo",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Nopsakna te'n "
-       },
-       {
-        "ch": "D",
-        "tx": "zong khaam zo lo"
-       }
-      ]
-     },
-     {
-      "c": "G C",
-      "l": "Mawhna khat zong neilo Pa",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Mawhna khat "
-       },
-       {
-        "ch": "C",
-        "tx": "zong neilo Pa"
-       }
-      ]
-     },
-     {
-      "c": "B Em",
-      "l": "Hong it luat man in ah",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Hong it luat "
-       },
-       {
-        "ch": "Em",
-        "tx": "man in ah"
-       }
-      ]
-     },
-     {
-      "c": "C D G",
-      "l": "Nuntakna pia ding hong pai zo hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nuntakna "
-       },
-       {
-        "ch": "D",
-        "tx": "pia ding hong "
-       },
-       {
-        "ch": "G",
-        "tx": "pai zo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "G D Em Bm",
-      "l": "Ama min in Zeisu hi, Pasian' Tapa neihsun",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ama min "
-       },
-       {
-        "ch": "D",
-        "tx": "in Zeisu "
-       },
-       {
-        "ch": "Em",
-        "tx": "hi, Pasian' "
-       },
-       {
-        "ch": "Bm",
-        "tx": "Tapa neihsun"
-       }
-      ]
-     },
-     {
-      "c": "C A D",
-      "l": "A mite mawhna sung pan gumkhia Pa hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A mite "
-       },
-       {
-        "ch": "A",
-        "tx": "mawhna sung pan "
-       },
-       {
-        "ch": "D",
-        "tx": "gumkhia Pa hi"
-       }
-      ]
-     },
-     {
-      "c": "G D B Em",
-      "l": "Ama'n hong nusia ngei lo, Emmanuel hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ama'n "
-       },
-       {
-        "ch": "D",
-        "tx": "hong nusia "
-       },
-       {
-        "ch": "B",
-        "tx": "ngei lo, "
-       },
-       {
-        "ch": "Em",
-        "tx": "Emmanuel hi"
-       }
-      ]
-     },
-     {
-      "c": "C D G C D",
-      "l": "Eite tawh Pasian hong om khawm hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Eite "
-       },
-       {
-        "ch": "D",
-        "tx": "tawh "
-       },
-       {
-        "ch": "G",
-        "tx": "Pasian "
-       },
-       {
-        "ch": "C",
-        "tx": "hong om "
-       },
-       {
-        "ch": "D",
-        "tx": "khawm hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "G D B Em",
-      "l": ""
-     },
-     {
-      "c": "C D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2",
-    "lines": [
-     {
-      "c": "Am Em",
-      "l": "Khuamial sungah khua hong vak zo",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Khuamial sungah "
-       },
-       {
-        "ch": "Em",
-        "tx": "khua hong vak zo"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Gumpa hang in, tu'n khua mu zo",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Gumpa hang in, "
-       },
-       {
-        "ch": "D",
-        "tx": "tu'n khua mu zo"
-       }
-      ]
-     },
-     {
-      "c": "Am Em",
-      "l": "Hencipna pan hong khah khia zo",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Hencipna pan "
-       },
-       {
-        "ch": "Em",
-        "tx": "hong khah khia zo"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Gumpa hang in, tu'n suakta zo",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Gumpa hang in, "
-       },
-       {
-        "ch": "D",
-        "tx": "tu'n suakta zo"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "G D B Em",
-      "l": "Ama'n hong nusia ngei lo, Emmanuel hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ama'n "
-       },
-       {
-        "ch": "D",
-        "tx": "hong nusia "
-       },
-       {
-        "ch": "B",
-        "tx": "ngei lo, "
-       },
-       {
-        "ch": "Em",
-        "tx": "Emmanuel hi"
-       }
-      ]
-     },
-     {
-      "c": "C D G",
-      "l": "Eite tawh Pasian hong om khawm hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Eite tawh "
-       },
-       {
-        "ch": "D",
-        "tx": "Pasian hong "
-       },
-       {
-        "ch": "G",
-        "tx": "om khawm hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "G"
+  ]
  },
  {
   "id": 3,
@@ -925,9 +59,6 @@ var SONGS = [
   "artist": "",
   "sec": "top",
   "phuak": "Edward S. Barnes",
-  "key": "G (Pasal)",
-  "bpm": 117,
-  "tsig": "4/4",
   "yt": "rzI4SyZD8f0",
   "url": "https://zomiworshipcollective.com/lyrics/vangtung-mite-lasakna-kiza/",
   "lyrics": [
@@ -947,330 +78,7 @@ var SONGS = [
     "Verse 3",
     "Betlen khua ah hong pai in\nNote'n zong hong en ve un\nKhazih Kumpi khukdin in\nNote'n zong hong phat pih un"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "G",
-      "l": ""
-     },
-     {
-      "c": "G C Em C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Vantung mite lasakna",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Vantung mite lasakna"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Zang leitung ah kiza hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Zang leitung ah kiza hi"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Mual sang te'n zong sang sawn a",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Mual sang te'n zong sang sawn a"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Lungdamna la ki thawn hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Lungdamna la ki thawn hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "G Am G D",
-      "l": "Thang……………………ta hen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Thang"
-       },
-       {
-        "ch": "Am",
-        "tx": "…………"
-       },
-       {
-        "ch": "G",
-        "tx": "…………ta "
-       },
-       {
-        "ch": "D",
-        "tx": "hen"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Pasian min thang ta hen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Pasian min "
-       },
-       {
-        "ch": "D",
-        "tx": "thang ta hen"
-       }
-      ]
-     },
-     {
-      "c": "G Am G D",
-      "l": "Thang……………..…….ta hen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Thang"
-       },
-       {
-        "ch": "Am",
-        "tx": "……………"
-       },
-       {
-        "ch": "G",
-        "tx": "..……"
-       },
-       {
-        "ch": "D",
-        "tx": ".ta hen"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Van a sang bel Pasian",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Van a sang "
-       },
-       {
-        "ch": "D",
-        "tx": "bel Pasian"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "G C Em C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Tuucingte no lungdamna",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Tuucingte no lungdamna"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Nuamna late bang thu hiam",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nuamna late bang thu hiam"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Vantung la ngaih no sakna",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Vantung la ngaih no sakna"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Lungdamna thu bang hang hiam",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Lungdamna thu bang hang hiam"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 3",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Betlen khua ah hong pai in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Betlen khua ah hong pai in"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Note'n zong hong en ve un",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Note'n zong hong en ve un"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Khazih Kumpi khukdin in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Khazih Kumpi khukdin in"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Note'n zong hong phat pih un",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Note'n zong hong phat pih un"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "G Am G D",
-      "l": "Thang……………………ta hen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Thang"
-       },
-       {
-        "ch": "Am",
-        "tx": "…………"
-       },
-       {
-        "ch": "G",
-        "tx": "…………ta "
-       },
-       {
-        "ch": "D",
-        "tx": "hen"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Pasian min thang ta hen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Pasian min "
-       },
-       {
-        "ch": "D",
-        "tx": "thang ta hen"
-       }
-      ]
-     },
-     {
-      "c": "G Am G D",
-      "l": "Thang……………..…….ta hen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Thang"
-       },
-       {
-        "ch": "Am",
-        "tx": "……………"
-       },
-       {
-        "ch": "G",
-        "tx": "..……"
-       },
-       {
-        "ch": "D",
-        "tx": ".ta hen"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Van a sang bel Pasian",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Van a sang "
-       },
-       {
-        "ch": "D",
-        "tx": "bel Pasian"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "G C Em C",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "G"
+  ]
  },
  {
   "id": 4,
@@ -1278,9 +86,6 @@ var SONGS = [
   "artist": "",
   "sec": "top",
   "phuak": "Emily Elizabeth Steela Eliott",
-  "key": "F (Pasal)",
-  "bpm": 88,
-  "tsig": "4/4",
   "yt": "ky7fTPZZRME",
   "url": "https://zomiworshipcollective.com/lyrics/nang-a-ding-omna-om/",
   "lyrics": [
@@ -1304,406 +109,7 @@ var SONGS = [
     "Verse 4",
     "Zeisu in zawhna tawh hong paisuk ciang\nPengkul aw tawh hong pai ding hi\nAmah'n a aw tawh keimah hong sam ding\n'Ka kiang om in' hong ci ding hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "F C F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "F A# F",
-      "l": "Zeisu in van ah tokhom nusia a",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Zeisu in "
-       },
-       {
-        "ch": "A#",
-        "tx": "van ah "
-       },
-       {
-        "ch": "F",
-        "tx": "tokhom nusia a"
-       }
-      ]
-     },
-     {
-      "c": "A# F C",
-      "l": "Mi a ding leitung hong pai zo",
-      "segs": [
-       {
-        "ch": "A#",
-        "tx": "Mi a "
-       },
-       {
-        "ch": "F",
-        "tx": "ding leitung "
-       },
-       {
-        "ch": "C",
-        "tx": "hong pai zo"
-       }
-      ]
-     },
-     {
-      "c": "F A# F",
-      "l": "A hong suak ding in Betlen khuasung ah",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A hong suak "
-       },
-       {
-        "ch": "A#",
-        "tx": "ding in "
-       },
-       {
-        "ch": "F",
-        "tx": "Betlen khuasung ah"
-       }
-      ]
-     },
-     {
-      "c": "F C F",
-      "l": "A hong suahna ding inn om lo",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A hong "
-       },
-       {
-        "ch": "C",
-        "tx": "suahna ding "
-       },
-       {
-        "ch": "F",
-        "tx": "inn om lo"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "F A# F",
-      "l": "Zeisu in a hong kumsuk laitak in",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Zeisu in "
-       },
-       {
-        "ch": "A#",
-        "tx": "a hong "
-       },
-       {
-        "ch": "F",
-        "tx": "kumsuk laitak in"
-       }
-      ]
-     },
-     {
-      "c": "A# F C",
-      "l": "Vantung miten pengkul tum hi",
-      "segs": [
-       {
-        "ch": "A#",
-        "tx": "Vantung "
-       },
-       {
-        "ch": "F",
-        "tx": "miten "
-       },
-       {
-        "ch": "C",
-        "tx": "pengkul tum hi"
-       }
-      ]
-     },
-     {
-      "c": "F A# F",
-      "l": "Hih hang gina lo bek tawh hong suak a",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Hih hang "
-       },
-       {
-        "ch": "A#",
-        "tx": "gina lo bek "
-       },
-       {
-        "ch": "F",
-        "tx": "tawh hong suak a"
-       }
-      ]
-     },
-     {
-      "c": "F C F",
-      "l": "Leitung hong kiniam sak ta hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Leitung "
-       },
-       {
-        "ch": "C",
-        "tx": "hong kiniam "
-       },
-       {
-        "ch": "F",
-        "tx": "sak ta hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 3",
-    "lines": [
-     {
-      "c": "F A# F",
-      "l": "Ngia in zong kua nei a, vasa in zong",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Ngia in zong "
-       },
-       {
-        "ch": "A#",
-        "tx": "kua nei a, "
-       },
-       {
-        "ch": "F",
-        "tx": "vasa in zong"
-       }
-      ]
-     },
-     {
-      "c": "A# F C",
-      "l": "Sing dawn ah bu a nei uh hi",
-      "segs": [
-       {
-        "ch": "A#",
-        "tx": "Sing dawn "
-       },
-       {
-        "ch": "F",
-        "tx": "ah bu a "
-       },
-       {
-        "ch": "C",
-        "tx": "nei uh hi"
-       }
-      ]
-     },
-     {
-      "c": "F A# F",
-      "l": "Hih hang Galilee gam Zeisu om lai",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Hih hang "
-       },
-       {
-        "ch": "A#",
-        "tx": "Galilee gam "
-       },
-       {
-        "ch": "F",
-        "tx": "Zeisu om lai"
-       }
-      ]
-     },
-     {
-      "c": "F C F",
-      "l": "A lupna leitung bek a hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A "
-       },
-       {
-        "ch": "C",
-        "tx": "lupna leitung "
-       },
-       {
-        "ch": "F",
-        "tx": "bek a hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 4",
-    "lines": [
-     {
-      "c": "F A# F",
-      "l": "Zeisu in zawhna tawh hong paisuk ciang",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Zeisu in "
-       },
-       {
-        "ch": "A#",
-        "tx": "zawhna tawh "
-       },
-       {
-        "ch": "F",
-        "tx": "hong paisuk ciang"
-       }
-      ]
-     },
-     {
-      "c": "A# F C",
-      "l": "Pengkul aw tawh hong pai ding hi",
-      "segs": [
-       {
-        "ch": "A#",
-        "tx": "Pengkul "
-       },
-       {
-        "ch": "F",
-        "tx": "aw tawh hong "
-       },
-       {
-        "ch": "C",
-        "tx": "pai ding hi"
-       }
-      ]
-     },
-     {
-      "c": "F A# F",
-      "l": "Amah'n a aw tawh keimah hong sam ding",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Amah'n a "
-       },
-       {
-        "ch": "A#",
-        "tx": "aw tawh "
-       },
-       {
-        "ch": "F",
-        "tx": "keimah hong sam ding"
-       }
-      ]
-     },
-     {
-      "c": "F C F",
-      "l": "'Ka kiang om in' hong ci ding hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "'Ka kiang "
-       },
-       {
-        "ch": "C",
-        "tx": "om in' hong "
-       },
-       {
-        "ch": "F",
-        "tx": "ci ding hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "F A#",
-      "l": "Keima lungsim sung hong om in",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Keima lungsim "
-       },
-       {
-        "ch": "A#",
-        "tx": "sung hong om in"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Nang a ding omna a om hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nang a ding "
-       },
-       {
-        "ch": "C",
-        "tx": "omna a om hi"
-       }
-      ]
-     },
-     {
-      "c": "F A#",
-      "l": "Keima lungsim sung hong om ta in",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Keima lungsim "
-       },
-       {
-        "ch": "A#",
-        "tx": "sung hong om ta in"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Nang a ding omna a om hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nang a ding "
-       },
-       {
-        "ch": "C",
-        "tx": "omna a om hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "F C F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "F C F",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "F"
+  ]
  },
  {
   "id": 5,
@@ -1711,9 +117,6 @@ var SONGS = [
   "artist": "Phillip + Ruth",
   "sec": "top",
   "phuak": "Phillip Piang",
-  "key": "C (Numei)",
-  "bpm": 67.5,
-  "tsig": "4/4",
   "yt": "5-xPWA-5UoU",
   "url": "https://zomiworshipcollective.com/lyrics/lungdam-kohna/",
   "lyrics": [
@@ -1733,430 +136,7 @@ var SONGS = [
     "Bridge x4",
     "Lungdam ing Topa\nNang tung lungdam ing\nLungkim ing Topa\nNang sung lungkim ing"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "C",
-      "l": "Thupha nong piak zah in",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Thupha nong piak zah in"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Lungdam hong ko zo keng",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Lungdam hong "
-       },
-       {
-        "ch": "C",
-        "tx": "ko zo keng"
-       }
-      ]
-     },
-     {
-      "c": "G F C",
-      "l": "Kam in cin lo, khitui mal bek hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kam in cin "
-       },
-       {
-        "ch": "F",
-        "tx": "lo, khitui "
-       },
-       {
-        "ch": "C",
-        "tx": "mal bek hi"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Ka hih theihna zah in",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ka hih theihna zah in"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Lungdam hong ko ning maw",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Lungdam hong "
-       },
-       {
-        "ch": "C",
-        "tx": "ko ning maw"
-       }
-      ]
-     },
-     {
-      "c": "G F C",
-      "l": "Hong sang in ka lungsim tawng pan hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hong sang in "
-       },
-       {
-        "ch": "F",
-        "tx": "ka lungsim "
-       },
-       {
-        "ch": "C",
-        "tx": "tawng pan hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "C",
-      "l": "A sanna lam nong pi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A sanna lam nong pi"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Ki lawm lo zah dong in",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Ki lawm lo "
-       },
-       {
-        "ch": "C",
-        "tx": "zah dong in"
-       }
-      ]
-     },
-     {
-      "c": "G F C",
-      "l": "Nong hehpihna lo a dang hi kei",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nong "
-       },
-       {
-        "ch": "F",
-        "tx": "hehpihna lo a "
-       },
-       {
-        "ch": "C",
-        "tx": "dang hi kei"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Hi zah a hoih Pasian",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Hi zah a hoih Pasian"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Kong neih man nuam lua ing",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Kong neih man "
-       },
-       {
-        "ch": "C",
-        "tx": "nuam lua ing"
-       }
-      ]
-     },
-     {
-      "c": "G F C",
-      "l": "Nang sung ka lungdamna'n ka hatna hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nang sung ka "
-       },
-       {
-        "ch": "F",
-        "tx": "lungdamna'n "
-       },
-       {
-        "ch": "C",
-        "tx": "ka hatna hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "C F C",
-      "l": "Lungdam koh ding simloh",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Lungdam "
-       },
-       {
-        "ch": "F",
-        "tx": "koh ding "
-       },
-       {
-        "ch": "C",
-        "tx": "simloh"
-       }
-      ]
-     },
-     {
-      "c": "G Am",
-      "l": "Leibat dang nei keng",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Leibat "
-       },
-       {
-        "ch": "Am",
-        "tx": "dang nei keng"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Topa lungdam koh ding",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Topa "
-       },
-       {
-        "ch": "C",
-        "tx": "lungdam koh ding"
-       }
-      ]
-     },
-     {
-      "c": "Dm G",
-      "l": "Nisim nong pia hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Nisim "
-       },
-       {
-        "ch": "G",
-        "tx": "nong pia hi"
-       }
-      ]
-     },
-     {
-      "c": "C F",
-      "l": "Nong it, nong hehpihna",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nong it, nong "
-       },
-       {
-        "ch": "F",
-        "tx": "hehpihna"
-       }
-      ]
-     },
-     {
-      "c": "G Am",
-      "l": "Kei a ding ki cing lua",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kei a ding "
-       },
-       {
-        "ch": "Am",
-        "tx": "ki cing lua"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Na hoihna te simsim in",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Na hoihna "
-       },
-       {
-        "ch": "C",
-        "tx": "te simsim in"
-       }
-      ]
-     },
-     {
-      "c": "G C",
-      "l": "Lungdam hong koko ning",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Lungdam hong "
-       },
-       {
-        "ch": "C",
-        "tx": "koko ning"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "C Em Am C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "C F C Am F C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x4",
-    "lines": [
-     {
-      "c": "C Am",
-      "l": "Lungdam ing Topa",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Lungdam "
-       },
-       {
-        "ch": "Am",
-        "tx": "ing Topa"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Nang tung lungdam ing",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nang tung "
-       },
-       {
-        "ch": "C",
-        "tx": "lungdam ing"
-       }
-      ]
-     },
-     {
-      "c": "C Am",
-      "l": "Lungkim ing Topa",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Lungkim "
-       },
-       {
-        "ch": "Am",
-        "tx": "ing Topa"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Nang sung lungkim ing",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nang sung "
-       },
-       {
-        "ch": "C",
-        "tx": "lungkim ing"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "F C",
-      "l": "Na hoihna te simsim in",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Na hoihna "
-       },
-       {
-        "ch": "C",
-        "tx": "te simsim in"
-       }
-      ]
-     },
-     {
-      "c": "G C",
-      "l": "Lungdam hong koko ning",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Lungdam hong "
-       },
-       {
-        "ch": "C",
-        "tx": "koko ning"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "C"
+  ]
  },
  {
   "id": 6,
@@ -2164,9 +144,6 @@ var SONGS = [
   "artist": "",
   "sec": "top",
   "phuak": "C. Frederick Oakeley",
-  "key": "E (Numei)",
-  "bpm": 74,
-  "tsig": "4/4",
   "yt": "0CEPltseTtk",
   "url": "https://zomiworshipcollective.com/lyrics/hong-pai-un-thu-um-teng/",
   "lyrics": [
@@ -2186,366 +163,7 @@ var SONGS = [
     "Verse 3",
     "Hi hi hong hon ding Pa\nTuni'n kong dawn uh… hi\nZeisu Topa na… min thang tawn… tung ta hen\nPa Pasian deih thu\nMi bang in hong piang ta"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "E",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "E B",
-      "l": "Hong pai un thu um teng",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Hong pai un "
-       },
-       {
-        "ch": "B",
-        "tx": "thu um teng"
-       }
-      ]
-     },
-     {
-      "c": "E B",
-      "l": "Lungdam in kipak… in",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Lungdam in "
-       },
-       {
-        "ch": "B",
-        "tx": "kipak… in"
-       }
-      ]
-     },
-     {
-      "c": "C#m B F#sus B",
-      "l": "Hong pai un va en… ni, Betlen… khua sung ah",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Hong pai "
-       },
-       {
-        "ch": "B",
-        "tx": "un va en… "
-       },
-       {
-        "ch": "F#sus",
-        "tx": "ni, Betlen… "
-       },
-       {
-        "ch": "B",
-        "tx": "khua sung ah"
-       }
-      ]
-     },
-     {
-      "c": "E A E",
-      "l": "Vantung Kumpipa",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Vantung "
-       },
-       {
-        "ch": "A E",
-        "tx": "Kumpipa"
-       }
-      ]
-     },
-     {
-      "c": "C#m B",
-      "l": "Bawngkuang sung hong suak ci",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Bawngkuang sung "
-       },
-       {
-        "ch": "B",
-        "tx": "hong suak ci"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "E B",
-      "l": "Sa un kipahna la",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Sa un "
-       },
-       {
-        "ch": "B",
-        "tx": "kipahna la"
-       }
-      ]
-     },
-     {
-      "c": "E B",
-      "l": "Vantung mi honte… aw",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Vantung mi "
-       },
-       {
-        "ch": "B",
-        "tx": "honte… aw"
-       }
-      ]
-     },
-     {
-      "c": "C#m B F#sus B",
-      "l": "Vantung a sang bel . . .na khempeuh…thawnsak un",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Vantung a "
-       },
-       {
-        "ch": "B",
-        "tx": "sang bel . "
-       },
-       {
-        "ch": "F#sus",
-        "tx": ". .na "
-       },
-       {
-        "ch": "B",
-        "tx": "khempeuh…thawnsak un"
-       }
-      ]
-     },
-     {
-      "c": "E A E",
-      "l": "Van sang belna ah",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Van "
-       },
-       {
-        "ch": "A",
-        "tx": "sang "
-       },
-       {
-        "ch": "E",
-        "tx": "belna ah"
-       }
-      ]
-     },
-     {
-      "c": "C#m B",
-      "l": "Pasian minthang ta hen",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Pasian "
-       },
-       {
-        "ch": "B",
-        "tx": "minthang ta hen"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 3",
-    "lines": [
-     {
-      "c": "E B",
-      "l": "Hi hi hong hon ding Pa",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Hi hi hong "
-       },
-       {
-        "ch": "B",
-        "tx": "hon ding Pa"
-       }
-      ]
-     },
-     {
-      "c": "E B",
-      "l": "Tuni'n kong dawn uh… hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Tuni'n kong "
-       },
-       {
-        "ch": "B",
-        "tx": "dawn uh… hi"
-       }
-      ]
-     },
-     {
-      "c": "C#m B F#sus B",
-      "l": "Zeisu Topa na… min thang tawn… tung ta hen",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Zeisu "
-       },
-       {
-        "ch": "B",
-        "tx": "Topa na… "
-       },
-       {
-        "ch": "F#sus",
-        "tx": "min thang tawn… "
-       },
-       {
-        "ch": "B",
-        "tx": "tung ta hen"
-       }
-      ]
-     },
-     {
-      "c": "E A E",
-      "l": "Pa Pasian deih thu",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Pa "
-       },
-       {
-        "ch": "A",
-        "tx": "Pasian "
-       },
-       {
-        "ch": "E",
-        "tx": "deih thu"
-       }
-      ]
-     },
-     {
-      "c": "C#m B",
-      "l": "Mi bang in hong piang ta",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Mi bang in "
-       },
-       {
-        "ch": "B",
-        "tx": "hong piang ta"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "E",
-      "l": "Va bia ni hong paita un",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Va bia ni hong paita un"
-       }
-      ]
-     },
-     {
-      "c": "E B",
-      "l": "Va bia ni hong paita un",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Va bia ni "
-       },
-       {
-        "ch": "B",
-        "tx": "hong paita un"
-       }
-      ]
-     },
-     {
-      "c": "A B",
-      "l": "Hong pai un va bia ni",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Hong pai un "
-       },
-       {
-        "ch": "B",
-        "tx": "va bia ni"
-       }
-      ]
-     },
-     {
-      "c": "B E",
-      "l": "Khazih… . Topa",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Khazih… "
-       },
-       {
-        "ch": "E",
-        "tx": ". Topa"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "A B",
-      "l": "Hong pai un va bia ni",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Hong pai un "
-       },
-       {
-        "ch": "B",
-        "tx": "va bia ni"
-       }
-      ]
-     },
-     {
-      "c": "B E",
-      "l": "Khazih… . Topa",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Khazih… "
-       },
-       {
-        "ch": "E",
-        "tx": ". Topa"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "E"
+  ]
  },
  {
   "id": 7,
@@ -2553,9 +171,6 @@ var SONGS = [
   "artist": "Sian Lun",
   "sec": "top",
   "phuak": "Sian",
-  "key": "E (Numei)",
-  "bpm": 71,
-  "tsig": "4/4",
   "yt": "kZwyeFUE9zw",
   "url": "https://zomiworshipcollective.com/lyrics/lungdam-leiba/",
   "lyrics": [
@@ -2575,361 +190,7 @@ var SONGS = [
     "Verse 2",
     "Ka nunna ka leh et kik ciang'n\nNa khutma vive mu kik ing\nKa mailam hunte khempeuh\nNa khut sung a vekpi'n om hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "E C#m",
-      "l": ""
-     },
-     {
-      "c": "B A F#m E",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "E B",
-      "l": "Pasian hehpihna bei ngei lo",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Pasian "
-       },
-       {
-        "ch": "B",
-        "tx": "hehpihna bei ngei lo"
-       }
-      ]
-     },
-     {
-      "c": "C#m B A",
-      "l": "Hong itna zong ki khel ngei lo",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Hong "
-       },
-       {
-        "ch": "B",
-        "tx": "itna zong ki "
-       },
-       {
-        "ch": "A",
-        "tx": "khel ngei lo"
-       }
-      ]
-     },
-     {
-      "c": "E B",
-      "l": "Zing ni hong suak pelmawh bang'n",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Zing ni hong "
-       },
-       {
-        "ch": "B",
-        "tx": "suak pelmawh bang'n"
-       }
-      ]
-     },
-     {
-      "c": "F#m E/G# A",
-      "l": "Tatsat lo ki zom paisuak hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Tatsat "
-       },
-       {
-        "ch": "E/G#",
-        "tx": "lo ki zom "
-       },
-       {
-        "ch": "A",
-        "tx": "paisuak hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "E B",
-      "l": "Ka nunna ka leh et kik ciang'n",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka nunna ka "
-       },
-       {
-        "ch": "B",
-        "tx": "leh et kik ciang'n"
-       }
-      ]
-     },
-     {
-      "c": "C#m B A",
-      "l": "Na khutma vive mu kik ing",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Na "
-       },
-       {
-        "ch": "B",
-        "tx": "khutma vive "
-       },
-       {
-        "ch": "A",
-        "tx": "mu kik ing"
-       }
-      ]
-     },
-     {
-      "c": "E B",
-      "l": "Ka mailam hunte khempeuh",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka mailam "
-       },
-       {
-        "ch": "B",
-        "tx": "hunte khempeuh"
-       }
-      ]
-     },
-     {
-      "c": "F#m E/G# A",
-      "l": "Na khut sung a vekpi'n om hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Na khut "
-       },
-       {
-        "ch": "E/G#",
-        "tx": "sung a "
-       },
-       {
-        "ch": "A",
-        "tx": "vekpi'n om hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "F#m C#m",
-      "l": "Nong cing, nong kem khial ngei kei hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Nong cing, nong kem "
-       },
-       {
-        "ch": "C#m",
-        "tx": "khial ngei kei hi"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Na thuman tawntung hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Na thuman "
-       },
-       {
-        "ch": "E",
-        "tx": "tawntung hi"
-       }
-      ]
-     },
-     {
-      "c": "D C#m",
-      "l": "Nisim nong piak thupha te",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nisim nong "
-       },
-       {
-        "ch": "C#m",
-        "tx": "piak thupha te"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Ki lawm lo zah dong'n lian lua e",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Ki lawm lo zah dong'n lian lua e"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "E",
-      "l": "Lungdam koh ding simloh",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Lungdam koh ding simloh"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Ke'n leiba dang nei keng",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Ke'n leiba dang nei keng"
-       }
-      ]
-     },
-     {
-      "c": "C#m B A",
-      "l": "Sim zawh ding hi lo, kei tung nong hoihna te",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Sim zawh ding "
-       },
-       {
-        "ch": "B",
-        "tx": "hi lo, kei tung "
-       },
-       {
-        "ch": "A",
-        "tx": "nong hoihna te"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Leivui pan nong lamto",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Leivui pan nong lamto"
-       }
-      ]
-     },
-     {
-      "c": "G#m",
-      "l": "Nin phual pan nong domto",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nin phual pan nong domto"
-       }
-      ]
-     },
-     {
-      "c": "E/G# C#m B A",
-      "l": "Ka lu hong phong Pa na hi, ka Pasian na hi",
-      "segs": [
-       {
-        "ch": "E/G#",
-        "tx": "Ka lu hong "
-       },
-       {
-        "ch": "C#m",
-        "tx": "phong Pa na "
-       },
-       {
-        "ch": "B",
-        "tx": "hi, ka "
-       },
-       {
-        "ch": "A",
-        "tx": "Pasian na hi"
-       }
-      ]
-     },
-     {
-      "c": "F#m E/G#",
-      "l": "Hih la tawh nang kong phat hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Hih la tawh "
-       },
-       {
-        "ch": "E/G#",
-        "tx": "nang kong phat hi"
-       }
-      ]
-     },
-     {
-      "c": "A B E",
-      "l": "Nuam lua ing nong it ma'n, kei tung a hoih Topa",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Nuam lua ing nong "
-       },
-       {
-        "ch": "B",
-        "tx": "it ma'n, kei tung "
-       },
-       {
-        "ch": "E",
-        "tx": "a hoih Topa"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "E C#m",
-      "l": ""
-     },
-     {
-      "c": "B A F#m E",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "E C#m",
-      "l": ""
-     },
-     {
-      "c": "B A F#m E",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "E"
+  ]
  },
  {
   "id": 8,
@@ -2937,9 +198,6 @@ var SONGS = [
   "artist": "Sian Music",
   "sec": "top",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "QUCnfXgijIU",
   "url": "https://zomiworshipcollective.com/lyrics/nang-na-ki-lawm-hi/",
   "lyrics": [
@@ -2959,288 +217,7 @@ var SONGS = [
     "Bridge",
     "Nang na siangtho hi\nNang na minthang hi\nNang kong phat ding hi\nNang na kilawm hi\nTawntung kumpipa\nNang kong bia ding hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "B E",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "B",
-      "l": "Vangliatna tawh ki dim hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Vangliatna tawh ki dim hi"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Van tokhom tung na maang hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Van tokhom tung na maang hi"
-       }
-      ]
-     },
-     {
-      "c": "C#m F#",
-      "l": "Pasian tuuno, Nang na siangtho hi",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Pasian tuuno, "
-       },
-       {
-        "ch": "F#",
-        "tx": "Nang na siangtho hi"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Nang bang omlo hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang bang omlo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "B",
-      "l": "Khuk khempeuh te khukdin in",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Khuk khempeuh te khukdin in"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Lei khempeuh in mang ding hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Lei khempeuh in mang ding hi"
-       }
-      ]
-     },
-     {
-      "c": "C#m F#",
-      "l": "Vangtung mite'n zong phat uh hi",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Vangtung mite'n "
-       },
-       {
-        "ch": "F#",
-        "tx": "zong phat uh hi"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Pasian tuuno kilawm hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Pasian tuuno kilawm hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "B",
-      "l": "Nang na siangtho hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang na siangtho hi"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Na min lian phatcim ngei keng",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Na min lian phatcim ngei keng"
-       }
-      ]
-     },
-     {
-      "c": "F#",
-      "l": "Tawntung itna nei Pa",
-      "segs": [
-       {
-        "ch": "F#",
-        "tx": "Tawntung itna nei Pa"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Na hehpihna phat phat ning",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Na hehpihna phat phat ning"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Nang na kilawm hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang na kilawm hi"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Na hoihna etcim ngei keng",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Na hoihna etcim ngei keng"
-       }
-      ]
-     },
-     {
-      "c": "F#",
-      "l": "Ka lungsim khempeuh tawh",
-      "segs": [
-       {
-        "ch": "F#",
-        "tx": "Ka lungsim khempeuh tawh"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Khutte lam in kong bia hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Khutte lam in kong bia hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental x8",
-    "lines": [
-     {
-      "c": "E F# G#m F#",
-      "l": ""
-     },
-     {
-      "c": "B F#",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2",
-    "lines": [
-     {
-      "c": "G#m E",
-      "l": "Nang na siangtho hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang na "
-       },
-       {
-        "ch": "E",
-        "tx": "siangtho hi"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Nang na minthang hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang na minthang hi"
-       }
-      ]
-     },
-     {
-      "c": "D#m",
-      "l": "Nang kong phat ding hi",
-      "segs": [
-       {
-        "ch": "D#m",
-        "tx": "Nang kong phat ding hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Nang na kilawm hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang na "
-       },
-       {
-        "ch": "E",
-        "tx": "kilawm hi"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Tawntung kumpipa",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Tawntung kumpipa"
-       }
-      ]
-     },
-     {
-      "c": "D#m",
-      "l": "Nang kong bia ding hi",
-      "segs": [
-       {
-        "ch": "D#m",
-        "tx": "Nang kong bia ding hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "B"
+  ]
  },
  {
   "id": 9,
@@ -3248,9 +225,6 @@ var SONGS = [
   "artist": "Phillip + Ruth",
   "sec": "top",
   "phuak": "Phillip Piang",
-  "key": "E (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "FQ05cAnaudQ",
   "url": "https://zomiworshipcollective.com/lyrics/ka-lungdam/",
   "lyrics": [
@@ -3266,374 +240,7 @@ var SONGS = [
     "Verse 2",
     "Lungzinna leh nat leh satna'n\nLummei bang hong tuam zel hang\nKa lungdam hun, ka cidam hun\nSim zawh loh tam zaw ee\nKa tuah thute tel zo lo in\nKhitui ka nul zel hang\nNa gelnate a sia om ngei kei\nLungdam na ding vive hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "E",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "E B",
-      "l": "Zan khuamial sung nong kep man in",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Zan khuamial sung "
-       },
-       {
-        "ch": "B",
-        "tx": "nong kep man in"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Nuam tak in ka ihmu hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Nuam tak in "
-       },
-       {
-        "ch": "E",
-        "tx": "ka ihmu hi"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Zingsang tho in ka khanlawh sial",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Zingsang tho in "
-       },
-       {
-        "ch": "E",
-        "tx": "ka khanlawh sial"
-       }
-      ]
-     },
-     {
-      "c": "F#m B",
-      "l": "Lametna thak nong guan",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Lametna "
-       },
-       {
-        "ch": "B",
-        "tx": "thak nong guan"
-       }
-      ]
-     },
-     {
-      "c": "E B",
-      "l": "Zingsang tuung in nong lungdam sak",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Zingsang tuung "
-       },
-       {
-        "ch": "B",
-        "tx": "in nong lungdam sak"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Zingvai nong hawm sak hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Zingvai nong "
-       },
-       {
-        "ch": "E",
-        "tx": "hawm sak hi"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Sun tawntung zong nong kep man in",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Sun tawntung zong "
-       },
-       {
-        "ch": "E",
-        "tx": "nong kep man in"
-       }
-      ]
-     },
-     {
-      "c": "B E",
-      "l": "Topa ka lungdam hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Topa ka "
-       },
-       {
-        "ch": "E",
-        "tx": "lungdam hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "E B",
-      "l": "Lungzinna leh nat leh satna'n",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Lungzinna leh "
-       },
-       {
-        "ch": "B",
-        "tx": "nat leh satna'n"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Lummei bang hong tuam zel hang",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Lummei bang "
-       },
-       {
-        "ch": "E",
-        "tx": "hong tuam zel hang"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Ka lungdam hun, ka cidam hun",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Ka lungdam hun, "
-       },
-       {
-        "ch": "E",
-        "tx": "ka cidam hun"
-       }
-      ]
-     },
-     {
-      "c": "F#m B",
-      "l": "Sim zawh loh tam zaw ee",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Sim zawh loh "
-       },
-       {
-        "ch": "B",
-        "tx": "tam zaw ee"
-       }
-      ]
-     },
-     {
-      "c": "E B",
-      "l": "Ka tuah thute tel zo lo in",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka tuah thute "
-       },
-       {
-        "ch": "B",
-        "tx": "tel zo lo in"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Khitui ka nul zel hang",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Khitui ka "
-       },
-       {
-        "ch": "E",
-        "tx": "nul zel hang"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Na gelnate a sia om ngei kei",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Na gelnate "
-       },
-       {
-        "ch": "E",
-        "tx": "a sia om ngei kei"
-       }
-      ]
-     },
-     {
-      "c": "B E",
-      "l": "Lungdam na ding vive hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Lungdam na "
-       },
-       {
-        "ch": "E",
-        "tx": "ding vive hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "E A",
-      "l": "Ka lungdam, Topa kei nong it man in",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka lungdam, Topa "
-       },
-       {
-        "ch": "A",
-        "tx": "kei nong it man in"
-       }
-      ]
-     },
-     {
-      "c": "E F#m B",
-      "l": "Ka lungdam lua, Topa kei nong hehpih man'n",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka lungdam "
-       },
-       {
-        "ch": "F#m",
-        "tx": "lua, Topa kei "
-       },
-       {
-        "ch": "B",
-        "tx": "nong hehpih man'n"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Ka lungdam, nong piak sa thupha te hang",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka lungdam, nong piak "
-       },
-       {
-        "ch": "A",
-        "tx": "sa thupha te hang"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Lungdam koh biakpiakna",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Lungdam koh biakpiakna"
-       }
-      ]
-     },
-     {
-      "c": "B E",
-      "l": "Nang kong pia Topa",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang kong "
-       },
-       {
-        "ch": "E",
-        "tx": "pia Topa"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "E A E F#m B",
-      "l": ""
-     },
-     {
-      "c": "E A E B E",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "E",
-      "l": "Lungdam koh biakpiakna",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Lungdam koh biakpiakna"
-       }
-      ]
-     },
-     {
-      "c": "B A E",
-      "l": "Nang kong pia Topa",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang "
-       },
-       {
-        "ch": "A",
-        "tx": "kong pia "
-       },
-       {
-        "ch": "E",
-        "tx": "Topa"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "E"
+  ]
  },
  {
   "id": 10,
@@ -3641,9 +248,6 @@ var SONGS = [
   "artist": "CBA India",
   "sec": "top",
   "phuak": "Joseph Mohr",
-  "key": "G (Numei)",
-  "bpm": 80,
-  "tsig": "3/4",
   "yt": "PbAEL5iBA4g",
   "url": "https://zomiworshipcollective.com/lyrics/dai-dide-zan-siangtho/",
   "lyrics": [
@@ -3663,404 +267,7 @@ var SONGS = [
     "Verse 4",
     "Dai dide, zan siangtho\nAksipi'n hong taan hen\nVantung mite bang in ah\nSa un Kumpi phatna la\nHong Honpa hong suak hi\nHong Honpa hong suak hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "G",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Dai dide, zan siangtho",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Dai dide, zan siangtho"
-       }
-      ]
-     },
-     {
-      "c": "D Em",
-      "l": "Mial khikhe, tawm sim loh",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Mial khikhe, "
-       },
-       {
-        "ch": "Em",
-        "tx": "tawm sim loh"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Gal a naungek lupna kiim",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Gal a naungek "
-       },
-       {
-        "ch": "G",
-        "tx": "lupna kiim"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Nu siangtho leh ama kiim",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nu siangtho leh "
-       },
-       {
-        "ch": "G",
-        "tx": "ama kiim"
-       }
-      ]
-     },
-     {
-      "c": "D D7 Em",
-      "l": "Naungek limtak ihmu",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Naungek "
-       },
-       {
-        "ch": "D7",
-        "tx": "limtak "
-       },
-       {
-        "ch": "Em",
-        "tx": "ihmu"
-       }
-      ]
-     },
-     {
-      "c": "G D G",
-      "l": "Naungek limtak ihmu",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Naungek "
-       },
-       {
-        "ch": "D",
-        "tx": "limtak "
-       },
-       {
-        "ch": "G",
-        "tx": "ihmu"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Dai dide, zan siangtho",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Dai dide, zan siangtho"
-       }
-      ]
-     },
-     {
-      "c": "D Em",
-      "l": "Thakhat in, theihkholh loh",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Thakhat in, "
-       },
-       {
-        "ch": "Em",
-        "tx": "theihkholh loh"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Tuucingte kiim tang pempam",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Tuucingte "
-       },
-       {
-        "ch": "G",
-        "tx": "kiim tang pempam"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Vantung pan phatna puakkham",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Vantung pan "
-       },
-       {
-        "ch": "G",
-        "tx": "phatna puakkham"
-       }
-      ]
-     },
-     {
-      "c": "D D7 Em",
-      "l": "Khazih hong suak zo hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Khazih "
-       },
-       {
-        "ch": "D7",
-        "tx": "hong suak "
-       },
-       {
-        "ch": "Em",
-        "tx": "zo hi"
-       }
-      ]
-     },
-     {
-      "c": "G D G",
-      "l": "Khazih hong suak zo hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Khazih "
-       },
-       {
-        "ch": "D",
-        "tx": "hong suak "
-       },
-       {
-        "ch": "G",
-        "tx": "zo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 3",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Dai dide, zan siangtho",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Dai dide, zan siangtho"
-       }
-      ]
-     },
-     {
-      "c": "D Em",
-      "l": "Mipilte'n, vaan en to",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Mipilte'n, "
-       },
-       {
-        "ch": "Em",
-        "tx": "vaan en to"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Lam hilh aksi tang zui in",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Lam hilh "
-       },
-       {
-        "ch": "G",
-        "tx": "aksi tang zui in"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Lut uh hi biakna lui in",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Lut uh hi "
-       },
-       {
-        "ch": "G",
-        "tx": "biakna lui in"
-       }
-      ]
-     },
-     {
-      "c": "D D7 Em",
-      "l": "I Kumpi hong suak hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "I "
-       },
-       {
-        "ch": "D7",
-        "tx": "Kumpi hong "
-       },
-       {
-        "ch": "Em",
-        "tx": "suak hi"
-       }
-      ]
-     },
-     {
-      "c": "G D G",
-      "l": "I Kumpi hong suak hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "I "
-       },
-       {
-        "ch": "D",
-        "tx": "Kumpi hong "
-       },
-       {
-        "ch": "G",
-        "tx": "suak hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 4",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Dai dide, zan siangtho",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Dai dide, zan siangtho"
-       }
-      ]
-     },
-     {
-      "c": "D Em",
-      "l": "Aksipi'n hong taan hen",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Aksipi'n "
-       },
-       {
-        "ch": "Em",
-        "tx": "hong taan hen"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Vantung mite bang in ah",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Vantung "
-       },
-       {
-        "ch": "G",
-        "tx": "mite bang in ah"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Sa un Kumpi phatna la",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Sa un "
-       },
-       {
-        "ch": "G",
-        "tx": "Kumpi phatna la"
-       }
-      ]
-     },
-     {
-      "c": "D B7 Em B7",
-      "l": "Hong honpa hong suak hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "B7",
-        "tx": "honpa "
-       },
-       {
-        "ch": "Em",
-        "tx": "hong "
-       },
-       {
-        "ch": "B7",
-        "tx": "suak hi"
-       }
-      ]
-     },
-     {
-      "c": "G D G",
-      "l": "Hong honpa hong suak hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hong "
-       },
-       {
-        "ch": "D",
-        "tx": "honpa hong "
-       },
-       {
-        "ch": "G",
-        "tx": "suak hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "G",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "G"
+  ]
  },
  {
   "id": 11,
@@ -4068,9 +275,6 @@ var SONGS = [
   "artist": "Donthiansiam Tonsing",
   "sec": "top",
   "phuak": "T. Pumkhothang",
-  "key": "C# (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "pX5JPWlLVuk",
   "url": "https://zomiworshipcollective.com/lyrics/nang-bang-kua-dang-omlo/",
   "lyrics": [
@@ -4090,425 +294,7 @@ var SONGS = [
     "Bridge",
     "Na thilbawl zia lam dang hi\nNa pilna sui vual hilo\nNa thupina a phuang uh\nNa khutsuak te'n\nTopa aw, Nang bang kua dang omlo"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "D A Bm G A D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D A Bm",
-      "l": "Nang bang kua dang omlo hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nang bang "
-       },
-       {
-        "ch": "A",
-        "tx": "kua dang "
-       },
-       {
-        "ch": "Bm",
-        "tx": "omlo hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Simlei leh thangvan ah zong",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Simlei "
-       },
-       {
-        "ch": "A",
-        "tx": "leh "
-       },
-       {
-        "ch": "D",
-        "tx": "thangvan ah zong"
-       }
-      ]
-     },
-     {
-      "c": "D A Bm",
-      "l": "Thupina vaihawmna khempeuh",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Thupina "
-       },
-       {
-        "ch": "A",
-        "tx": "vaihawmna "
-       },
-       {
-        "ch": "Bm",
-        "tx": "khempeuh"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Tangtawn in Nang a ahi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Tangtawn "
-       },
-       {
-        "ch": "A",
-        "tx": "in Nang "
-       },
-       {
-        "ch": "D",
-        "tx": "a ahi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "D A Bm",
-      "l": "Nang bang kua dang omlo hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nang bang "
-       },
-       {
-        "ch": "A",
-        "tx": "kua dang "
-       },
-       {
-        "ch": "Bm",
-        "tx": "omlo hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Sangpen, lianpen, thupipen",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Sangpen, "
-       },
-       {
-        "ch": "A",
-        "tx": "lianpen, "
-       },
-       {
-        "ch": "D",
-        "tx": "thupipen"
-       }
-      ]
-     },
-     {
-      "c": "D A Bm",
-      "l": "Nang bang minngaih dang omlo hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nang bang "
-       },
-       {
-        "ch": "A",
-        "tx": "minngaih dang "
-       },
-       {
-        "ch": "Bm",
-        "tx": "omlo hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Minthanna teng nang a hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Minthanna "
-       },
-       {
-        "ch": "A",
-        "tx": "teng "
-       },
-       {
-        "ch": "D",
-        "tx": "nang a hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "A Bm",
-      "l": "Hong bia ung, hong pahtawi ung",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Hong bia ung, hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "pahtawi ung"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "A siangtho vanglian Topa aw",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A "
-       },
-       {
-        "ch": "A",
-        "tx": "siangtho vanglian "
-       },
-       {
-        "ch": "D",
-        "tx": "Topa aw"
-       }
-      ]
-     },
-     {
-      "c": "A Bm",
-      "l": "Sangpen Pa aw, hong liansak ung",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Sangpen Pa aw, "
-       },
-       {
-        "ch": "Bm",
-        "tx": "hong liansak ung"
-       }
-      ]
-     },
-     {
-      "c": "G A Bm",
-      "l": "Aw nang bang kua dang omlo hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Aw nang "
-       },
-       {
-        "ch": "A",
-        "tx": "bang kua dang "
-       },
-       {
-        "ch": "Bm",
-        "tx": "omlo hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Aw nang bang kua dang omlo hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Aw nang "
-       },
-       {
-        "ch": "A",
-        "tx": "bang kua dang "
-       },
-       {
-        "ch": "D",
-        "tx": "omlo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1 Repeat",
-    "lines": [
-     {
-      "c": "D A Bm",
-      "l": "Nang bang kua dang omlo hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nang bang "
-       },
-       {
-        "ch": "A",
-        "tx": "kua dang "
-       },
-       {
-        "ch": "Bm",
-        "tx": "omlo hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Simlei leh thangvan ah zong",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Simlei "
-       },
-       {
-        "ch": "A",
-        "tx": "leh "
-       },
-       {
-        "ch": "D",
-        "tx": "thangvan ah zong"
-       }
-      ]
-     },
-     {
-      "c": "D A Bm",
-      "l": "Thupina vaihawmna khempeuh",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Thupina "
-       },
-       {
-        "ch": "A",
-        "tx": "vaihawmna "
-       },
-       {
-        "ch": "Bm",
-        "tx": "khempeuh"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Tangtawn in Nang a ahi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Tangtawn "
-       },
-       {
-        "ch": "A",
-        "tx": "in Nang "
-       },
-       {
-        "ch": "D",
-        "tx": "a ahi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "E A",
-      "l": "Na thilbawl zia lam dang hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Na thilbawl "
-       },
-       {
-        "ch": "A",
-        "tx": "zia lam dang hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Na pilna sui vual hilo",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Na "
-       },
-       {
-        "ch": "A",
-        "tx": "pilna sui "
-       },
-       {
-        "ch": "D",
-        "tx": "vual hilo"
-       }
-      ]
-     },
-     {
-      "c": "F#m Bm",
-      "l": "Na thupina a phuang uh",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Na "
-       },
-       {
-        "ch": "Bm",
-        "tx": "thupina a phuang uh"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Na khutsuak te'n",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Na khutsuak te'n"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Topa aw, Nang bang kua dang omlo",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Topa aw, "
-       },
-       {
-        "ch": "A",
-        "tx": "Nang bang kua "
-       },
-       {
-        "ch": "D",
-        "tx": "dang omlo"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "E A G A D",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 12,
@@ -4529,357 +315,7 @@ var SONGS = [
     "Chorus",
     "Ka lungsim, ka kha, ka pumpi\nA vekpi'n na mai ah kong lui hi\nKi neih omlo, ka hih bang bang in\nKong bia hi\nKa lunggulh na teng suahkhia in\nLungsim tawng dong a en Pa tung ah\nA hing biakna kong pia\nKa hinna khempeuh tawh"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "Bm G D Bm G D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "Bm G D Bm G D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D F#m G A D",
-      "l": "Nang omna mun ah, ka hih bang kong zuan hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nang "
-       },
-       {
-        "ch": "F#m",
-        "tx": "omna mun "
-       },
-       {
-        "ch": "G",
-        "tx": "ah, ka "
-       },
-       {
-        "ch": "A",
-        "tx": "hih bang "
-       },
-       {
-        "ch": "D",
-        "tx": "kong zuan hi"
-       }
-      ]
-     },
-     {
-      "c": "Em Bm A",
-      "l": "Ka vekpi in siit neilo in, kong ki sung hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Ka vekpi in "
-       },
-       {
-        "ch": "Bm",
-        "tx": "siit neilo "
-       },
-       {
-        "ch": "A",
-        "tx": "in, kong ki sung hi"
-       }
-      ]
-     },
-     {
-      "c": "D F#m G A D",
-      "l": "Kam bek tawh hi kei, lasak ciang bek hi kei",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kam bek "
-       },
-       {
-        "ch": "F#m",
-        "tx": "tawh hi "
-       },
-       {
-        "ch": "G",
-        "tx": "kei, "
-       },
-       {
-        "ch": "A",
-        "tx": "lasak ciang "
-       },
-       {
-        "ch": "D",
-        "tx": "bek hi kei"
-       }
-      ]
-     },
-     {
-      "c": "Em Bm A",
-      "l": "Ngeina khat ciang tawh zong hi kei",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Ngeina "
-       },
-       {
-        "ch": "Bm",
-        "tx": "khat ciang tawh "
-       },
-       {
-        "ch": "A",
-        "tx": "zong hi kei"
-       }
-      ]
-     },
-     {
-      "c": "Em Bm A",
-      "l": "A thuk zaw in",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "A "
-       },
-       {
-        "ch": "Bm",
-        "tx": "thuk "
-       },
-       {
-        "ch": "A",
-        "tx": "zaw in"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "Bm G",
-      "l": "Nang hong mu nuam sing",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Nang hong "
-       },
-       {
-        "ch": "G",
-        "tx": "mu nuam sing"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Hong tel zaw sem nuam sing",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong tel zaw "
-       },
-       {
-        "ch": "A",
-        "tx": "sem nuam sing"
-       }
-      ]
-     },
-     {
-      "c": "Bm G A",
-      "l": "Na ang sung naitak, in hong pom aw",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Na ang sung "
-       },
-       {
-        "ch": "G",
-        "tx": "naitak, in "
-       },
-       {
-        "ch": "A",
-        "tx": "hong pom aw"
-       }
-      ]
-     },
-     {
-      "c": "Bm G",
-      "l": "Leitung nate sang'n",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Leitung "
-       },
-       {
-        "ch": "G",
-        "tx": "nate sang'n"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Kong deih zaw hi Topa",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kong deih zaw "
-       },
-       {
-        "ch": "A",
-        "tx": "hi Topa"
-       }
-      ]
-     },
-     {
-      "c": "Bm G A",
-      "l": "Ni dang te sang'n, nang kong it zaw hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Ni dang te "
-       },
-       {
-        "ch": "G",
-        "tx": "sang'n, nang kong "
-       },
-       {
-        "ch": "A",
-        "tx": "it zaw hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D A",
-      "l": "Ka lungsim, ka kha, ka pumpi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka lungsim, ka "
-       },
-       {
-        "ch": "A",
-        "tx": "kha, ka pumpi"
-       }
-      ]
-     },
-     {
-      "c": "Bm F#m",
-      "l": "A vekpi'n na mai ah kong lui hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "A vekpi'n na "
-       },
-       {
-        "ch": "F#m",
-        "tx": "mai ah kong lui hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Ki neih omlo, ka hih bang bang in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ki neih "
-       },
-       {
-        "ch": "A",
-        "tx": "omlo, ka hih "
-       },
-       {
-        "ch": "D",
-        "tx": "bang bang in"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kong bia hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kong "
-       },
-       {
-        "ch": "A",
-        "tx": "bia "
-       },
-       {
-        "ch": "D",
-        "tx": "hi"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Ka lunggulh na teng suahkhia in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka lunggulh na "
-       },
-       {
-        "ch": "A",
-        "tx": "teng suahkhia in"
-       }
-      ]
-     },
-     {
-      "c": "Bm F#m",
-      "l": "Lungsim tawng dong a en Pa tung ah",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Lungsim tawng dong "
-       },
-       {
-        "ch": "F#m",
-        "tx": "a en Pa tung ah"
-       }
-      ]
-     },
-     {
-      "c": "G A",
-      "l": "A hing biakna kong pia",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A hing "
-       },
-       {
-        "ch": "A",
-        "tx": "biakna kong pia"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Ka hinna khempeuh tawh",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka hinna khempeuh tawh"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 13,
@@ -4893,6 +329,14 @@ var SONGS = [
     "Ka hoih man a, Zeisu'n hong gum hilo\nKa pil man a, Zeisu'n hong it hilo\nTua te hang hilo\nKa sepzawh man a, thupha a ngah hilo\nKhukdin zawh man a, lapsanna a ngah hilo\nTua te hang hilo"
    ],
    [
+    "Chorus",
+    "Gupkhiatna ka ngah theihna\nThupha namkim ka san theihna\nZeisu hang, Zeisu hang bek hi\nGamhluah zaa ka ngah theihna\nSuahtakna ka ngah theihna\nZeisu hang, Zeisu hang bek hi\nNa khempeuh a bulpi"
+   ],
+   [
+    "Bridge",
+    "Zeisu Zeisu, nang na hoih hi\nZeisu Zeisu, nang na lian hi\nZeisu Zeisu, na khempeuh a bulpi na hi"
+   ],
+   [
     "Verse 2",
     "A nisim in a thumaan na\nA nisim in a kamciam na\nA nisim in hong piak thupha te\nKicing den hi"
    ]
@@ -4904,9 +348,6 @@ var SONGS = [
   "artist": "Langhpi Music",
   "sec": "latest",
   "phuak": "Langhpi Music",
-  "key": "C (Pasal)",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "N3byfB_r7O4",
   "url": "https://zomiworshipcollective.com/lyrics/nang-bang-omkei/",
   "lyrics": [
@@ -4930,490 +371,7 @@ var SONGS = [
     "Bridge",
     "Nang bang a hoih Pasian\nNang bang a lian Pasian\nNang bang Pasian adang omkei\nNa min hong pahtawi ung\nNa min hong lian sak ung\nNang bang Pasian adang omkei"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "G#m E B F# G#m E B F#",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "G#m E",
-      "l": "Gupna letsong nong pia",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Gupna "
-       },
-       {
-        "ch": "E",
-        "tx": "letsong nong pia"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Na hehpihna lian hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Na "
-       },
-       {
-        "ch": "E",
-        "tx": "hehpihna lian hi"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Nong itna'n agape itna",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nong itna'n "
-       },
-       {
-        "ch": "F#",
-        "tx": "agape itna"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Khasiangtho in huhpa",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Khasiangtho "
-       },
-       {
-        "ch": "E",
-        "tx": "in huhpa"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Vangliatna tawh ki dim",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Vangliatna "
-       },
-       {
-        "ch": "E",
-        "tx": "tawh ki dim"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Hehnepna ki cing Khasiangtho",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Hehnepna ki "
-       },
-       {
-        "ch": "F#",
-        "tx": "cing Khasiangtho"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "G#m E",
-      "l": "Sihna a zo Topa",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Sihna a "
-       },
-       {
-        "ch": "E",
-        "tx": "zo Topa"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Nungta tawntung Kumpi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nungta "
-       },
-       {
-        "ch": "E",
-        "tx": "tawntung Kumpi"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Na khempeuh a semthei Topa",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Na khempeuh a "
-       },
-       {
-        "ch": "F#",
-        "tx": "semthei Topa"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "A thahat gualzo Pa",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "A thahat "
-       },
-       {
-        "ch": "E",
-        "tx": "gualzo Pa"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Pasian Tapa Zeisu",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Pasian "
-       },
-       {
-        "ch": "E",
-        "tx": "Tapa Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Hun khempeuh ah nang na hoih hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Hun khempeuh ah "
-       },
-       {
-        "ch": "F#",
-        "tx": "nang na hoih hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 3",
-    "lines": [
-     {
-      "c": "G#m E",
-      "l": "Lungdam koh biakpiakna",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Lungdam koh "
-       },
-       {
-        "ch": "E",
-        "tx": "biakpiakna"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Na mai ah kong lui hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Na mai ah "
-       },
-       {
-        "ch": "E",
-        "tx": "kong lui hi"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "A siangtho namtui in hong sang in",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "A siangtho "
-       },
-       {
-        "ch": "F#",
-        "tx": "namtui in hong sang in"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Nong sepsakna te hang",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nong "
-       },
-       {
-        "ch": "E",
-        "tx": "sepsakna te hang"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Nang tung ah lungdam ing",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang tung ah "
-       },
-       {
-        "ch": "E",
-        "tx": "lungdam ing"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Ka khantawn in nang kong phat ding",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Ka khantawn in "
-       },
-       {
-        "ch": "F#",
-        "tx": "nang kong phat ding"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "G#m E B F#",
-      "l": "Nang na ki lawm hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang "
-       },
-       {
-        "ch": "E",
-        "tx": "na "
-       },
-       {
-        "ch": "B",
-        "tx": "ki "
-       },
-       {
-        "ch": "F#",
-        "tx": "lawm hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B F#",
-      "l": "Nang na siangtho hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang "
-       },
-       {
-        "ch": "E",
-        "tx": "na "
-       },
-       {
-        "ch": "B",
-        "tx": "siangtho "
-       },
-       {
-        "ch": "F#",
-        "tx": "hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B F#",
-      "l": "Nang na thuman hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang "
-       },
-       {
-        "ch": "E",
-        "tx": "na "
-       },
-       {
-        "ch": "B",
-        "tx": "thuman "
-       },
-       {
-        "ch": "F#",
-        "tx": "hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B F#",
-      "l": "Nang bang omlo hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang "
-       },
-       {
-        "ch": "E",
-        "tx": "bang "
-       },
-       {
-        "ch": "B",
-        "tx": "omlo "
-       },
-       {
-        "ch": "F#",
-        "tx": "hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "G#m E B F# G#m E B F#",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "G#m E",
-      "l": "Nang bang a hoih Pasian",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang bang a "
-       },
-       {
-        "ch": "E",
-        "tx": "hoih Pasian"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Nang bang a lian Pasian",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang bang a "
-       },
-       {
-        "ch": "E",
-        "tx": "lian Pasian"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Nang bang Pasian adang omkei",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang bang Pasian "
-       },
-       {
-        "ch": "F#",
-        "tx": "adang omkei"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Na min hong pahtawi ung",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Na min hong "
-       },
-       {
-        "ch": "E",
-        "tx": "pahtawi ung"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Na min hong liansak ung",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Na min hong "
-       },
-       {
-        "ch": "E",
-        "tx": "liansak ung"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Nang bang Pasian adang omkei",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang bang Pasian "
-       },
-       {
-        "ch": "F#",
-        "tx": "adang omkei"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "G#m E B F# G#m E B F#",
-      "l": ""
-     },
-     {
-      "c": "B",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "B"
+  ]
  },
  {
   "id": 15,
@@ -5421,9 +379,6 @@ var SONGS = [
   "artist": "Phillip + Ruth",
   "sec": "latest",
   "phuak": "Phillip Piang",
-  "key": "G (Numei)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "VxUyGvdl16o",
   "url": "https://zomiworshipcollective.com/lyrics/na-deih-bang-phillip-ruth/",
   "lyrics": [
@@ -5439,341 +394,7 @@ var SONGS = [
     "Bridge",
     "Na deihte ken deih\nNa gente ken um\nNang beelseek Pa\nTo Zeisu nang thu hing"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "Bm D Bm D Bm D Bm D Dsus",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "D Bm G A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Bangmah a pianma in na om hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Bangmah a pianma in na om hi"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Na khempeuh te nang sung pan piang hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Na khempeuh te nang sung pan piang hi"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Hong piang sak Pa na hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hong piang sak Pa na hi"
-       }
-      ]
-     },
-     {
-      "c": "Em A",
-      "l": "Ka mailam hunte, nang sung ah om hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Ka mailam hunte, "
-       },
-       {
-        "ch": "A",
-        "tx": "nang sung ah om hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Nong geel sak nate thuk in zai lua hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nong geel sak nate thuk in zai lua hi"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Kei ading in lamdang in hoih pen hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Kei ading in lamdang in hoih pen hi"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "A piang nakhempeuh sung pan",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A piang nakhempeuh sung pan"
-       }
-      ]
-     },
-     {
-      "c": "Em E A",
-      "l": "Kei hong puah in, kei nong seek hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Kei hong puah "
-       },
-       {
-        "ch": "E",
-        "tx": "in, kei nong "
-       },
-       {
-        "ch": "A",
-        "tx": "seek hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Na deih bangbang in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Na deih bangbang in"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Kei tung hong piang hen",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kei tung hong piang hen"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Na deih bang bang in",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Na deih bang bang in"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Hong zang in hong zeek in",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Hong zang in hong zeek in"
-       }
-      ]
-     },
-     {
-      "c": "G Em A",
-      "l": "Na khutsung ah ka om hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Na "
-       },
-       {
-        "ch": "Em",
-        "tx": "khutsung ah "
-       },
-       {
-        "ch": "A",
-        "tx": "ka om hi"
-       }
-      ]
-     },
-     {
-      "c": "G Em A",
-      "l": "Ka nuntakna nang a hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ka "
-       },
-       {
-        "ch": "Em",
-        "tx": "nuntakna "
-       },
-       {
-        "ch": "A",
-        "tx": "nang a hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Na geel bangbang in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Na geel bangbang in"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Kei tung hong piang hen",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kei tung hong piang hen"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Na geel bang bang in",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Na geel bang bang in"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Kei ading hoih pen hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Kei ading hoih pen hi"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Ka mailam ding na thei hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ka mailam ding na thei hi"
-       }
-      ]
-     },
-     {
-      "c": "Em A D",
-      "l": "Ka nuntakna hong nei Pa",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Ka "
-       },
-       {
-        "ch": "A",
-        "tx": "nuntakna "
-       },
-       {
-        "ch": "D",
-        "tx": "hong nei Pa"
-       }
-      ]
-     },
-     {
-      "c": "Em A D",
-      "l": "Na deih bang",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Na "
-       },
-       {
-        "ch": "A",
-        "tx": "deih "
-       },
-       {
-        "ch": "D",
-        "tx": "bang"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Na deihte ken deih",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Na deihte ken deih"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Na gente ken um",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Na gente ken um"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Nang beelseek Pa",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nang beelseek Pa"
-       }
-      ]
-     },
-     {
-      "c": "Em A",
-      "l": "To Zeisu nang thu hing",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "To Zeisu "
-       },
-       {
-        "ch": "A",
-        "tx": "nang thu hing"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 16,
@@ -5781,9 +402,6 @@ var SONGS = [
   "artist": "Phillip + Ruth",
   "sec": "latest",
   "phuak": "Phillip Piang",
-  "key": "A (Pasal)",
-  "bpm": 154,
-  "tsig": "6/8",
   "yt": "YzWvfFnucc4",
   "url": "https://zomiworshipcollective.com/lyrics/tuni-dong/",
   "lyrics": [
@@ -5799,365 +417,7 @@ var SONGS = [
     "Bridge",
     "Nisim nong piak, ka cidamna\nSum leh paai tawh lei zo kei ning\nNisim nong piak, ka lungnopna\nHih leitung hong piak theih hi kei"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "D Bm G A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "D Bm G A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Hi ciang hong tunpih Topa'n",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hi ciang hong tunpih Topa'n"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Hi mun ah hong nusia ken teh",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hi mun "
-       },
-       {
-        "ch": "A",
-        "tx": "ah hong "
-       },
-       {
-        "ch": "D",
-        "tx": "nusia ken teh"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "A sawt lo in, mei bang theng lel ding",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "A sawt lo in, "
-       },
-       {
-        "ch": "Bm",
-        "tx": "mei bang theng lel ding"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Beidonna, cihmawhna te",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Beidonna, "
-       },
-       {
-        "ch": "A",
-        "tx": "cihmawhna "
-       },
-       {
-        "ch": "D",
-        "tx": "te"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Tuni ading amah ki cing",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Tuni ading amah ki cing"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Zing ciang ading amah om hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Zing ciang "
-       },
-       {
-        "ch": "A",
-        "tx": "ading "
-       },
-       {
-        "ch": "D",
-        "tx": "amah om hi"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "A patna leh a tawpna Pasian",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "A patna leh "
-       },
-       {
-        "ch": "Bm",
-        "tx": "a tawpna Pasian"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "A vekpi'n na khut sung om hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A "
-       },
-       {
-        "ch": "A",
-        "tx": "vekpi'n na khut "
-       },
-       {
-        "ch": "D",
-        "tx": "sung om hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "A vekpi'n na khut sung om hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A "
-       },
-       {
-        "ch": "A",
-        "tx": "vekpi'n na khut "
-       },
-       {
-        "ch": "D",
-        "tx": "sung om hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Tuni dong nong cing, nong kem hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Tuni dong nong cing, nong kem hi"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Tuni dong nek leh dawn nong pia",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Tuni dong nek leh dawn nong pia"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Silh leh teen nong guan",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Silh leh teen nong guan"
-       }
-      ]
-     },
-     {
-      "c": "Em A",
-      "l": "Zat ding sum leh paai nong sik hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Zat ding sum leh "
-       },
-       {
-        "ch": "A",
-        "tx": "paai nong sik hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Tuni dong nong nusia kei hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Tuni dong nong nusia kei hi"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Tuni dong diik ding huih nong pia",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Tuni dong diik ding huih nong pia"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Ka mailam hun zong",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ka mailam hun zong"
-       }
-      ]
-     },
-     {
-      "c": "Em A",
-      "l": "A hoih penpen nong geel sak hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "A hoih penpen "
-       },
-       {
-        "ch": "A",
-        "tx": "nong geel sak hi"
-       }
-      ]
-     },
-     {
-      "c": "A D",
-      "l": "Ka lungdamna lian lua hi Topa",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Ka lungdamna "
-       },
-       {
-        "ch": "D",
-        "tx": "lian lua hi Topa"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "D Bm",
-      "l": "Nisim nong piak, ka cidamna",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nisim nong piak, "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ka cidamna"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Sum leh paai tawh lei zo kei ning",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Sum leh "
-       },
-       {
-        "ch": "A",
-        "tx": "paai tawh lei "
-       },
-       {
-        "ch": "D",
-        "tx": "zo kei ning"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Nisim nong piak, ka lungnopna",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nisim nong piak, "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ka lungnopna"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Hih leitung hong piak theih hi kei",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hih "
-       },
-       {
-        "ch": "A",
-        "tx": "leitung hong piak "
-       },
-       {
-        "ch": "D",
-        "tx": "theih hi kei"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "D Bm G A D Bm G A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "D Bm G A",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 17,
@@ -6178,523 +438,7 @@ var SONGS = [
     "Bridge",
     "Hong lawng aw, hong lawng aw\nHong lawng kik aw\nKha Siangtho kei hong lawng aw\nHong sem aw, hong sem aw\nNa sep nop bang\nKei tung ah na hong sem aw\nHong khel aw, hong khel aw\nKei hong khel aw\nKha Siangtho kei hong khel aw\nHong huh aw, hong huh aw\nKei hong huh aw\nKha Siangtho kei hong huh aw"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "Bm G A D Bm G A D Dsus",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "Bm G A D Bm G A D Dsus",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D A",
-      "l": "Mitphiat kal sung nangawn",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Mitphiat kal "
-       },
-       {
-        "ch": "A",
-        "tx": "sung nangawn"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Nang lo in hi thei kei ing",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nang lo in "
-       },
-       {
-        "ch": "D",
-        "tx": "hi thei kei ing"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Kam leh muk, khut leh khe",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Kam leh muk, khut leh khe"
-       }
-      ]
-     },
-     {
-      "c": "G A",
-      "l": "Nang lo in tang thei kei",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nang lo in "
-       },
-       {
-        "ch": "A",
-        "tx": "tang thei kei"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Nisim hong hopih in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nisim hong "
-       },
-       {
-        "ch": "A",
-        "tx": "hopih in"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Nisim tha hong guan zel in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nisim tha "
-       },
-       {
-        "ch": "D",
-        "tx": "hong guan zel in"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Nisim hong makaih in",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Nisim hong makaih in"
-       }
-      ]
-     },
-     {
-      "c": "G A",
-      "l": "Hong huhpa Kha Siangtho",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hong huhpa "
-       },
-       {
-        "ch": "A",
-        "tx": "Kha Siangtho"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D Bm",
-      "l": "Van Lau Kha Siangtho hong leng in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Van Lau Kha "
-       },
-       {
-        "ch": "Bm",
-        "tx": "Siangtho hong leng in"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Ka siang ah hong khawl den aw",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ka siang "
-       },
-       {
-        "ch": "A",
-        "tx": "ah hong "
-       },
-       {
-        "ch": "D",
-        "tx": "khawl den aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Nong ompih loh in hi thei keng",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nong ompih loh "
-       },
-       {
-        "ch": "Bm",
-        "tx": "in hi thei keng"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Na vang mubang ken ngai lua ing",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Na vang "
-       },
-       {
-        "ch": "A",
-        "tx": "mubang ken "
-       },
-       {
-        "ch": "D",
-        "tx": "ngai lua ing"
-       }
-      ]
-     },
-     {
-      "c": "A Bm",
-      "l": "Ka kha'n nuam sa, ka kha tawldam",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Ka kha'n nuam sa, "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ka kha tawldam"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Na vagliatna'n hong tuam ciang",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Na "
-       },
-       {
-        "ch": "D",
-        "tx": "vagliatna'n hong tuam ciang"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Van Lau Kha Siangtho hong leeng in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Van Lau Kha "
-       },
-       {
-        "ch": "Bm",
-        "tx": "Siangtho hong leeng in"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Ka siang ah hong tawlnga den in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ka siang "
-       },
-       {
-        "ch": "A",
-        "tx": "ah hong "
-       },
-       {
-        "ch": "D",
-        "tx": "tawlnga den in"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "D Bm",
-      "l": "Hong lawng aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "lawng aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Hong lawng aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "lawng aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Hong lawng kik aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong lawng "
-       },
-       {
-        "ch": "Bm",
-        "tx": "kik aw"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kha Siangtho kei hong lawng aw",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kha "
-       },
-       {
-        "ch": "A",
-        "tx": "Siangtho kei "
-       },
-       {
-        "ch": "D",
-        "tx": "hong lawng aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Hong sem aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "sem aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Hong sem aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "sem aw"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Na sep nop bang",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Na "
-       },
-       {
-        "ch": "A",
-        "tx": "sep "
-       },
-       {
-        "ch": "D",
-        "tx": "nop bang"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kei tung ah na hong sem aw",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kei tung "
-       },
-       {
-        "ch": "A",
-        "tx": "ah na "
-       },
-       {
-        "ch": "D",
-        "tx": "hong sem aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Hong khel aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "khel aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Hong khel aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "khel aw"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kei hong khel aw",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kei "
-       },
-       {
-        "ch": "A",
-        "tx": "hong "
-       },
-       {
-        "ch": "D",
-        "tx": "khel aw"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kha Siangtho kei hong khel aw",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kha "
-       },
-       {
-        "ch": "A",
-        "tx": "Siangtho kei "
-       },
-       {
-        "ch": "D",
-        "tx": "hong khel aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Hong huh aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "huh aw"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Hong huh aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "huh aw"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kei hong huh aw",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kei "
-       },
-       {
-        "ch": "A",
-        "tx": "hong "
-       },
-       {
-        "ch": "D",
-        "tx": "huh aw"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kha Siangtho kei hong huh aw",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kha "
-       },
-       {
-        "ch": "A",
-        "tx": "Siangtho kei "
-       },
-       {
-        "ch": "D",
-        "tx": "hong huh aw"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 18,
@@ -6702,9 +446,6 @@ var SONGS = [
   "artist": "Luni Ralte",
   "sec": "latest",
   "phuak": "Sian",
-  "key": "F (Numei)",
-  "bpm": 67,
-  "tsig": "4/4",
   "yt": "QYjLXXMEU8U",
   "url": "https://zomiworshipcollective.com/lyrics/ka-lunggulh-pen-luni-ralte/",
   "lyrics": [
@@ -6724,496 +465,7 @@ var SONGS = [
     "Bridge",
     "Khasiangtho hong ki bua aw\nNa vangliatna hong musak aw\nKhasiangtho kei hong lawng aw\nKa khamit te hong honsak aw"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "Bb F Bb F Bb F Bb F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "Bb F Bb F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "Bb F",
-      "l": "Ka kha'n hong lunggulh hi Topa",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Ka kha'n hong "
-       },
-       {
-        "ch": "F",
-        "tx": "lunggulh hi Topa"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Nang omna mun bek nuam sa ing",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang omna mun "
-       },
-       {
-        "ch": "F",
-        "tx": "bek nuam sa ing"
-       }
-      ]
-     },
-     {
-      "c": "Bb C",
-      "l": "Nang lo in lungnopna",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang lo in "
-       },
-       {
-        "ch": "C",
-        "tx": "lungnopna"
-       }
-      ]
-     },
-     {
-      "c": "Am Dm",
-      "l": "Kicing koi mah om kei",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Kicing koi "
-       },
-       {
-        "ch": "Dm",
-        "tx": "mah om kei"
-       }
-      ]
-     },
-     {
-      "c": "Bb Gm C",
-      "l": "Nang sung ah bittak hong sel aw",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang sung "
-       },
-       {
-        "ch": "Gm",
-        "tx": "ah bittak "
-       },
-       {
-        "ch": "C",
-        "tx": "hong sel aw"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Ka lametna bulpi na hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Ka lametna "
-       },
-       {
-        "ch": "F",
-        "tx": "bulpi na hi"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Kong lunggulhna khang semsem hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Kong lunggulhna "
-       },
-       {
-        "ch": "F",
-        "tx": "khang semsem hi"
-       }
-      ]
-     },
-     {
-      "c": "Bb C",
-      "l": "Nang bek kei hong huhpa",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang bek kei "
-       },
-       {
-        "ch": "C",
-        "tx": "hong huhpa"
-       }
-      ]
-     },
-     {
-      "c": "Am Dm",
-      "l": "Hehnem siam penpen pa",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Hehnem siam "
-       },
-       {
-        "ch": "Dm",
-        "tx": "penpen pa"
-       }
-      ]
-     },
-     {
-      "c": "Bb Gm C",
-      "l": "Ka lawm hoih penpen nang na hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Ka lawm "
-       },
-       {
-        "ch": "Gm",
-        "tx": "hoih penpen "
-       },
-       {
-        "ch": "C",
-        "tx": "nang na hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "Bb F",
-      "l": "Sakhi te'n luitui luang sialsial",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Sakhi te'n "
-       },
-       {
-        "ch": "F",
-        "tx": "luitui luang sialsial"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "A lunggulh bang'n nang kong lunggulh",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "A lunggulh bang'n "
-       },
-       {
-        "ch": "F",
-        "tx": "nang kong lunggulh"
-       }
-      ]
-     },
-     {
-      "c": "Bb C",
-      "l": "Nang bek ka thahatna",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang bek ka "
-       },
-       {
-        "ch": "C",
-        "tx": "thahatna"
-       }
-      ]
-     },
-     {
-      "c": "Am Dm",
-      "l": "Ka bangkim nang na hi",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Ka bangkim "
-       },
-       {
-        "ch": "Dm",
-        "tx": "nang na hi"
-       }
-      ]
-     },
-     {
-      "c": "Bb Gm C",
-      "l": "Nang om le cin ka deih teng cing",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang om "
-       },
-       {
-        "ch": "Gm",
-        "tx": "le cin ka "
-       },
-       {
-        "ch": "C",
-        "tx": "deih teng cing"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Nang lo tawh kei bang ka suak diam",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang lo tawh kei "
-       },
-       {
-        "ch": "F",
-        "tx": "bang ka suak diam"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Nang lo tawh bang ka sem zo diam",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang lo tawh bang "
-       },
-       {
-        "ch": "F",
-        "tx": "ka sem zo diam"
-       }
-      ]
-     },
-     {
-      "c": "Bb C",
-      "l": "Nang lo'n kalsuan thei keng",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang lo'n "
-       },
-       {
-        "ch": "C",
-        "tx": "kalsuan thei keng"
-       }
-      ]
-     },
-     {
-      "c": "Am Dm",
-      "l": "Nang lo'n mainawt thei kei",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Nang lo'n "
-       },
-       {
-        "ch": "Dm",
-        "tx": "mainawt thei kei"
-       }
-      ]
-     },
-     {
-      "c": "Bb Gm C",
-      "l": "Ka kisap pen nang bek na hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Ka "
-       },
-       {
-        "ch": "Gm",
-        "tx": "kisap pen nang "
-       },
-       {
-        "ch": "C",
-        "tx": "bek na hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "F C/E",
-      "l": "Khasiangtho aw, kei hong dim aw",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Khasiangtho aw, "
-       },
-       {
-        "ch": "C/E",
-        "tx": "kei hong dim aw"
-       }
-      ]
-     },
-     {
-      "c": "Dm C Bb Gm",
-      "l": "Na aw nem tawh, kei hong hopih aw",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Na aw "
-       },
-       {
-        "ch": "C",
-        "tx": "nem tawh, "
-       },
-       {
-        "ch": "Bb",
-        "tx": "kei hong "
-       },
-       {
-        "ch": "Gm",
-        "tx": "hopih aw"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Lampi hong hilh aw",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Lampi hong hilh aw"
-       }
-      ]
-     },
-     {
-      "c": "C/E Dm Gm",
-      "l": "Ka thanem ciang'n tha hong guan aw",
-      "segs": [
-       {
-        "ch": "C/E",
-        "tx": "Ka "
-       },
-       {
-        "ch": "Dm",
-        "tx": "thanem ciang'n tha "
-       },
-       {
-        "ch": "Gm",
-        "tx": "hong guan aw"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Nang bek kong kisam pha hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nang bek kong "
-       },
-       {
-        "ch": "G",
-        "tx": "kisam pha hi"
-       }
-      ]
-     },
-     {
-      "c": "Bb C Bb",
-      "l": "Ka lunggulh pen na hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Ka "
-       },
-       {
-        "ch": "C",
-        "tx": "lunggulh pen "
-       },
-       {
-        "ch": "Bb",
-        "tx": "na hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "Bb F",
-      "l": "Khasiangtho hong ki bua aw",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Khasiangtho "
-       },
-       {
-        "ch": "F",
-        "tx": "hong ki bua aw"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Na vangliatna hong musak aw",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Na vangliatna "
-       },
-       {
-        "ch": "F",
-        "tx": "hong musak aw"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Khasiangtho kei hong lawng aw",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Khasiangtho "
-       },
-       {
-        "ch": "F",
-        "tx": "kei hong lawng aw"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Ka khamit te hong honsak aw",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Ka khamit te "
-       },
-       {
-        "ch": "F",
-        "tx": "hong honsak aw"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "F"
+  ]
  },
  {
   "id": 19,
@@ -7221,9 +473,6 @@ var SONGS = [
   "artist": "Niang Suum",
   "sec": "foryou",
   "phuak": "Gin Za Lian",
-  "key": "E (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "KV76mYjAFK4",
   "url": "https://zomiworshipcollective.com/lyrics/hong-it-ing-zeisu-niang-suum/",
   "lyrics": [
@@ -7243,407 +492,7 @@ var SONGS = [
     "Chorus 2",
     "Hong it ing Zeisu, hong it ing Zeisu\nNuam sing Zeisu, kei nong hot zen zen\nTua ni zingsang hong tung pak leh ut sing\nHong it ing Zeisu, nang zong kei nong it hi\nHong it ing Zeisu, nang zong kei nong it hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "F Bb F C F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "F",
-      "l": "Bang hang in kei ka kampha a",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Bang hang in kei ka kampha a"
-       }
-      ]
-     },
-     {
-      "c": "Bb Gm",
-      "l": "Bang hang in ken nuam ka sa",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Bang hang in "
-       },
-       {
-        "ch": "Gm",
-        "tx": "ken nuam ka sa"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Bang hang in kei ka minthang a",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Bang hang in kei ka minthang a"
-       }
-      ]
-     },
-     {
-      "c": "Gm C",
-      "l": "Bang thupi sak pen nong dot leh",
-      "segs": [
-       {
-        "ch": "Gm",
-        "tx": "Bang thupi sak "
-       },
-       {
-        "ch": "C",
-        "tx": "pen nong dot leh"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Ngai sin tua thu hong gen ning maw",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Ngai sin tua thu hong gen ning maw"
-       }
-      ]
-     },
-     {
-      "c": "Bb Gm",
-      "l": "La ka sak theina hang maw",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "La ka sak "
-       },
-       {
-        "ch": "Gm",
-        "tx": "theina hang maw"
-       }
-      ]
-     },
-     {
-      "c": "C F",
-      "l": "Ka Honpa lawmpa Kumpipa hang ai ve",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ka Honpa lawmpa "
-       },
-       {
-        "ch": "F",
-        "tx": "Kumpipa hang ai ve"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "F",
-      "l": "Ka khuakzin na a bei khit teh",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Ka khuakzin na a bei khit teh"
-       }
-      ]
-     },
-     {
-      "c": "Bb Gm",
-      "l": "Hua mun ah ka tun tak teh",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Hua mun ah "
-       },
-       {
-        "ch": "Gm",
-        "tx": "ka tun tak teh"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Zeisu maitang ka muh tak teh",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Zeisu maitang ka muh tak teh"
-       }
-      ]
-     },
-     {
-      "c": "Gm C",
-      "l": "A khe mai ah bok ding kai ve",
-      "segs": [
-       {
-        "ch": "Gm",
-        "tx": "A khe mai ah "
-       },
-       {
-        "ch": "C",
-        "tx": "bok ding kai ve"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Tua hun teh thugen thei kei ning",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Tua hun teh thugen thei kei ning"
-       }
-      ]
-     },
-     {
-      "c": "Bb Gm",
-      "l": "Lasa thei kei kha mah ning",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Lasa thei "
-       },
-       {
-        "ch": "Gm",
-        "tx": "kei kha mah ning"
-       }
-      ]
-     },
-     {
-      "c": "C F",
-      "l": "Ahih hang ka sut pelmawh ding khat hi ai ve",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ahih hang ka sut "
-       },
-       {
-        "ch": "F",
-        "tx": "pelmawh ding khat hi ai ve"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus 1",
-    "lines": [
-     {
-      "c": "Bb F",
-      "l": "Hong it ing Zeisu, hong it ing Zeisu",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Hong it ing Zeisu, "
-       },
-       {
-        "ch": "F",
-        "tx": "hong it ing Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Kong itna nisim in khang sem sem hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Kong itna nisim "
-       },
-       {
-        "ch": "C",
-        "tx": "in khang sem sem hi"
-       }
-      ]
-     },
-     {
-      "c": "F Bb",
-      "l": "Ken bang thupi sak pen pen nong dot leh",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Ken bang thupi sak "
-       },
-       {
-        "ch": "Bb",
-        "tx": "pen pen nong dot leh"
-       }
-      ]
-     },
-     {
-      "c": "F Dm Gm C F",
-      "l": "Hong it ing Zeisu, nang zong kei nong it hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Hong it "
-       },
-       {
-        "ch": "Dm",
-        "tx": "ing "
-       },
-       {
-        "ch": "Gm",
-        "tx": "Zeisu, nang "
-       },
-       {
-        "ch": "C",
-        "tx": "zong kei "
-       },
-       {
-        "ch": "F",
-        "tx": "nong it hi"
-       }
-      ]
-     },
-     {
-      "c": "Bb F Dm Gm C F",
-      "l": "Hong it ing Zeisu, nang zong kei nong it hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Hong "
-       },
-       {
-        "ch": "F",
-        "tx": "it ing "
-       },
-       {
-        "ch": "Dm",
-        "tx": "Zeisu, "
-       },
-       {
-        "ch": "Gm",
-        "tx": "nang zong "
-       },
-       {
-        "ch": "C",
-        "tx": "kei nong "
-       },
-       {
-        "ch": "F",
-        "tx": "it hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus 2",
-    "lines": [
-     {
-      "c": "Bb F",
-      "l": "Hong it ing Zeisu, hong it ing Zeisu",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Hong it ing Zeisu, "
-       },
-       {
-        "ch": "F",
-        "tx": "hong it ing Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Nuam sing Zeisu, kei nong hot zen zen",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nuam sing Zeisu, "
-       },
-       {
-        "ch": "C",
-        "tx": "kei nong hot zen zen"
-       }
-      ]
-     },
-     {
-      "c": "F Bb",
-      "l": "Tua ni zingsang hong tung pak leh ut sing",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Tua ni zingsang hong "
-       },
-       {
-        "ch": "Bb",
-        "tx": "tung pak leh ut sing"
-       }
-      ]
-     },
-     {
-      "c": "F Dm Gm C F",
-      "l": "Hong it ing Zeisu, nang zong kei nong it hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Hong it "
-       },
-       {
-        "ch": "Dm",
-        "tx": "ing "
-       },
-       {
-        "ch": "Gm",
-        "tx": "Zeisu, nang "
-       },
-       {
-        "ch": "C",
-        "tx": "zong kei "
-       },
-       {
-        "ch": "F",
-        "tx": "nong it hi"
-       }
-      ]
-     },
-     {
-      "c": "Bb F Dm Gm C F",
-      "l": "Hong it ing Zeisu, nang zong kei nong it hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Hong "
-       },
-       {
-        "ch": "F",
-        "tx": "it ing "
-       },
-       {
-        "ch": "Dm",
-        "tx": "Zeisu, "
-       },
-       {
-        "ch": "Gm",
-        "tx": "nang zong "
-       },
-       {
-        "ch": "C",
-        "tx": "kei nong "
-       },
-       {
-        "ch": "F",
-        "tx": "it hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "F"
+  ]
  },
  {
   "id": 20,
@@ -7651,9 +500,6 @@ var SONGS = [
   "artist": "Thang Tawng",
   "sec": "foryou",
   "phuak": "Mung Tawng",
-  "key": "G (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "d5DTp-pXAC4",
   "url": "https://zomiworshipcollective.com/lyrics/pasian-tuuno-thang-tawng/",
   "lyrics": [
@@ -7677,362 +523,7 @@ var SONGS = [
     "Tag",
     "Phat ding pahtawi ding, kilawm Tuuno Zeisu\nPhat ding pahtawi ding, kilawm Zeisu\nPhat ding pahtawi ding, kilawm Tuuno Zeisu\nPhat ding pahtawi ding, kilawm Zeisu"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "F#m D A F#m D A F#m D A F#m D A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "F#m D A",
-      "l": "A lamdang kei nong itna",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "A "
-       },
-       {
-        "ch": "D",
-        "tx": "lamdang kei "
-       },
-       {
-        "ch": "A",
-        "tx": "nong itna"
-       }
-      ]
-     },
-     {
-      "c": "F#m D A",
-      "l": "Kei thuak ding teng nong thuak",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Kei thuak "
-       },
-       {
-        "ch": "D",
-        "tx": "ding teng "
-       },
-       {
-        "ch": "A",
-        "tx": "nong thuak"
-       }
-      ]
-     },
-     {
-      "c": "F#m D A",
-      "l": "Si bang sansa ka mawhna",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Si bang "
-       },
-       {
-        "ch": "D",
-        "tx": "sansa "
-       },
-       {
-        "ch": "A",
-        "tx": "ka mawhna"
-       }
-      ]
-     },
-     {
-      "c": "F#m D A",
-      "l": "Vuk bang nong ngo sak zo",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Vuk bang "
-       },
-       {
-        "ch": "D",
-        "tx": "nong ngo "
-       },
-       {
-        "ch": "A",
-        "tx": "sak zo"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "F#m D A",
-      "l": "A lamdang nong hehpihna",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "A "
-       },
-       {
-        "ch": "D",
-        "tx": "lamdang nong "
-       },
-       {
-        "ch": "A",
-        "tx": "hehpihna"
-       }
-      ]
-     },
-     {
-      "c": "F#m D A",
-      "l": "Tawntung ading kicing hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Tawntung "
-       },
-       {
-        "ch": "D",
-        "tx": "ading "
-       },
-       {
-        "ch": "A",
-        "tx": "kicing hi"
-       }
-      ]
-     },
-     {
-      "c": "F#m D A",
-      "l": "Nong sep sak hi a vekpi'n",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Nong sep "
-       },
-       {
-        "ch": "D",
-        "tx": "sak hi "
-       },
-       {
-        "ch": "A",
-        "tx": "a vekpi'n"
-       }
-      ]
-     },
-     {
-      "c": "F#m D A",
-      "l": "Na thumanna kip hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Na "
-       },
-       {
-        "ch": "D",
-        "tx": "thumanna "
-       },
-       {
-        "ch": "A",
-        "tx": "kip hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "En un, leitung mawhna teng",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "En un, leitung mawhna teng"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "A puakhia Pasian Tuuno",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "A puakhia Pasian Tuuno"
-       }
-      ]
-     },
-     {
-      "c": "F#m E",
-      "l": "Kilawm hi, na kilawm hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Kilawm hi, "
-       },
-       {
-        "ch": "E",
-        "tx": "na kilawm hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "A",
-      "l": "Min khempeuh lak pan ngaih pen",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Min khempeuh lak pan ngaih pen"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Phat ding in kilawm pen",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Phat ding in kilawm pen"
-       }
-      ]
-     },
-     {
-      "c": "F#m E",
-      "l": "To Zeisu, To Zeisu",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "To Zeisu, "
-       },
-       {
-        "ch": "E",
-        "tx": "To Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Kumpi te tung Kumpi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Kumpi te tung Kumpi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Pahtawi ding kilawm pen",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Pahtawi ding kilawm pen"
-       }
-      ]
-     },
-     {
-      "c": "F#m E",
-      "l": "Pasian Tuuno, na kilawm hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Pasian "
-       },
-       {
-        "ch": "E",
-        "tx": "Tuuno, na kilawm hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "F#m D A F#m D A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "A D F#m E A D F#m E",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "F#m D A",
-      "l": "Phat ding pahtawi ding, kilawm Tuuno Zeisu",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Phat ding "
-       },
-       {
-        "ch": "D",
-        "tx": "pahtawi ding, kilawm "
-       },
-       {
-        "ch": "A",
-        "tx": "Tuuno Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "F#m D A",
-      "l": "Phat ding pahtawi ding, kilawm Zeisu",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Phat ding "
-       },
-       {
-        "ch": "D",
-        "tx": "pahtawi ding, "
-       },
-       {
-        "ch": "A",
-        "tx": "kilawm Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "F#m D A",
-      "l": "Phat ding pahtawi ding, kilawm Tuuno Zeisu",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Phat ding "
-       },
-       {
-        "ch": "D",
-        "tx": "pahtawi ding, kilawm "
-       },
-       {
-        "ch": "A",
-        "tx": "Tuuno Zeisu"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "A"
+  ]
  },
  {
   "id": 21,
@@ -8054,295 +545,7 @@ var SONGS = [
     "Chorus",
     "Ka lungsim ka pumpi ka kha aw\nNa Topa minphatna la sa in\nHong itna kip hi, a khang a khang in\nKipden hi\nKa lu zang pan, ka khemuk dong ah\nDikna leh hehpihna'n hong tuam hi\nKa sung ka pua aw, na Topa phat in\nA tawntung, ka kha aw Topa phat in"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro x2",
-    "lines": [
-     {
-      "c": "D D Bm Bm",
-      "l": ""
-     },
-     {
-      "c": "G G A A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "D D Bm Bm",
-      "l": ""
-     },
-     {
-      "c": "G G A A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Ka kha aw na Topa phat in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka kha aw na Topa phat in"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Na thahatna khempeuh tawh",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Na "
-       },
-       {
-        "ch": "D",
-        "tx": "thahatna khempeuh tawh"
-       }
-      ]
-     },
-     {
-      "c": "D Bm A",
-      "l": "A ngei bang lo in, naakpi tak phat in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "A ngei bang "
-       },
-       {
-        "ch": "Bm",
-        "tx": "lo in, "
-       },
-       {
-        "ch": "A",
-        "tx": "naakpi tak phat in"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Nang hong nei hong bawl amah hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nang hong nei hong bawl amah hi"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Hong damsak, hong laamsak Pa hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hong damsak, hong "
-       },
-       {
-        "ch": "D",
-        "tx": "laamsak Pa hi"
-       }
-      ]
-     },
-     {
-      "c": "D A D",
-      "l": "Amin phat cim ken, na thahatna amah hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Amin phat cim "
-       },
-       {
-        "ch": "A",
-        "tx": "ken, na "
-       },
-       {
-        "ch": "D",
-        "tx": "thahatna amah hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "Bm G",
-      "l": "A migitna mangngilh ngei ken",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "A migitna "
-       },
-       {
-        "ch": "G",
-        "tx": "mangngilh ngei ken"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Hong hehpihna phawk den in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Hong "
-       },
-       {
-        "ch": "A",
-        "tx": "hehpihna phawk den in"
-       }
-      ]
-     },
-     {
-      "c": "Bm G",
-      "l": "Amin siangtho pahtawi in",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Amin siangtho "
-       },
-       {
-        "ch": "G",
-        "tx": "pahtawi in"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Ka kha aw Topa phat in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka kha aw "
-       },
-       {
-        "ch": "A",
-        "tx": "Topa phat in"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Ka lungsim ka pumpi ka kha aw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka lungsim ka pumpi ka kha aw"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Na Topa minphatna la sa in",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Na Topa minphatna la sa in"
-       }
-      ]
-     },
-     {
-      "c": "G A",
-      "l": "Hong itna kip hi, a khang a khang in, kipden hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hong itna kip hi, a "
-       },
-       {
-        "ch": "A",
-        "tx": "khang a khang in, kipden hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Ka lu zang pan, ka khemuk dong ah",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka lu zang pan, ka khemuk dong ah"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Dikna leh hehpihna'n hong tuam hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Dikna leh hehpihna'n hong tuam hi"
-       }
-      ]
-     },
-     {
-      "c": "G A",
-      "l": "Ka sung ka pua aw, na Topa phat in, a tawntung",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ka sung ka pua aw, na "
-       },
-       {
-        "ch": "A",
-        "tx": "Topa phat in, a tawntung"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Ka kha aw Topa phat in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka kha aw Topa phat in"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "Bm G D A",
-      "l": ""
-     },
-     {
-      "c": "Bm G A A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "D D Bm Bm",
-      "l": ""
-     },
-     {
-      "c": "G G A A",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 22,
@@ -8352,299 +555,18 @@ var SONGS = [
   "url": "https://zomiworshipcollective.com/lyrics/mualsang-pen-ah/",
   "lyrics": [
    [
+    "Verse 1",
+    "Topa kei nong ompihna in\nKa nunna ka kisap pen hi\nTopa kei nong ompihna in\nKei ading thupi pen hi"
+   ],
+   [
+    "Verse 2",
+    "Topa kei nong ompihna in\nLauna teng nong hepkhiat sak hi\nTopa kei nong ompihna in\nNa khempeuh tung gualzawhna hi"
+   ],
+   [
     "Chorus",
     "Mualsang pen ah nang na om hi\nGuamthuk sung zong nang na om hi\nKa nopsak hun ka dah hun ciang in\nTopa kei nong ompih den hi\nMidik leh misia cih deidan neilo\nMi khempeuh tung nitang guah zu sak hi\nA thahat a thanem mi khempeuh tung\nKikhel ngeilo Topa itna"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "A Bm E A",
-      "l": ""
-     },
-     {
-      "c": "F#m F# Bm E A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "A Bm E A",
-      "l": ""
-     },
-     {
-      "c": "F#m F# Bm E A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "A Bm",
-      "l": "Topa kei nong ompihna in",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Topa kei nong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ompihna in"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Ka nunna ka kisap pen hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka nunna ka "
-       },
-       {
-        "ch": "A",
-        "tx": "kisap pen hi"
-       }
-      ]
-     },
-     {
-      "c": "A Bm",
-      "l": "Topa kei nong ompihna in",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Topa kei nong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ompihna in"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Kei ading thupi pen hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Kei ading "
-       },
-       {
-        "ch": "A",
-        "tx": "thupi pen hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "A Bm",
-      "l": "Topa kei nong ompihna in",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Topa kei nong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ompihna in"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Launa teng nong hepkhiat sak hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Launa teng nong "
-       },
-       {
-        "ch": "A",
-        "tx": "hepkhiat sak hi"
-       }
-      ]
-     },
-     {
-      "c": "A Bm",
-      "l": "Topa kei nong ompihna in",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Topa kei nong "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ompihna in"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Na khempeuh tung gualzawhna hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Na khempeuh tung "
-       },
-       {
-        "ch": "A",
-        "tx": "gualzawhna hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "A Bm",
-      "l": "Mualsang pen ah nang na om hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Mualsang pen ah "
-       },
-       {
-        "ch": "Bm",
-        "tx": "nang na om hi"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Guamthuk sung zong nang na om hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Guamthuk sung zong "
-       },
-       {
-        "ch": "A",
-        "tx": "nang na om hi"
-       }
-      ]
-     },
-     {
-      "c": "F#m F# Bm",
-      "l": "Ka nopsak hun ka dah hun ciang in",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Ka nopsak "
-       },
-       {
-        "ch": "F#",
-        "tx": "hun ka dah "
-       },
-       {
-        "ch": "Bm",
-        "tx": "hun ciang in"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Topa kei nong ompih den hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Topa kei nong "
-       },
-       {
-        "ch": "A",
-        "tx": "ompih den hi"
-       }
-      ]
-     },
-     {
-      "c": "A Bm",
-      "l": "Midik leh misia cih deidan neilo",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Midik leh misia "
-       },
-       {
-        "ch": "Bm",
-        "tx": "cih deidan neilo"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Mi khempeuh tung nitang guah zu sak hi",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Mi khempeuh tung "
-       },
-       {
-        "ch": "A",
-        "tx": "nitang guah zu sak hi"
-       }
-      ]
-     },
-     {
-      "c": "F#m F# Bm",
-      "l": "A thahat a thanem mi khempeuh tung",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "A thahat "
-       },
-       {
-        "ch": "F#",
-        "tx": "a thanem "
-       },
-       {
-        "ch": "Bm",
-        "tx": "mi khempeuh tung"
-       }
-      ]
-     },
-     {
-      "c": "E A",
-      "l": "Kikhel ngeilo Topa itna",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Kikhel ngeilo "
-       },
-       {
-        "ch": "A",
-        "tx": "Topa itna"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "A Bm E A",
-      "l": ""
-     },
-     {
-      "c": "F#m F# Bm E A",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "A"
+  ]
  },
  {
   "id": 23,
@@ -8652,9 +574,6 @@ var SONGS = [
   "artist": "Phillip + Ruth",
   "sec": "foryou",
   "phuak": "Phillip Piang",
-  "key": "A (Pasal)",
-  "bpm": 162,
-  "tsig": "6/8",
   "yt": "KoocD75E52E",
   "url": "https://zomiworshipcollective.com/lyrics/pasian-gam-leh-dikna-phillip-ruth/",
   "lyrics": [
@@ -8674,348 +593,7 @@ var SONGS = [
     "Tags x2",
     "Adang na khempeuh te, hong piakthuah ding hi\nAdang na khempeuh te, hong piakthuah ding hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "D G D Bm A D",
-      "l": ""
-     },
-     {
-      "c": "D G D Bm A D",
-      "l": ""
-     },
-     {
-      "c": "D G D Bm A D",
-      "l": ""
-     },
-     {
-      "c": "D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Van a leeng vasate'n",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Van a leeng vasate'n"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Khai tuh lo, an zong la lo pi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Khai tuh lo, an "
-       },
-       {
-        "ch": "D",
-        "tx": "zong la lo pi"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Vantung a ka Pa in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Vantung a "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ka Pa in"
-       }
-      ]
-     },
-     {
-      "c": "A D",
-      "l": "Khat bek mawk kiat sak tuan kei",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Khat bek mawk "
-       },
-       {
-        "ch": "D",
-        "tx": "kiat sak tuan kei"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Bang hang in ka lungkham in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Bang hang in ka lungkham in"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Lunghimawh in om ding ka hiam?",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Lunghimawh in "
-       },
-       {
-        "ch": "D",
-        "tx": "om ding ka hiam?"
-       }
-      ]
-     },
-     {
-      "c": "D Bm",
-      "l": "Vantung a ka Pa in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Vantung a "
-       },
-       {
-        "ch": "Bm",
-        "tx": "ka Pa in"
-       }
-      ]
-     },
-     {
-      "c": "A D",
-      "l": "Hong tasam sak lo ngei ding",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Hong tasam "
-       },
-       {
-        "ch": "D",
-        "tx": "sak lo ngei ding"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Ka kisap khempeuh",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka kisap khempeuh"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Vantung ah ka Pa in nei hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Vantung ah ka "
-       },
-       {
-        "ch": "D",
-        "tx": "Pa in nei hi"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Ka lunggulh khempeuh",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Ka lunggulh khempeuh"
-       }
-      ]
-     },
-     {
-      "c": "A D",
-      "l": "Aman thei hong sik den hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Aman thei "
-       },
-       {
-        "ch": "D",
-        "tx": "hong sik den hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Tapa khat neih sun",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Tapa khat neih sun"
-       }
-      ]
-     },
-     {
-      "c": "G D A/C# Bm",
-      "l": "Haza lo in hong pia Pa in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Haza "
-       },
-       {
-        "ch": "D",
-        "tx": "lo in "
-       },
-       {
-        "ch": "A/C#",
-        "tx": "hong pia "
-       },
-       {
-        "ch": "Bm",
-        "tx": "Pa in"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Adang na khempeuh zong",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Adang na khempeuh zong"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Hong pia lo in, om ding a hiam?",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hong pia lo in, "
-       },
-       {
-        "ch": "D",
-        "tx": "om ding a hiam?"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "D G D Bm A D",
-      "l": ""
-     },
-     {
-      "c": "D G D Bm A D",
-      "l": ""
-     },
-     {
-      "c": "D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x6",
-    "lines": [
-     {
-      "c": "D G D",
-      "l": "Pasian gam leh dikna, zong masa ning",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Pasian gam "
-       },
-       {
-        "ch": "G",
-        "tx": "leh dikna, "
-       },
-       {
-        "ch": "D",
-        "tx": "zong masa ning"
-       }
-      ]
-     },
-     {
-      "c": "Bm A D",
-      "l": "Adang na khempeuh te, hong piakthuah ding hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Adang na "
-       },
-       {
-        "ch": "A",
-        "tx": "khempeuh te, hong "
-       },
-       {
-        "ch": "D",
-        "tx": "piakthuah ding hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tags x2",
-    "lines": [
-     {
-      "c": "D G D",
-      "l": "Adang na khempeuh te, hong piakthuah ding hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Adang na "
-       },
-       {
-        "ch": "G",
-        "tx": "khempeuh te, hong "
-       },
-       {
-        "ch": "D",
-        "tx": "piakthuah ding hi"
-       }
-      ]
-     },
-     {
-      "c": "Bm A D",
-      "l": "Adang na khempeuh te, hong piakthuah ding hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Adang na "
-       },
-       {
-        "ch": "A",
-        "tx": "khempeuh te, hong "
-       },
-       {
-        "ch": "D",
-        "tx": "piakthuah ding hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 24,
@@ -9023,9 +601,6 @@ var SONGS = [
   "artist": "Rody Za Lien Sing",
   "sec": "foryou",
   "phuak": "David Khualpu",
-  "key": "G (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "vKwNKaysbuw",
   "url": "https://zomiworshipcollective.com/lyrics/hampha-lua-ing/",
   "lyrics": [
@@ -9049,585 +624,7 @@ var SONGS = [
     "Tag",
     "Hampha zenmah singmaw, hampha zensing\nHampha zenmah singmaw, hampha lua ing"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "C Em F G C",
-      "l": ""
-     },
-     {
-      "c": "C Em F G C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "C Em F G C",
-      "l": ""
-     },
-     {
-      "c": "C Em F G C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "C",
-      "l": "Kei mimawh ka nuntak na",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Kei mimawh ka nuntak na"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Nong itna ka ngaihsut ciang",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Nong itna ka ngaihsut ciang"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Hampha lua ing e, ka to Zeisu hangin",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Hampha lua "
-       },
-       {
-        "ch": "G",
-        "tx": "ing e, ka to "
-       },
-       {
-        "ch": "C",
-        "tx": "Zeisu hangin"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Amah na asem dingin",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Amah na asem dingin"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Ka nunna hong tel man in",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Ka nunna hong tel man in"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Mi nasem hilo, Topa nasem ka hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Mi nasem "
-       },
-       {
-        "ch": "G",
-        "tx": "hilo, Topa "
-       },
-       {
-        "ch": "C",
-        "tx": "nasem ka hi"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Leitung hamphatna tuam tuam",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Leitung hamphatna tuam tuam"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Ka et khak, ka khuadak ciang",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Ka et khak, ka khuadak ciang"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Khat vei vei ciangin, ka tha nem khazel e",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Khat vei vei "
-       },
-       {
-        "ch": "G",
-        "tx": "ciangin, ka tha "
-       },
-       {
-        "ch": "C",
-        "tx": "nem khazel e"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Na khempeuh apiang sakpa",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Na khempeuh apiang sakpa"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "C",
-      "l": "Honpa Zeisu hotkhiatna, theilo khuamialpi sungah",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Honpa Zeisu hotkhiatna, theilo khuamialpi sungah"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Mawhna sungah, siding ka om laitak",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Mawhna sungah, siding ka om laitak"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Tu-in honpa Zeisu hang, suahtakna tu'n ka ngahzo",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Tu-in honpa "
-       },
-       {
-        "ch": "G",
-        "tx": "Zeisu hang, "
-       },
-       {
-        "ch": "C",
-        "tx": "suahtakna tu'n ka ngahzo"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Hampha zensing maw, nuam lawm lawm sing maw",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Hampha zensing maw, nuam lawm lawm sing maw"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Kei lel tak kanunna aw, nak hamphat zen mah sing maw",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Kei lel tak kanunna aw, nak hamphat zen mah sing maw"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Mi hizah lai ah, kei tang tel banglel tak",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Mi hizah "
-       },
-       {
-        "ch": "G",
-        "tx": "lai ah, kei tang "
-       },
-       {
-        "ch": "C",
-        "tx": "tel banglel tak"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Ama hong theihkhak kahih, hong phawkkhak kahih sese",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ama hong theihkhak kahih, hong phawkkhak kahih sese"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Nuam zen mah singmaw, nuam lawm lawm sing maw",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Nuam zen mah singmaw, nuam lawm lawm sing maw"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "A#",
-      "l": "Na nasem dingin",
-      "segs": [
-       {
-        "ch": "A#",
-        "tx": "Na nasem dingin"
-       }
-      ]
-     },
-     {
-      "c": "F G",
-      "l": "Nong teel manin, nuam lua ing",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nong teel "
-       },
-       {
-        "ch": "G",
-        "tx": "manin, nuam lua ing"
-       }
-      ]
-     },
-     {
-      "c": "A#",
-      "l": "Na nasem dingin",
-      "segs": [
-       {
-        "ch": "A#",
-        "tx": "Na nasem dingin"
-       }
-      ]
-     },
-     {
-      "c": "F G A",
-      "l": "Nong teel manin, hampha lua ing",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nong teel "
-       },
-       {
-        "ch": "G",
-        "tx": "manin, "
-       },
-       {
-        "ch": "A",
-        "tx": "hampha lua ing"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus (Key Change to D)",
-    "lines": [
-     {
-      "c": "D A",
-      "l": "A bawlpa ka neih a kipan",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "A bawlpa ka "
-       },
-       {
-        "ch": "A",
-        "tx": "neih a kipan"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "Hampha lua ing e",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Hampha lua ing e"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "A hau pen ka hih lam ka kiphawk hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A hau pen "
-       },
-       {
-        "ch": "G",
-        "tx": "ka hih lam "
-       },
-       {
-        "ch": "C",
-        "tx": "ka kiphawk hi"
-       }
-      ]
-     },
-     {
-      "c": "F#m Bm",
-      "l": "Hampha zen mah sing maw",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Hampha zen "
-       },
-       {
-        "ch": "Bm",
-        "tx": "mah sing maw"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Topa itna lian lua e, zailua sa'ng",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Topa "
-       },
-       {
-        "ch": "A",
-        "tx": "itna lian lua "
-       },
-       {
-        "ch": "D",
-        "tx": "e, zailua sa'ng"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Hampha lua ing e",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Hampha "
-       },
-       {
-        "ch": "G",
-        "tx": "lua ing e"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Lungdam lua ing e",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Lungdam "
-       },
-       {
-        "ch": "A",
-        "tx": "lua ing e"
-       }
-      ]
-     },
-     {
-      "c": "Em Am",
-      "l": "Hampha zen mah sing maw",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Hampha zen "
-       },
-       {
-        "ch": "Am",
-        "tx": "mah sing maw"
-       }
-      ]
-     },
-     {
-      "c": "F#m Bm",
-      "l": "A nungta ka to Zeisu hangin",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "A nungta ka "
-       },
-       {
-        "ch": "Bm",
-        "tx": "to Zeisu hangin"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Topa itna lian lua e, zailua sa'ng",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Topa "
-       },
-       {
-        "ch": "G",
-        "tx": "itna lian lua "
-       },
-       {
-        "ch": "C",
-        "tx": "e, zailua sa'ng"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Mi hampha penpen tu'n, ka hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Mi "
-       },
-       {
-        "ch": "A",
-        "tx": "hampha penpen "
-       },
-       {
-        "ch": "D",
-        "tx": "tu'n, ka hi"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Lungdam lua ing e",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Lungdam "
-       },
-       {
-        "ch": "G",
-        "tx": "lua ing e"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "Em Am",
-      "l": "A nungta ka to Zeisu hangin",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "A nungta ka "
-       },
-       {
-        "ch": "Am",
-        "tx": "to Zeisu hangin"
-       }
-      ]
-     },
-     {
-      "c": "G A D Bm",
-      "l": "Hampha zenmah singmaw, hampha zensing",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hampha "
-       },
-       {
-        "ch": "A",
-        "tx": "zenmah "
-       },
-       {
-        "ch": "D",
-        "tx": "singmaw, "
-       },
-       {
-        "ch": "Bm",
-        "tx": "hampha zensing"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Mi hampha penpen tu'n, ka hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Mi "
-       },
-       {
-        "ch": "G",
-        "tx": "hampha penpen "
-       },
-       {
-        "ch": "C",
-        "tx": "tu'n, ka hi"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Hampha zenmah singmaw, hampha lua ing",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hampha "
-       },
-       {
-        "ch": "A",
-        "tx": "zenmah singmaw, "
-       },
-       {
-        "ch": "D",
-        "tx": "hampha lua ing"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "C"
+  ]
  },
  {
   "id": 25,
@@ -9635,9 +632,6 @@ var SONGS = [
   "artist": "FEMC Worship",
   "sec": "artist",
   "phuak": "Sian",
-  "key": "E (Numei)",
-  "bpm": 74,
-  "tsig": "4/4",
   "yt": "DBekjd9J468",
   "url": "https://zomiworshipcollective.com/lyrics/a-kicing-thupha/",
   "lyrics": [
@@ -9657,476 +651,7 @@ var SONGS = [
     "Bridge",
     "Nang a ding a haksa\nNa khat bek zong om kei\nSeplah a nei lo Pasian\nA piang theilo nate\nA pian theih loh laitak\nA piang sak thei ka Pasian"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "C#m A E B",
-      "l": ""
-     },
-     {
-      "c": "C#m A E B",
-      "l": ""
-     },
-     {
-      "c": "C#m A E B",
-      "l": ""
-     },
-     {
-      "c": "C#m A E B",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "C#m A E B",
-      "l": ""
-     },
-     {
-      "c": "C#m A E B",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "E",
-      "l": "Itna tawh ki dim Pasian",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Itna tawh ki dim Pasian"
-       }
-      ]
-     },
-     {
-      "c": "A B E",
-      "l": "Na thuman tawntung hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Na "
-       },
-       {
-        "ch": "B",
-        "tx": "thuman "
-       },
-       {
-        "ch": "E",
-        "tx": "tawntung hi"
-       }
-      ]
-     },
-     {
-      "c": "C#m B",
-      "l": "Sim zawh loh ding nong piak, thupha ki cing",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Sim zawh loh ding nong "
-       },
-       {
-        "ch": "B",
-        "tx": "piak, thupha ki cing"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Na hehpihna hang bek tawh",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Na hehpihna hang bek tawh"
-       }
-      ]
-     },
-     {
-      "c": "A B E",
-      "l": "Hih ciang nong tonpih hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Hih ciang "
-       },
-       {
-        "ch": "B",
-        "tx": "nong "
-       },
-       {
-        "ch": "E",
-        "tx": "tonpih hi"
-       }
-      ]
-     },
-     {
-      "c": "F#m B",
-      "l": "Na khut tawh kei nong len, kip tawntung hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Na khut tawh kei nong "
-       },
-       {
-        "ch": "B",
-        "tx": "len, kip tawntung hi"
-       }
-      ]
-     },
-     {
-      "c": "A B E",
-      "l": "Lungdamna tawh, na min kong pahtawi hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Lungdamna "
-       },
-       {
-        "ch": "B",
-        "tx": "tawh, na min kong "
-       },
-       {
-        "ch": "E",
-        "tx": "pahtawi hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "E",
-      "l": "Ka mai ah a pai Pasian",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka mai ah a pai Pasian"
-       }
-      ]
-     },
-     {
-      "c": "A B E",
-      "l": "Nong makaih tawntung hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Nong "
-       },
-       {
-        "ch": "B",
-        "tx": "makaih "
-       },
-       {
-        "ch": "E",
-        "tx": "tawntung hi"
-       }
-      ]
-     },
-     {
-      "c": "C#m B",
-      "l": "Ka lampite, nong hon sak tawntung hi",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Ka lampite, nong "
-       },
-       {
-        "ch": "B",
-        "tx": "hon sak tawntung hi"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Ka ngaihsutna kheng vaal in",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Ka ngaihsutna kheng vaal in"
-       }
-      ]
-     },
-     {
-      "c": "A B E",
-      "l": "Ka theih na sang hoih zaw'n",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Ka theih "
-       },
-       {
-        "ch": "B",
-        "tx": "na sang "
-       },
-       {
-        "ch": "E",
-        "tx": "hoih zaw'n"
-       }
-      ]
-     },
-     {
-      "c": "F#m B",
-      "l": "Na lian tampi, nong sepsak khin zo hi",
-      "segs": [
-       {
-        "ch": "F#m",
-        "tx": "Na lian tampi, nong "
-       },
-       {
-        "ch": "B",
-        "tx": "sepsak khin zo hi"
-       }
-      ]
-     },
-     {
-      "c": "A B E",
-      "l": "Lungdamna tawh na min kong pahtawi hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Lungdamna "
-       },
-       {
-        "ch": "B",
-        "tx": "tawh na min kong "
-       },
-       {
-        "ch": "E",
-        "tx": "pahtawi hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "A E",
-      "l": "Hong cing hong kem den Pasian",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Hong cing hong "
-       },
-       {
-        "ch": "E",
-        "tx": "kem den Pasian"
-       }
-      ]
-     },
-     {
-      "c": "B C#m",
-      "l": "Na khempeuh ah na hoih hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Na khempeuh "
-       },
-       {
-        "ch": "C#m",
-        "tx": "ah na hoih hi"
-       }
-      ]
-     },
-     {
-      "c": "A E B",
-      "l": "Na molhtum leh ciangkhut in, ka lungmuanna",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Na molhtum "
-       },
-       {
-        "ch": "E",
-        "tx": "leh ciangkhut in, "
-       },
-       {
-        "ch": "B",
-        "tx": "ka lungmuanna"
-       }
-      ]
-     },
-     {
-      "c": "A E",
-      "l": "Ka muh ngei nai loh thupha",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Ka muh ngei "
-       },
-       {
-        "ch": "E",
-        "tx": "nai loh thupha"
-       }
-      ]
-     },
-     {
-      "c": "B C#m",
-      "l": "Ka zaak ngei nai loh thupha",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Ka zaak ngei "
-       },
-       {
-        "ch": "C#m",
-        "tx": "nai loh thupha"
-       }
-      ]
-     },
-     {
-      "c": "A E B",
-      "l": "Mite'n piang theih ding, a up zawh loh thupha",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Mite'n piang "
-       },
-       {
-        "ch": "E",
-        "tx": "theih ding, a up "
-       },
-       {
-        "ch": "B",
-        "tx": "zawh loh thupha"
-       }
-      ]
-     },
-     {
-      "c": "C#m",
-      "l": "Kei nong piak thuah lai hi",
-      "segs": [
-       {
-        "ch": "C#m",
-        "tx": "Kei nong piak thuah lai hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "A E B C#m",
-      "l": ""
-     },
-     {
-      "c": "A E B",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x3",
-    "lines": [
-     {
-      "c": "A E B C#m",
-      "l": "Nang a ding a haksa, Na khat bek zong om kei",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Nang a ding "
-       },
-       {
-        "ch": "E",
-        "tx": "a haksa, "
-       },
-       {
-        "ch": "B",
-        "tx": "Na khat bek "
-       },
-       {
-        "ch": "C#m",
-        "tx": "zong om kei"
-       }
-      ]
-     },
-     {
-      "c": "A E B C#m",
-      "l": "Seplah a nei lo Pasian",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Seplah "
-       },
-       {
-        "ch": "E",
-        "tx": "a "
-       },
-       {
-        "ch": "B",
-        "tx": "nei lo "
-       },
-       {
-        "ch": "C#m",
-        "tx": "Pasian"
-       }
-      ]
-     },
-     {
-      "c": "A E B",
-      "l": "A piang theilo nate, A pian theih loh laitak",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "A piang theilo "
-       },
-       {
-        "ch": "E",
-        "tx": "nate, A pian "
-       },
-       {
-        "ch": "B",
-        "tx": "theih loh laitak"
-       }
-      ]
-     },
-     {
-      "c": "A E B",
-      "l": "A piang sak thei ka Pasian",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "A piang "
-       },
-       {
-        "ch": "E",
-        "tx": "sak thei "
-       },
-       {
-        "ch": "B",
-        "tx": "ka Pasian"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "C#m A E B",
-      "l": ""
-     },
-     {
-      "c": "C#m A E B E",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "E"
+  ]
  },
  {
   "id": 26,
@@ -10134,9 +659,6 @@ var SONGS = [
   "artist": "FEMC Worship",
   "sec": "artist",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 147,
-  "tsig": "4/4",
   "yt": "9xDj6f7DpB8",
   "url": "https://zomiworshipcollective.com/lyrics/a-lian-pasian/",
   "lyrics": [
@@ -10156,394 +678,7 @@ var SONGS = [
     "Bridge x2",
     "Nang bang a thahat om kei\nNang bang a vanglian om kei\nNang bang Pasian dang om nawn kei\nA dang om kei\nNang bang a hoih dang om kei\nNang bang a ki lawm om kei\nNang bang Pasian dang om nawn kei\nA dang om kei"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "G#m F# B E E F# B",
-      "l": ""
-     },
-     {
-      "c": "G#m F# B E E F# B",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "G#m F# B E E F# B",
-      "l": ""
-     },
-     {
-      "c": "G#m F# B E E F# B",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "B G#m",
-      "l": "A kipat cil a om khin Pa, Na khempeuh piang sak Pa",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "A kipat cil a om khin "
-       },
-       {
-        "ch": "G#m",
-        "tx": "Pa, Na khempeuh piang sak Pa"
-       }
-      ]
-     },
-     {
-      "c": "A E B",
-      "l": "Hun khempeuh nei Pa ukna sang pen nang a",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Hun khempeuh "
-       },
-       {
-        "ch": "E",
-        "tx": "nei Pa ukna "
-       },
-       {
-        "ch": "B",
-        "tx": "sang pen nang a"
-       }
-      ]
-     },
-     {
-      "c": "B G#m",
-      "l": "Vanglian in thahat tawntung Pa, sihna tung gualzo Pa",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Vanglian in thahat tawntung "
-       },
-       {
-        "ch": "G#m",
-        "tx": "Pa, sihna tung gualzo Pa"
-       }
-      ]
-     },
-     {
-      "c": "A E F#",
-      "l": "Na thumanna a khang, a khang in kip hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Na "
-       },
-       {
-        "ch": "E",
-        "tx": "thumanna a khang, a "
-       },
-       {
-        "ch": "F#",
-        "tx": "khang in kip hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "G#m E",
-      "l": "Na itna bei ngeilo, kang ngeilo, ki khel ngeilo hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Na itna bei ngeilo, kang "
-       },
-       {
-        "ch": "E",
-        "tx": "ngeilo, ki khel ngeilo hi"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Thuman Pa, citak Pa, itna tawh dim",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Thuman Pa, citak "
-       },
-       {
-        "ch": "F#",
-        "tx": "Pa, itna tawh dim"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Haksatna, zawngkhalna, gentheihna te'n zong",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Haksatna, "
-       },
-       {
-        "ch": "E",
-        "tx": "zawngkhalna, gentheihna te'n zong"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Hong khen zolo ding",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Hong khen "
-       },
-       {
-        "ch": "F#",
-        "tx": "zolo ding"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "B",
-      "l": "Nang na hoih hi a tawntung in",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang na hoih hi a tawntung in"
-       }
-      ]
-     },
-     {
-      "c": "F#",
-      "l": "Phat ding in na ki lawm hi",
-      "segs": [
-       {
-        "ch": "F#",
-        "tx": "Phat ding in na ki lawm hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B F#",
-      "l": "Minphatna, liatna sang pen pen nang a hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Minphatna, "
-       },
-       {
-        "ch": "E",
-        "tx": "liatna "
-       },
-       {
-        "ch": "B",
-        "tx": "sang pen pen "
-       },
-       {
-        "ch": "F#",
-        "tx": "nang a hi"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Van leh lei te'n nang hong phat hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Van leh lei te'n nang hong phat hi"
-       }
-      ]
-     },
-     {
-      "c": "F#",
-      "l": "Na min lian in siangtho hi",
-      "segs": [
-       {
-        "ch": "F#",
-        "tx": "Na min lian in siangtho hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B",
-      "l": "Na khempeuh ah Zeisu bek lian bel ta hen",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Na khempeuh "
-       },
-       {
-        "ch": "E",
-        "tx": "ah Zeisu bek "
-       },
-       {
-        "ch": "B",
-        "tx": "lian bel ta hen"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "G#m E B F#",
-      "l": ""
-     },
-     {
-      "c": "G#m E B F#",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2",
-    "lines": [
-     {
-      "c": "G#m E",
-      "l": "Nang bang a thahat om kei",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang bang a "
-       },
-       {
-        "ch": "E",
-        "tx": "thahat om kei"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Nang bang a vanglian om kei",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang bang a "
-       },
-       {
-        "ch": "F#",
-        "tx": "vanglian om kei"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Nang bang Pasian dang om nawn kei",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang bang Pasian "
-       },
-       {
-        "ch": "E",
-        "tx": "dang om nawn kei"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "A dang om kei",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "A dang "
-       },
-       {
-        "ch": "F#",
-        "tx": "om kei"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Nang bang a hoih dang om kei",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang bang a "
-       },
-       {
-        "ch": "E",
-        "tx": "hoih dang om kei"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "Nang bang a ki lawm om kei",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Nang bang a "
-       },
-       {
-        "ch": "F#",
-        "tx": "ki lawm om kei"
-       }
-      ]
-     },
-     {
-      "c": "G#m E",
-      "l": "Nang bang a Pasian dang om nawn kei",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Nang bang a "
-       },
-       {
-        "ch": "E",
-        "tx": "Pasian dang om nawn kei"
-       }
-      ]
-     },
-     {
-      "c": "B F#",
-      "l": "A dang om kei",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "A dang "
-       },
-       {
-        "ch": "F#",
-        "tx": "om kei"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "G#m F# B E E F# B",
-      "l": ""
-     },
-     {
-      "c": "G#m F# B E E F# B",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "B"
+  ]
  },
  {
   "id": 27,
@@ -10551,9 +686,6 @@ var SONGS = [
   "artist": "FEMC Worship",
   "sec": "artist",
   "phuak": "Sian",
-  "key": "D (Numei)",
-  "bpm": 71,
-  "tsig": "4/4",
   "yt": "YB2V_q49q4I",
   "url": "https://zomiworshipcollective.com/lyrics/bel-sek-pa-nang-na-hi/",
   "lyrics": [
@@ -10577,374 +709,7 @@ var SONGS = [
     "Bridge x4",
     "Halle…Halle… Hallelujah\nHalle…Halle… Hallelujah\nHalle…Halle… Hallelujah\nHalle…Halle… Hallelujah"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "D D C G",
-      "l": ""
-     },
-     {
-      "c": "D D C G",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Man neilo ka nunna, it taak lo kei bang lel",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Man neilo ka nunna, it taak lo kei bang lel"
-       }
-      ]
-     },
-     {
-      "c": "C G D",
-      "l": "Nang phawk tham ding'n kei bang ka hiam",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nang phawk "
-       },
-       {
-        "ch": "G",
-        "tx": "tham ding'n kei "
-       },
-       {
-        "ch": "D",
-        "tx": "bang ka hiam"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Tungman bang ka nunna, belsek Pa nang na hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Tungman bang ka nunna, belsek Pa nang na hi"
-       }
-      ]
-     },
-     {
-      "c": "C G D",
-      "l": "Nang deihna bang in hong sek in",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nang "
-       },
-       {
-        "ch": "G",
-        "tx": "deihna bang in "
-       },
-       {
-        "ch": "D",
-        "tx": "hong sek in"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Ki niamkhiatna tak tawh, na khephung ah kong zuan",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ki niamkhiatna tak tawh, na khephung ah kong zuan"
-       }
-      ]
-     },
-     {
-      "c": "C G D",
-      "l": "Nangma khut khah lo len kip ning",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nangma "
-       },
-       {
-        "ch": "G",
-        "tx": "khut khah lo "
-       },
-       {
-        "ch": "D",
-        "tx": "len kip ning"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Kei hong nusia ngei lo, ka it pen nang na hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kei hong nusia ngei lo, ka it pen nang na hi"
-       }
-      ]
-     },
-     {
-      "c": "C G D",
-      "l": "A tawntung'n phat ding ki lawm hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A "
-       },
-       {
-        "ch": "G",
-        "tx": "tawntung'n phat ding "
-       },
-       {
-        "ch": "D",
-        "tx": "ki lawm hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "Em D/F# G",
-      "l": "Singkhuam tung sihna thuak in nong tanh zo",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Singkhuam tung "
-       },
-       {
-        "ch": "D/F#",
-        "tx": "sihna thuak "
-       },
-       {
-        "ch": "G",
-        "tx": "in nong tanh zo"
-       }
-      ]
-     },
-     {
-      "c": "Em D/F# G",
-      "l": "Sihna zo in na thokik hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Sihna "
-       },
-       {
-        "ch": "D/F#",
-        "tx": "zo in na "
-       },
-       {
-        "ch": "G",
-        "tx": "thokik hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Nuntak tawntung kei nong pia zo",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nuntak tawntung kei nong pia zo"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Nong hehpihna lamdang zen si",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Nong hehpihna lamdang zen si"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Na thumanna lian hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Na thumanna lian hi"
-       }
-      ]
-     },
-     {
-      "c": "Em D",
-      "l": "Kei nong it zenzen nuam lua ing",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Kei nong it "
-       },
-       {
-        "ch": "D",
-        "tx": "zenzen nuam lua ing"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Ka husanna a nei Pasian",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka husanna a nei Pasian"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "A sangpen ah kong lamto hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "A sangpen ah kong lamto hi"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Ka hihna khempeuh leh",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ka hihna khempeuh leh"
-       }
-      ]
-     },
-     {
-      "c": "Em D",
-      "l": "Ka lungsim khempeuh kong pia hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Ka lungsim "
-       },
-       {
-        "ch": "D",
-        "tx": "khempeuh kong pia hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2",
-    "lines": [
-     {
-      "c": "D Dsus",
-      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Halle…Halle… Hallelujah, "
-       },
-       {
-        "ch": "Dsus",
-        "tx": "Halle…Halle… Hallelujah"
-       }
-      ]
-     },
-     {
-      "c": "D Dsus",
-      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Halle…Halle… Hallelujah, "
-       },
-       {
-        "ch": "Dsus",
-        "tx": "Halle…Halle… Hallelujah"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2 (after Chorus)",
-    "lines": [
-     {
-      "c": "D A",
-      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Halle…Halle… Hallelujah, "
-       },
-       {
-        "ch": "A",
-        "tx": "Halle…Halle… Hallelujah"
-       }
-      ]
-     },
-     {
-      "c": "Bm G",
-      "l": "Halle…Halle… Hallelujah, Halle…Halle… Hallelujah",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Halle…Halle… Hallelujah, "
-       },
-       {
-        "ch": "G",
-        "tx": "Halle…Halle… Hallelujah"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Ka hihna khempeuh leh",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ka hihna khempeuh leh"
-       }
-      ]
-     },
-     {
-      "c": "Em D",
-      "l": "Ka lungsim khempeuh kong pia hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Ka lungsim "
-       },
-       {
-        "ch": "D",
-        "tx": "khempeuh kong pia hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 28,
@@ -10952,9 +717,6 @@ var SONGS = [
   "artist": "FEMC Worship",
   "sec": "artist",
   "phuak": "Billy J. Foote",
-  "key": "D (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "fOZi92O3Wwg",
   "url": "https://zomiworshipcollective.com/lyrics/lamdang-itna-amazing-love/",
   "lyrics": [
@@ -10970,220 +732,7 @@ var SONGS = [
     "Bridge",
     "Ka Kumpipa, Ka Kumpipa\nZeisu ka Kumpipa, Zeisu ka Kumpipa"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D/F# G A",
-      "l": "Ka mawh mai zo, nang hong ki pampaih man in",
-      "segs": [
-       {
-        "ch": "D/F#",
-        "tx": "Ka mawh mai "
-       },
-       {
-        "ch": "G",
-        "tx": "zo, nang hong ki "
-       },
-       {
-        "ch": "A",
-        "tx": "pampaih man in"
-       }
-      ]
-     },
-     {
-      "c": "D/F# G A",
-      "l": "Hong ki sang zo, mawhsiat nong thuak man",
-      "segs": [
-       {
-        "ch": "D/F#",
-        "tx": "Hong ki sang "
-       },
-       {
-        "ch": "G",
-        "tx": "zo, mawhsiat "
-       },
-       {
-        "ch": "A",
-        "tx": "nong thuak man"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Kei ka nungta hi, na kha kei sung hong teeng hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kei ka nungta "
-       },
-       {
-        "ch": "A",
-        "tx": "hi, na kha kei "
-       },
-       {
-        "ch": "D",
-        "tx": "sung hong teeng hi"
-       }
-      ]
-     },
-     {
-      "c": "",
-      "l": "Sihna pan nong thawhkik man in"
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D G",
-      "l": "Lamdang lua hi, nong itna in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Lamdang lua hi, "
-       },
-       {
-        "ch": "G",
-        "tx": "nong itna in"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Ka kumpipa kei taang hong si",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka kumpipa "
-       },
-       {
-        "ch": "A",
-        "tx": "kei taang hong si"
-       }
-      ]
-     },
-     {
-      "c": "D G",
-      "l": "Lamdang itna, hih thumaan hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Lamdang itna, "
-       },
-       {
-        "ch": "G",
-        "tx": "hih thumaan hi"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Nang liat sakna'n ka lungdamna",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nang liat sakna'n "
-       },
-       {
-        "ch": "A",
-        "tx": "ka lungdamna"
-       }
-      ]
-     },
-     {
-      "c": "G A D",
-      "l": "Sepna peuh ah, kong lian sak hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Sepna "
-       },
-       {
-        "ch": "A",
-        "tx": "peuh ah, kong "
-       },
-       {
-        "ch": "D",
-        "tx": "lian sak hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Ka Kumpipa",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka Kumpipa"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Ka Kumpipa",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka Kumpipa"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Zeisu ka Kumpipa",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Zeisu ka Kumpipa"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Zeisu ka Kumpipa",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Zeisu ka Kumpipa"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "G A D",
-      "l": "Sepna peuh ah, kong lian sak hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Sepna "
-       },
-       {
-        "ch": "A",
-        "tx": "peuh ah, kong "
-       },
-       {
-        "ch": "D",
-        "tx": "lian sak hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 29,
@@ -11191,9 +740,6 @@ var SONGS = [
   "artist": "FEMC Worship",
   "sec": "artist",
   "phuak": "Sian",
-  "key": "F (Numei)",
-  "bpm": 91,
-  "tsig": "4/4",
   "yt": "iGg5E8i-wOk",
   "url": "https://zomiworshipcollective.com/lyrics/shekinah-vangliatna/",
   "lyrics": [
@@ -11213,456 +759,7 @@ var SONGS = [
     "Bridge",
     "A hatlo mite tun thahat zo ta\nA damlo mite'n damna ngah zo ta\nA suakta lo te tun suakta zo ta\nAw khasiangtho in na hong sep ciang\nDawite kihem khia guallel in tai kek ta\nHaksat buaina te tun tuisuak ta\nThuumna tauna te tun phatna'n kikhek\nShekinah vangliatna'n hong tuam ciang"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "Am F C Am F C",
-      "l": ""
-     },
-     {
-      "c": "Am F C Am F C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "Am F C F Am G C",
-      "l": ""
-     },
-     {
-      "c": "Am F C F Am G C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "C",
-      "l": "Huihnun ki lamdang, muhzia hong ki khel",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Huihnun ki lamdang, muhzia hong ki khel"
-       }
-      ]
-     },
-     {
-      "c": "G F C",
-      "l": "Kidal kihenna a vekpi'n tolhkhia",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kidal "
-       },
-       {
-        "ch": "F",
-        "tx": "kihenna a "
-       },
-       {
-        "ch": "C",
-        "tx": "vekpi'n tolhkhia"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Lungdamna tuipi bang'n khang in dimlet ta",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Lungdamna tuipi "
-       },
-       {
-        "ch": "C",
-        "tx": "bang'n khang in dimlet ta"
-       }
-      ]
-     },
-     {
-      "c": "G F C",
-      "l": "Khasiangtho omna ah suahtakna om",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Khasiangtho "
-       },
-       {
-        "ch": "F",
-        "tx": "omna ah "
-       },
-       {
-        "ch": "C",
-        "tx": "suahtakna om"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "Am F C",
-      "l": "Hih mun ah khasiangtho munpia in kong muak hi",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Hih mun ah "
-       },
-       {
-        "ch": "F",
-        "tx": "khasiangtho munpia "
-       },
-       {
-        "ch": "C",
-        "tx": "in kong muak hi"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Na nasepna lianpi mu ding in kong ngak hi",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Na nasepna "
-       },
-       {
-        "ch": "F",
-        "tx": "lianpi mu ding "
-       },
-       {
-        "ch": "C",
-        "tx": "in kong ngak hi"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Shekinah vangliatna'n hong luah in hong dim ciang",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Shekinah "
-       },
-       {
-        "ch": "F",
-        "tx": "vangliatna'n hong luah "
-       },
-       {
-        "ch": "C",
-        "tx": "in hong dim ciang"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Launa zumna ten mun ngah nawnlo",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Launa "
-       },
-       {
-        "ch": "F",
-        "tx": "zumna ten mun "
-       },
-       {
-        "ch": "C",
-        "tx": "ngah nawnlo"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Zeisu ki lamto sangpen mun ah",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Zeisu ki "
-       },
-       {
-        "ch": "F",
-        "tx": "lamto "
-       },
-       {
-        "ch": "C",
-        "tx": "sangpen mun ah"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "Am F C",
-      "l": "Ka muh ngei nailoh na lamdang te ka mu ding",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Ka muh ngei "
-       },
-       {
-        "ch": "F",
-        "tx": "nailoh na lamdang "
-       },
-       {
-        "ch": "C",
-        "tx": "te ka mu ding"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Ka theih ngei nailoh thu lian tampi ka thei ding",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Ka theih ngei "
-       },
-       {
-        "ch": "F",
-        "tx": "nailoh thu lian "
-       },
-       {
-        "ch": "C",
-        "tx": "tampi ka thei ding"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Huhpa khasiangtho tawh ki thuah den peuh leng",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Huhpa "
-       },
-       {
-        "ch": "F",
-        "tx": "khasiangtho tawh ki "
-       },
-       {
-        "ch": "C",
-        "tx": "thuah den peuh leng"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Zawh lah ding na khat beek zong om kei",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Zawh lah ding "
-       },
-       {
-        "ch": "F",
-        "tx": "na khat "
-       },
-       {
-        "ch": "C",
-        "tx": "beek zong om kei"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Sihna vangliatna ki valhtum ta",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Sihna "
-       },
-       {
-        "ch": "F",
-        "tx": "vangliatna ki "
-       },
-       {
-        "ch": "C",
-        "tx": "valhtum ta"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "Am F C",
-      "l": "A hatlo mite tun thahat zo ta",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "A hatlo "
-       },
-       {
-        "ch": "F",
-        "tx": "mite tun "
-       },
-       {
-        "ch": "C",
-        "tx": "thahat zo ta"
-       }
-      ]
-     },
-     {
-      "c": "F Am G C",
-      "l": "A damlo mite'n damna ngah zo ta",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A "
-       },
-       {
-        "ch": "Am",
-        "tx": "damlo mite'n "
-       },
-       {
-        "ch": "G",
-        "tx": "damna "
-       },
-       {
-        "ch": "C",
-        "tx": "ngah zo ta"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "A suakta lo te tun suakta zo ta",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "A suakta "
-       },
-       {
-        "ch": "F",
-        "tx": "lo te tun "
-       },
-       {
-        "ch": "C",
-        "tx": "suakta zo ta"
-       }
-      ]
-     },
-     {
-      "c": "F Am G C",
-      "l": "Aw khasiangtho in na hong sep ciang",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Aw "
-       },
-       {
-        "ch": "Am",
-        "tx": "khasiangtho "
-       },
-       {
-        "ch": "G",
-        "tx": "in na "
-       },
-       {
-        "ch": "C",
-        "tx": "hong sep ciang"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Dawite kihem khia guallel in tai kek ta",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Dawite "
-       },
-       {
-        "ch": "F",
-        "tx": "kihem khia guallel "
-       },
-       {
-        "ch": "C",
-        "tx": "in tai kek ta"
-       }
-      ]
-     },
-     {
-      "c": "F Am G C",
-      "l": "Haksat buaina te tun tuisuak ta",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Haksat "
-       },
-       {
-        "ch": "Am",
-        "tx": "buaina "
-       },
-       {
-        "ch": "G",
-        "tx": "te tun "
-       },
-       {
-        "ch": "C",
-        "tx": "tuisuak ta"
-       }
-      ]
-     },
-     {
-      "c": "Am F C",
-      "l": "Thuumna tauna te tun phatna'n kikhek",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Thuumna "
-       },
-       {
-        "ch": "F",
-        "tx": "tauna te tun "
-       },
-       {
-        "ch": "C",
-        "tx": "phatna'n kikhek"
-       }
-      ]
-     },
-     {
-      "c": "F Am G C",
-      "l": "Shekinah vangliatna'n hong tuam ciang",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Shekinah "
-       },
-       {
-        "ch": "Am",
-        "tx": "vangliatna'n "
-       },
-       {
-        "ch": "G",
-        "tx": "hong "
-       },
-       {
-        "ch": "C",
-        "tx": "tuam ciang"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "C"
+  ]
  },
  {
   "id": 30,
@@ -11683,306 +780,7 @@ var SONGS = [
     "Bridge",
     "Guah zu in, tui hong khan hang\nKi ling lo, ki sia kei ning\nHuihpi tuihual khempeuh sung\nZeisu in hong ompih hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "C F C F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "Am F C G",
-      "l": ""
-     },
-     {
-      "c": "Am F C G",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "C",
-      "l": "Kim leh pam lungzinna te'n",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Kim leh pam lungzinna te'n"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Tuihual bang in hong nawk zong",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Tuihual bang in hong nawk zong"
-       }
-      ]
-     },
-     {
-      "c": "C Am",
-      "l": "Ka dinna Zeisu suangpi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ka dinna "
-       },
-       {
-        "ch": "Am",
-        "tx": "Zeisu suangpi"
-       }
-      ]
-     },
-     {
-      "c": "Dm G",
-      "l": "Kip in, ki ling ngei kei",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Kip in, ki "
-       },
-       {
-        "ch": "G",
-        "tx": "ling ngei kei"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Zeisu bek mitsuan den ning",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Zeisu bek mitsuan den ning"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Tuihual tung lam ka pai ding",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Tuihual tung lam ka pai ding"
-       }
-      ]
-     },
-     {
-      "c": "C Am",
-      "l": "Lau ding bangmah nei nawn keng",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Lau ding "
-       },
-       {
-        "ch": "Am",
-        "tx": "bangmah nei nawn keng"
-       }
-      ]
-     },
-     {
-      "c": "G C",
-      "l": "Zeisu in ka khut len hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Zeisu in "
-       },
-       {
-        "ch": "C",
-        "tx": "ka khut len hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "F",
-      "l": "A kip suangpi Zeisu",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A kip suangpi Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Kei mah dinna hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Kei mah dinna hi"
-       }
-      ]
-     },
-     {
-      "c": "F G",
-      "l": "Leitung haksatna te tung ka gualzo hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Leitung haksatna "
-       },
-       {
-        "ch": "G",
-        "tx": "te tung ka gualzo hi"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Leitung a uk pa sang",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Leitung a uk pa sang"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Ka sung a om Pa lian zaw",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Ka sung a om Pa lian zaw"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Na khempeuh a Ukpa",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Na khempeuh "
-       },
-       {
-        "ch": "G",
-        "tx": "a Ukpa"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Ka sung ah om hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ka sung ah om hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2",
-    "lines": [
-     {
-      "c": "Am F",
-      "l": "Guah zu in, tui hong khan hang",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Guah zu in, "
-       },
-       {
-        "ch": "F",
-        "tx": "tui hong khan hang"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Ki ling lo, ki sia kei ning",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ki ling lo, "
-       },
-       {
-        "ch": "G",
-        "tx": "ki sia kei ning"
-       }
-      ]
-     },
-     {
-      "c": "Am F",
-      "l": "Huihpi tuihual khempeuh sung",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Huihpi "
-       },
-       {
-        "ch": "F",
-        "tx": "tuihual khempeuh sung"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Zeisu in hong ompih hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Zeisu in "
-       },
-       {
-        "ch": "G",
-        "tx": "hong ompih hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "C G",
-      "l": "Na khempeuh a Ukpa",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Na khempeuh "
-       },
-       {
-        "ch": "G",
-        "tx": "a Ukpa"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Ka sung ah om hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ka sung ah om hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "C"
+  ]
  },
  {
   "id": 31,
@@ -11990,9 +788,6 @@ var SONGS = [
   "artist": "Phillip + Ruth",
   "sec": "artist",
   "phuak": "Kari Jobe",
-  "key": "Ab (Numei)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "eeq7KVPT5S8",
   "url": "https://zomiworshipcollective.com/lyrics/a-tawntung-forever/",
   "lyrics": [
@@ -12016,366 +811,7 @@ var SONGS = [
     "Bridge x3",
     "Sa ni hallelujah, sa ni hallelujah\nSa ni hallelujah, Tuuno gualzo khin zo\nSa ni hallelujah, sa ni hallelujah\nSa ni hallelujah, Tuuno gualzo khin zo"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "C G Dm F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "C G/B Am",
-      "l": "Ni kha leh aksi te, Dah in mial khipkhep hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ni kha leh "
-       },
-       {
-        "ch": "G/B",
-        "tx": "aksi te, Dah in "
-       },
-       {
-        "ch": "Am",
-        "tx": "mial khipkhep hi"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Leitung Gumpa hong niam tuak suk hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Leitung Gumpa hong niam tuak suk hi"
-       }
-      ]
-     },
-     {
-      "c": "C G/B Am",
-      "l": "Singtung ki khai dingdiang, a sisan hong bualai",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Singtung ki khai "
-       },
-       {
-        "ch": "G/B",
-        "tx": "dingdiang, a "
-       },
-       {
-        "ch": "Am",
-        "tx": "sisan hong bualai"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Hamsiatna teng amah tung kisuan",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Hamsiatna teng "
-       },
-       {
-        "ch": "C",
-        "tx": "amah tung kisuan"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "C G Dm F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "C G Am F",
-      "l": ""
-     },
-     {
-      "c": "C G Am F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "C G/B Am",
-      "l": "A laitah hun nangawn, vanpi'n zong en ngamlo",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A laitah hun "
-       },
-       {
-        "ch": "G/B",
-        "tx": "nangawn, vanpi'n "
-       },
-       {
-        "ch": "Am",
-        "tx": "zong en ngamlo"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Pasian tapa khuamial sung hong kisial",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Pasian tapa khuamial sung hong kisial"
-       }
-      ]
-     },
-     {
-      "c": "C G/B Am",
-      "l": "Hansung ah sihna tawh, gal hong kido in ah",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Hansung ah "
-       },
-       {
-        "ch": "G/B",
-        "tx": "sihna tawh, gal hong "
-       },
-       {
-        "ch": "Am",
-        "tx": "kido in ah"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Hell vangliatna susia tawntung man ding",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Hell vangliatna "
-       },
-       {
-        "ch": "C",
-        "tx": "susia tawntung man ding"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "C G",
-      "l": "Leite hong ki ling in",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Leite hong "
-       },
-       {
-        "ch": "G",
-        "tx": "ki ling in"
-       }
-      ]
-     },
-     {
-      "c": "Am",
-      "l": "Han kong suang ki khuk khia",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Han kong suang ki khuk khia"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "A kicing hong itna'n guallel ngeilo",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A kicing hong itna'n guallel ngeilo"
-       }
-      ]
-     },
-     {
-      "c": "C/E G",
-      "l": "Sihna gu koi om hiam",
-      "segs": [
-       {
-        "ch": "C/E",
-        "tx": "Sihna gu "
-       },
-       {
-        "ch": "G",
-        "tx": "koi om hiam"
-       }
-      ]
-     },
-     {
-      "c": "Am",
-      "l": "A thokik Kumpipa",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "A thokik Kumpipa"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Sihna tung gualzo khin ta",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Sihna tung gualzo khin ta"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "C G",
-      "l": "A tawntung'n a-mah minthang hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A tawntung'n "
-       },
-       {
-        "ch": "G",
-        "tx": "a-mah minthang hi"
-       }
-      ]
-     },
-     {
-      "c": "Am F",
-      "l": "A tawntung'n a-mah ki lamto",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "A tawntung'n "
-       },
-       {
-        "ch": "F",
-        "tx": "a-mah ki lamto"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "A tawntung'n a-mah nungta",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A tawntung'n "
-       },
-       {
-        "ch": "G",
-        "tx": "a-mah nungta"
-       }
-      ]
-     },
-     {
-      "c": "Am F",
-      "l": "Amah hing hi, amah hing hi",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Amah hing hi, "
-       },
-       {
-        "ch": "F",
-        "tx": "amah hing hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x3",
-    "lines": [
-     {
-      "c": "C G Am",
-      "l": "Sa ni hallelujah, sa ni hallelujah",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Sa ni "
-       },
-       {
-        "ch": "G",
-        "tx": "hallelujah, sa ni "
-       },
-       {
-        "ch": "Am",
-        "tx": "hallelujah"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Sa ni hallelujah, Tuuno gualzo khin zo",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Sa ni hallelujah, Tuuno gualzo khin zo"
-       }
-      ]
-     },
-     {
-      "c": "C G Dm",
-      "l": "Sa ni hallelujah, sa ni hallelujah",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Sa ni "
-       },
-       {
-        "ch": "G",
-        "tx": "hallelujah, sa ni "
-       },
-       {
-        "ch": "Dm",
-        "tx": "hallelujah"
-       }
-      ]
-     },
-     {
-      "c": "F",
-      "l": "Sa ni hallelujah, Tuuno gualzo khin zo",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Sa ni hallelujah, Tuuno gualzo khin zo"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "C"
+  ]
  },
  {
   "id": 32,
@@ -12397,235 +833,7 @@ var SONGS = [
     "Bridge",
     "Lau nei lo, lelh nei lo, a galhang Zeisu\nSihna tuancil in a gualzo Pa\nA hangsan, a muanhuai, a thahat Zeisu\nNa khempeuh Nang a ding baih lua"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "D D D D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D G",
-      "l": "Khua hun ki khel in, huih nunzia ki dang zong",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Khua hun ki khel in, "
-       },
-       {
-        "ch": "G",
-        "tx": "huih nunzia ki dang zong"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Nong itna kip in ki khel ngei kei",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Nong itna kip in ki khel ngei kei"
-       }
-      ]
-     },
-     {
-      "c": "D G",
-      "l": "Mual te kiling in, van leh lei mang thang zong",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Mual te kiling in, "
-       },
-       {
-        "ch": "G",
-        "tx": "van leh lei mang thang zong"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Na kammal mangthang ngei lo ding",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Na kammal mangthang ngei lo ding"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Mangthang ngei lo ding",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Mangthang ngei lo ding"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Ih lang hong pang galhiam kiplo ding",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ih lang hong pang galhiam kiplo ding"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Khuamial thukpi ih nawk hang ih lau kei ding",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Khuamial thukpi ih nawk hang ih lau kei ding"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Ei lam hong om Pa muanhuai hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ei lam hong om Pa muanhuai hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Guallel ngeilo hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Guallel ngeilo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge",
-    "lines": [
-     {
-      "c": "D G",
-      "l": "Lau neilo, lelh neilo, a galhang Zeisu",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Lau neilo, lelh "
-       },
-       {
-        "ch": "G",
-        "tx": "neilo, a galhang Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Sihna tuancil in a gualzo Pa",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Sihna tuancil in a gualzo Pa"
-       }
-      ]
-     },
-     {
-      "c": "D G",
-      "l": "A hangsan, a muan huai, a thahat Zeisu",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "A hangsan, a muan "
-       },
-       {
-        "ch": "G",
-        "tx": "huai, a thahat Zeisu"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Na khempeuh Nang a ding baih lua",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Na khempeuh Nang a ding baih lua"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Ei lam hong om Pa muanhuai hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Ei lam hong om Pa muanhuai hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Guallel ngeilo hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Guallel ngeilo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "G",
-      "l": "Mangthang ngei lo ding",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Mangthang ngei lo ding"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Guallel ngeilo hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Guallel ngeilo hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Guallel ngeilo hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Guallel ngeilo hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 33,
@@ -12633,9 +841,6 @@ var SONGS = [
   "artist": "Phillip + Ruth",
   "sec": "artist",
   "phuak": "Phillip Piang",
-  "key": "E (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "p3gACwfdEoU",
   "url": "https://zomiworshipcollective.com/lyrics/ka-hatna/",
   "lyrics": [
@@ -12655,304 +860,7 @@ var SONGS = [
     "Bridge",
     "Na kammal ka galhiam hoih pen\nNa thu in ka zuih ding lampi\nNa min in ka gualzawhna hi\nKa hatna hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "D Bm G A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Sehnel gambang ka khual zin na",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Sehnel gambang ka khual zin na"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Itna ciktui lunggulh ing",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Itna ciktui lunggulh ing"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Topa ka kha keu zel e",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Topa ka "
-       },
-       {
-        "ch": "D",
-        "tx": "kha keu zel e"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Kim leh paam lah khim bang zing",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kim leh paam lah khim bang zing"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Ka zak aw khempeuh te zong",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Ka zak aw khempeuh te zong"
-       }
-      ]
-     },
-     {
-      "c": "G D",
-      "l": "Lungkiat na aw vive hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Lungkiat na "
-       },
-       {
-        "ch": "D",
-        "tx": "aw vive hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "Em",
-      "l": "Dotna tampi'n hong bawm",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Dotna tampi'n hong bawm"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Zaitha nem in lungsung hawm in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Zaitha nem in lungsung hawm in"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Lametna khempeuh a bei ciang",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Lametna khempeuh a bei ciang"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Mualte khin sakthei pa nang kong deih hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Mualte khin sakthei pa nang kong deih hi"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Huihpi tuihual a uk Topa",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Huihpi tuihual a uk Topa"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Kulhpi cim sak",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kulhpi cim sak"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Guh keute a hing sak kik pa",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Guh keute a hing sak kik pa"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Ka mailam hunte na khut sung om hi",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka mailam hunte na khut sung om hi"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "A patna leh a tawpna Pasian",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "A patna leh a tawpna Pasian"
-       }
-      ]
-     },
-     {
-      "c": "G A",
-      "l": "A tawntung in kong kisam den hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A tawntung in "
-       },
-       {
-        "ch": "A",
-        "tx": "kong kisam den hi"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Topa",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Topa"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2",
-    "lines": [
-     {
-      "c": "D G",
-      "l": "Na kammal ka galhiam hoih pen",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Na kammal ka "
-       },
-       {
-        "ch": "G",
-        "tx": "galhiam hoih pen"
-       }
-      ]
-     },
-     {
-      "c": "Bm G",
-      "l": "Na thu in ka zuih ding lampi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Na thu in ka "
-       },
-       {
-        "ch": "G",
-        "tx": "zuih ding lampi"
-       }
-      ]
-     },
-     {
-      "c": "Bm G",
-      "l": "Na min in ka gualzawhna hi",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Na min in ka "
-       },
-       {
-        "ch": "G",
-        "tx": "gualzawhna hi"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Ka hatna hi",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Ka hatna hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "D Bm G A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "D Bm G A",
-      "l": ""
-     },
-     {
-      "c": "D Bm G A",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "D Bm G A",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 34,
@@ -12968,247 +876,12 @@ var SONGS = [
    [
     "Chorus",
     "Yahweh, Yahweh\nNang bang Pasian kua mah omlo hi\nElohim, Elohim\nHong bawl Pasian nang bang omlo hi"
+   ],
+   [
+    "Verse 2",
+    "Shaddai, a vanglian Pasian\nAdonai, Topa hong nei Pa\nEmmanuel, hong ompih den Pa\nAgape itna nei Pasian"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "F F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "F C",
-      "l": "Jehovah Jireh, hong sik Pa na hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Jehovah Jireh, "
-       },
-       {
-        "ch": "C",
-        "tx": "hong sik Pa na hi"
-       }
-      ]
-     },
-     {
-      "c": "Dm Bb",
-      "l": "Jehovah Rapha, ka damna Pasian",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Jehovah Rapha, "
-       },
-       {
-        "ch": "Bb",
-        "tx": "ka damna Pasian"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Jehovah Shalom, ka nopna na hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Jehovah Shalom, "
-       },
-       {
-        "ch": "C",
-        "tx": "ka nopna na hi"
-       }
-      ]
-     },
-     {
-      "c": "Dm Bb",
-      "l": "Jehovah Nissi, ka zawhna Pasian",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Jehovah Nissi, "
-       },
-       {
-        "ch": "Bb",
-        "tx": "ka zawhna Pasian"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "F Dm",
-      "l": "Yahweh, Yahweh",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Yahweh, "
-       },
-       {
-        "ch": "Dm",
-        "tx": "Yahweh"
-       }
-      ]
-     },
-     {
-      "c": "Bb C F",
-      "l": "Nang bang Pasian kua mah omlo hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang bang "
-       },
-       {
-        "ch": "C",
-        "tx": "Pasian kua mah "
-       },
-       {
-        "ch": "F",
-        "tx": "omlo hi"
-       }
-      ]
-     },
-     {
-      "c": "F Dm",
-      "l": "Elohim, Elohim",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Elohim, "
-       },
-       {
-        "ch": "Dm",
-        "tx": "Elohim"
-       }
-      ]
-     },
-     {
-      "c": "Bb C F",
-      "l": "Hong bawl Pasian nang bang omlo hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Hong bawl "
-       },
-       {
-        "ch": "C",
-        "tx": "Pasian nang bang "
-       },
-       {
-        "ch": "F",
-        "tx": "omlo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "F Dm Bb C F",
-      "l": ""
-     },
-     {
-      "c": "F Dm Bb C F",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "F C",
-      "l": "Shaddai, a vanglian Pasian",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Shaddai, a "
-       },
-       {
-        "ch": "C",
-        "tx": "vanglian Pasian"
-       }
-      ]
-     },
-     {
-      "c": "Dm Bb",
-      "l": "Adonai, Topa hong nei Pa",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Adonai, "
-       },
-       {
-        "ch": "Bb",
-        "tx": "Topa hong nei Pa"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "Emmanuel, hong ompih den Pa",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Emmanuel, hong "
-       },
-       {
-        "ch": "C",
-        "tx": "ompih den Pa"
-       }
-      ]
-     },
-     {
-      "c": "Dm Bb",
-      "l": "Agape itna nei Pasian",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Agape "
-       },
-       {
-        "ch": "Bb",
-        "tx": "itna nei Pasian"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "Bb C F",
-      "l": "Hong bawl Pasian nang bang omlo hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Hong bawl "
-       },
-       {
-        "ch": "C",
-        "tx": "Pasian nang bang "
-       },
-       {
-        "ch": "F",
-        "tx": "omlo hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "F"
+  ]
  }
 ];
 
@@ -13219,9 +892,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E (Numei)",
-  "bpm": 64,
-  "tsig": "3/4",
   "yt": "jyk9ocQ3wYY",
   "url": "https://zomiworshipcollective.com/lyrics/a-bei-theilo-hehpihna/",
   "lyrics": [
@@ -13241,343 +911,7 @@ var EXTRA = [
     "Verse 3",
     "Nang na lian hi, na thuman hi\nNang tawh ki bang omlo hi\nNong lahsa thu lamdang te hang\nKa dai om mawk thei kei hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "F F Bb Bb",
-      "l": ""
-     },
-     {
-      "c": "F C F C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "F Dm",
-      "l": "A bei theilo hehpihna leh",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A bei theilo "
-       },
-       {
-        "ch": "Dm",
-        "tx": "hehpihna leh"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Itna in ki zom den a",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Itna in "
-       },
-       {
-        "ch": "F",
-        "tx": "ki zom den a"
-       }
-      ]
-     },
-     {
-      "c": "F Dm",
-      "l": "Zing ni suak bang in thak zel a",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Zing ni suak bang "
-       },
-       {
-        "ch": "Dm",
-        "tx": "in thak zel a"
-       }
-      ]
-     },
-     {
-      "c": "Gm G C",
-      "l": "Ni a suah pelmawh bang hi",
-      "segs": [
-       {
-        "ch": "Gm",
-        "tx": "Ni a "
-       },
-       {
-        "ch": "G",
-        "tx": "suah "
-       },
-       {
-        "ch": "C",
-        "tx": "pelmawh bang hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "F Dm",
-      "l": "Itna kip leh hehpihna in",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Itna kip leh "
-       },
-       {
-        "ch": "Dm",
-        "tx": "hehpihna in"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Mihing ta te tung ah",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Mihing ta "
-       },
-       {
-        "ch": "F",
-        "tx": "te tung ah"
-       }
-      ]
-     },
-     {
-      "c": "F Dm",
-      "l": "Na bawl lamdang na te hang in",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Na bawl lamdang "
-       },
-       {
-        "ch": "Dm",
-        "tx": "na te hang in"
-       }
-      ]
-     },
-     {
-      "c": "Gm G C",
-      "l": "Topa nang kong phat uh hi",
-      "segs": [
-       {
-        "ch": "Gm",
-        "tx": "Topa "
-       },
-       {
-        "ch": "G",
-        "tx": "nang kong "
-       },
-       {
-        "ch": "C",
-        "tx": "phat uh hi"
-       }
-      ]
-     },
-     {
-      "c": "F Dm",
-      "l": "Leivui pan in nong lamto a",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Leivui pan in "
-       },
-       {
-        "ch": "Dm",
-        "tx": "nong lamto a"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Ninphual pan in nong domto hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Ninphual pan in "
-       },
-       {
-        "ch": "F",
-        "tx": "nong domto hi"
-       }
-      ]
-     },
-     {
-      "c": "F Dm",
-      "l": "Pahtawi na leh minthan na tawh",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Pahtawi na "
-       },
-       {
-        "ch": "Dm",
-        "tx": "leh minthan na tawh"
-       }
-      ]
-     },
-     {
-      "c": "F C F",
-      "l": "Ka nunna nong heisak hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Ka "
-       },
-       {
-        "ch": "C",
-        "tx": "nunna nong "
-       },
-       {
-        "ch": "F",
-        "tx": "heisak hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "F Dm",
-      "l": "Nang na hoih hi, nang na hoih hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nang na hoih hi, "
-       },
-       {
-        "ch": "Dm",
-        "tx": "nang na hoih hi"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Na itna kip tawntung hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Na itna "
-       },
-       {
-        "ch": "F",
-        "tx": "kip tawntung hi"
-       }
-      ]
-     },
-     {
-      "c": "F Dm",
-      "l": "Na kilawm hi, na kilawm hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Na kilawm hi, "
-       },
-       {
-        "ch": "Dm",
-        "tx": "na kilawm hi"
-       }
-      ]
-     },
-     {
-      "c": "Gm G C",
-      "l": "Phat ding in na kilawm hi",
-      "segs": [
-       {
-        "ch": "Gm",
-        "tx": "Phat ding "
-       },
-       {
-        "ch": "G",
-        "tx": "in na "
-       },
-       {
-        "ch": "C",
-        "tx": "kilawm hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 3",
-    "lines": [
-     {
-      "c": "F Dm",
-      "l": "Nang na lian hi, na thumaan hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nang na lian hi, "
-       },
-       {
-        "ch": "Dm",
-        "tx": "na thumaan hi"
-       }
-      ]
-     },
-     {
-      "c": "Bb F",
-      "l": "Nang tawh ki bang omlo hi",
-      "segs": [
-       {
-        "ch": "Bb",
-        "tx": "Nang tawh ki "
-       },
-       {
-        "ch": "F",
-        "tx": "bang omlo hi"
-       }
-      ]
-     },
-     {
-      "c": "F Dm",
-      "l": "Nong lahsa thu lamdang te hang",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nong lahsa thu "
-       },
-       {
-        "ch": "Dm",
-        "tx": "lamdang te hang"
-       }
-      ]
-     },
-     {
-      "c": "Gm G C",
-      "l": "Ka dai om mawk thei kei hi",
-      "segs": [
-       {
-        "ch": "Gm",
-        "tx": "Ka dai "
-       },
-       {
-        "ch": "G",
-        "tx": "om mawk "
-       },
-       {
-        "ch": "C",
-        "tx": "thei kei hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "F"
+  ]
  },
  {
   "id": 36,
@@ -13585,9 +919,6 @@ var EXTRA = [
   "artist": "Luni Ralte",
   "sec": "all",
   "phuak": "Sian",
-  "key": "E (Numei)",
-  "bpm": 76,
-  "tsig": "4/4",
   "yt": "o8tSFoOK8ow",
   "url": "https://zomiworshipcollective.com/lyrics/a-hang-omlo-itna/",
   "lyrics": [
@@ -13607,274 +938,7 @@ var EXTRA = [
     "Bridge x2",
     "Nang hang'n tun man nei tangh\nNong it ka tel sem ciang\nKa hamphat lam ki phawk ingh\nNang hang'n suakta zo tangh\nNong it ka muh sem ciang'n\nKa lungdamna khang sem"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "Bm G D F#m",
-      "l": ""
-     },
-     {
-      "c": "Bm G D D",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Van leh lei khempeuh piangsak Pa",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Van leh lei khempeuh piangsak Pa"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Kumpi khempeuh te kumpi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kumpi khempeuh te kumpi"
-       }
-      ]
-     },
-     {
-      "c": "Em G",
-      "l": "Van tokhom nusia in, nong kumsuk zah dong ding'n",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Van tokhom nusia in, "
-       },
-       {
-        "ch": "G",
-        "tx": "nong kumsuk zah dong ding'n"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Kua hi lel ka hiam",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kua hi lel ka hiam"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Kei tang simmawh gentheih thuak ding'n",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kei tang simmawh gentheih thuak ding'n"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Kei nong tatkhiat zah ding'n, nong iplah zah ding in",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Kei nong tatkhiat zah ding'n, nong iplah zah ding in"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Kei lel bang ka hiam",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kei lel bang ka hiam"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Nong itna si nong luan na",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nong itna si nong luan na"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Hehpihna'n kei hong bat na",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Hehpihna'n kei hong bat na"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "Ka hoih ka dik man hi kei",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "Ka hoih ka dik man hi kei"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Ka sep man zong hi kei",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka sep man zong hi kei"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Pa aw ci'n kong sap theihna",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Pa aw ci'n kong sap theihna"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "A hang dang bangmah om kei",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "A hang dang bangmah om kei"
-       }
-      ]
-     },
-     {
-      "c": "A",
-      "l": "A hang omlo itna tawh",
-      "segs": [
-       {
-        "ch": "A",
-        "tx": "A hang omlo itna tawh"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Kei nong it man na hi zaw",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Kei nong it man na hi zaw"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x2",
-    "lines": [
-     {
-      "c": "Bm",
-      "l": "Nang hang'n tun man nei tangh",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Nang hang'n tun man nei tangh"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Nong it ka tel sem ciang",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nong it ka tel sem ciang"
-       }
-      ]
-     },
-     {
-      "c": "D F#m",
-      "l": "Ka hamphat lam ki phawk ingh",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka hamphat "
-       },
-       {
-        "ch": "F#m",
-        "tx": "lam ki phawk ingh"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Nang hang'n suakta zo tangh",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Nang hang'n suakta zo tangh"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Nong it ka muh sem ciang'n",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nong it ka muh sem ciang'n"
-       }
-      ]
-     },
-     {
-      "c": "D A",
-      "l": "Ka lungdamna khang sem",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Ka "
-       },
-       {
-        "ch": "A",
-        "tx": "lungdamna khang sem"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "Bm G D D",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "D"
+  ]
  },
  {
   "id": 37,
@@ -13882,9 +946,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 132,
-  "tsig": "4/4",
   "yt": "zOEIOHYbEVM",
   "url": "https://zomiworshipcollective.com/lyrics/a-hoih-pasian/",
   "lyrics": [
@@ -13904,307 +965,7 @@ var EXTRA = [
     "Bridge x4",
     "Leitung khempeuh Nang na uk hi\nKa hihna teng Nang kong pia hi\nKa lungsim khempeuh Nang bek kong it hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "B E",
-      "l": ""
-     },
-     {
-      "c": "B E",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "B",
-      "l": "Thuman Pasian kikhel ngeilo",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Thuman Pasian kikhel ngeilo"
-       }
-      ]
-     },
-     {
-      "c": "E",
-      "l": "Na itna lian genzawh hilo",
-      "segs": [
-       {
-        "ch": "E",
-        "tx": "Na itna lian genzawh hilo"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B",
-      "l": "Sangpen ah ki lamto, Nang bang Pasian om lo",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Sangpen ah ki "
-       },
-       {
-        "ch": "E",
-        "tx": "lamto, Nang bang "
-       },
-       {
-        "ch": "B",
-        "tx": "Pasian om lo"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Na vangliatna tel zawh hilo",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Na vangliatna tel zawh hilo"
-       }
-      ]
-     },
-     {
-      "c": "F#",
-      "l": "Na kumpi gam ki ling ngeilo",
-      "segs": [
-       {
-        "ch": "F#",
-        "tx": "Na kumpi gam ki ling ngeilo"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B",
-      "l": "Sihna'n hon len zolo, Leitung na zozo hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Sihna'n hon len "
-       },
-       {
-        "ch": "E",
-        "tx": "zolo, Leitung "
-       },
-       {
-        "ch": "B",
-        "tx": "na zozo hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "G#m E B F#",
-      "l": "A tawntung Nang na hoih hi Topa",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "A "
-       },
-       {
-        "ch": "E",
-        "tx": "tawntung Nang "
-       },
-       {
-        "ch": "B",
-        "tx": "na hoih "
-       },
-       {
-        "ch": "F#",
-        "tx": "hi Topa"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B F#",
-      "l": "Min khempeuh lak pan lian pen Zeisu",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Min "
-       },
-       {
-        "ch": "E",
-        "tx": "khempeuh lak "
-       },
-       {
-        "ch": "B",
-        "tx": "pan lian "
-       },
-       {
-        "ch": "F#",
-        "tx": "pen Zeisu"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "B",
-      "l": "Van leh lei khempeuh in, Na min hong phat hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Van leh lei khempeuh in, Na min hong phat hi"
-       }
-      ]
-     },
-     {
-      "c": "F#",
-      "l": "Minam khempeuh'n, Nang hong bia uh hi",
-      "segs": [
-       {
-        "ch": "F#",
-        "tx": "Minam khempeuh'n, Nang hong bia uh hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B",
-      "l": "Na min thang hi, Nang na lian hi Topa",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Na min thang "
-       },
-       {
-        "ch": "E",
-        "tx": "hi, Nang na "
-       },
-       {
-        "ch": "B",
-        "tx": "lian hi Topa"
-       }
-      ]
-     },
-     {
-      "c": "B",
-      "l": "Vanglian na khut te in, na lianpi sem zo",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Vanglian na khut te in, na lianpi sem zo"
-       }
-      ]
-     },
-     {
-      "c": "F#",
-      "l": "Mailam hunte, Na khut sung om hi",
-      "segs": [
-       {
-        "ch": "F#",
-        "tx": "Mailam hunte, Na khut sung om hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B",
-      "l": "A hoih Pasian Nang a ding nungta ing",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "A hoih "
-       },
-       {
-        "ch": "E",
-        "tx": "Pasian Nang a "
-       },
-       {
-        "ch": "B",
-        "tx": "ding nungta ing"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Bridge x4",
-    "lines": [
-     {
-      "c": "B",
-      "l": "Leitung khempeuh Nang na uk hi",
-      "segs": [
-       {
-        "ch": "B",
-        "tx": "Leitung khempeuh Nang na uk hi"
-       }
-      ]
-     },
-     {
-      "c": "F#",
-      "l": "Ka hihna teng Nang kong pia hi",
-      "segs": [
-       {
-        "ch": "F#",
-        "tx": "Ka hihna teng Nang kong pia hi"
-       }
-      ]
-     },
-     {
-      "c": "G#m E B F#",
-      "l": "Ka lungsim khempeuh Nang bek kong it hi",
-      "segs": [
-       {
-        "ch": "G#m",
-        "tx": "Ka "
-       },
-       {
-        "ch": "E",
-        "tx": "lungsim khempeuh "
-       },
-       {
-        "ch": "B",
-        "tx": "Nang bek "
-       },
-       {
-        "ch": "F#",
-        "tx": "kong it hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "F# F# G#m E",
-      "l": ""
-     },
-     {
-      "c": "B B",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "B E",
-      "l": ""
-     },
-     {
-      "c": "B E",
-      "l": ""
-     }
-    ]
-   }
-  ],
-  "chordKey": "B"
+  ]
  },
  {
   "id": 38,
@@ -14212,9 +973,6 @@ var EXTRA = [
   "artist": "Khaipi",
   "sec": "all",
   "phuak": "Khaipi",
-  "key": "B (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "ATfcPXgana0",
   "url": "https://zomiworshipcollective.com/lyrics/a-hoih-pen-zeisu/",
   "lyrics": [
@@ -14230,265 +988,7 @@ var EXTRA = [
     "Chorus",
     "Na khempeuh hih thei hi\nNa khempeuh sem thei hi\nNa khempeuhte, piang sak in Na uk hi\nNang kong pahtawi den ding\nTopa Na hoih den hi\nNisim naisim, hong phat in kong bia ding\nA hoih pen Zeisu"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "C Am Dm G",
-      "l": ""
-     },
-     {
-      "c": "C Am Dm G",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "C G",
-      "l": "A piang thei lo nate, a piang theih loh lai tak in",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A piang thei lo nate, "
-       },
-       {
-        "ch": "G",
-        "tx": "a piang theih loh lai tak in"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "A piang sak thei Topa, nang kong bia hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A piang sak thei "
-       },
-       {
-        "ch": "C",
-        "tx": "Topa, nang kong bia hi"
-       }
-      ]
-     },
-     {
-      "c": "C G",
-      "l": "Ka sep theih loh nate, ka hih zawh loh nate",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ka sep theih loh nate, "
-       },
-       {
-        "ch": "G",
-        "tx": "ka hih zawh loh nate"
-       }
-      ]
-     },
-     {
-      "c": "F C",
-      "l": "A piang sak thei Topa, nang kong bia hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "A piang sak thei "
-       },
-       {
-        "ch": "C",
-        "tx": "Topa, nang kong bia hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "Dm",
-      "l": "A thanem mi khempeuh",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "A thanem mi khempeuh"
-       }
-      ]
-     },
-     {
-      "c": "Em",
-      "l": "A zawngkhal mi khempeuh",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "A zawngkhal mi khempeuh"
-       }
-      ]
-     },
-     {
-      "c": "F D",
-      "l": "Hong phong hong dom to Pasian",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Hong phong hong "
-       },
-       {
-        "ch": "D",
-        "tx": "dom to Pasian"
-       }
-      ]
-     },
-     {
-      "c": "G",
-      "l": "Nang kong bia hi",
-      "segs": [
-       {
-        "ch": "G",
-        "tx": "Nang kong bia hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "C",
-      "l": "Na khempeuh hih thei hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Na khempeuh hih thei hi"
-       }
-      ]
-     },
-     {
-      "c": "Am",
-      "l": "Na khempeuh sem thei hi",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Na khempeuh sem thei hi"
-       }
-      ]
-     },
-     {
-      "c": "Dm C G",
-      "l": "Na khempeuhte, piang sak in Na uk hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Na "
-       },
-       {
-        "ch": "C",
-        "tx": "khempeuhte, piang sak "
-       },
-       {
-        "ch": "G",
-        "tx": "in Na uk hi"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Nang kong pahtawi den ding",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nang kong pahtawi den ding"
-       }
-      ]
-     },
-     {
-      "c": "Am",
-      "l": "Topa Na hoih den hi",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Topa Na hoih den hi"
-       }
-      ]
-     },
-     {
-      "c": "Dm C G",
-      "l": "Nisim naisim, hong phat in kong bia ding",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Nisim "
-       },
-       {
-        "ch": "C",
-        "tx": "naisim, hong phat "
-       },
-       {
-        "ch": "G",
-        "tx": "in kong bia ding"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "A hoih pen Zeisu",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A hoih pen Zeisu"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "C Am Dm G",
-      "l": ""
-     },
-     {
-      "c": "C Am Dm G",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "C Am Dm G",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Outro",
-    "lines": [
-     {
-      "c": "C Am Dm G",
-      "l": ""
-     },
-     {
-      "c": "C",
-      "l": "A hoih pen Zeisu",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "A hoih pen Zeisu"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "C"
+  ]
  },
  {
   "id": 39,
@@ -14509,331 +1009,7 @@ var EXTRA = [
     "Verse 2",
     "Ka mailam hun, na khut sung om hi\nNang sung ah, lungmuang, in om ning\nHong nusia ngei lo, mawh in khial mah ta leng\nA tawntung, nong ompih den hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "C G Am Em",
-      "l": "Topa nong hehpihna, It baang lo, kei a ding",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Topa nong "
-       },
-       {
-        "ch": "G",
-        "tx": "hehpihna, "
-       },
-       {
-        "ch": "Am",
-        "tx": "It baang "
-       },
-       {
-        "ch": "Em",
-        "tx": "lo, kei a ding"
-       }
-      ]
-     },
-     {
-      "c": "F Dm G",
-      "l": "Kicing hi, bei hun neilo hi",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Kicing "
-       },
-       {
-        "ch": "Dm",
-        "tx": "hi, bei hun "
-       },
-       {
-        "ch": "G",
-        "tx": "neilo hi"
-       }
-      ]
-     },
-     {
-      "c": "C G Am Em",
-      "l": "Kikhelhun, nei ngeilo, zingsim thaksuak den hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Kikhelhun, "
-       },
-       {
-        "ch": "G",
-        "tx": "nei ngeilo, "
-       },
-       {
-        "ch": "Am",
-        "tx": "zingsim "
-       },
-       {
-        "ch": "Em",
-        "tx": "thaksuak den hi"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Nong hehpihna, tehpih ding a dang omlo",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nong "
-       },
-       {
-        "ch": "G",
-        "tx": "hehpihna, tehpih ding "
-       },
-       {
-        "ch": "C",
-        "tx": "a dang omlo"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Interlude",
-    "lines": [
-     {
-      "c": "C G Am G",
-      "l": ""
-     },
-     {
-      "c": "F G C",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "C G F C",
-      "l": "Hatsat hun ciang, nong ompih den hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Hatsat "
-       },
-       {
-        "ch": "G",
-        "tx": "hun ciang, "
-       },
-       {
-        "ch": "F",
-        "tx": "nong "
-       },
-       {
-        "ch": "C",
-        "tx": "ompih den hi"
-       }
-      ]
-     },
-     {
-      "c": "Dm G C G",
-      "l": "Hong huh in, lam nong, lak den hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Hong huh "
-       },
-       {
-        "ch": "G",
-        "tx": "in, lam "
-       },
-       {
-        "ch": "C",
-        "tx": "nong, lak "
-       },
-       {
-        "ch": "G",
-        "tx": "den hi"
-       }
-      ]
-     },
-     {
-      "c": "C G F C",
-      "l": "Ka dah hun ciang, nong hehnem den hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ka dah "
-       },
-       {
-        "ch": "G",
-        "tx": "hun ciang, "
-       },
-       {
-        "ch": "F",
-        "tx": "nong "
-       },
-       {
-        "ch": "C",
-        "tx": "hehnem den hi"
-       }
-      ]
-     },
-     {
-      "c": "Dm G C",
-      "l": "Kei a ding, ka lawm hoih pen nang na hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Kei a ding, "
-       },
-       {
-        "ch": "G",
-        "tx": "ka lawm hoih "
-       },
-       {
-        "ch": "C",
-        "tx": "pen nang na hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Verse 2",
-    "lines": [
-     {
-      "c": "C G F C",
-      "l": "Ka mailam hun, na khut sung om hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Ka "
-       },
-       {
-        "ch": "G",
-        "tx": "mailam hun, "
-       },
-       {
-        "ch": "F",
-        "tx": "na khut "
-       },
-       {
-        "ch": "C",
-        "tx": "sung om hi"
-       }
-      ]
-     },
-     {
-      "c": "Dm G C G",
-      "l": "Nang sung ah, lungmuang, in om ning",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Nang sung "
-       },
-       {
-        "ch": "G",
-        "tx": "ah, "
-       },
-       {
-        "ch": "C",
-        "tx": "lungmuang, in "
-       },
-       {
-        "ch": "G",
-        "tx": "om ning"
-       }
-      ]
-     },
-     {
-      "c": "C G F C",
-      "l": "Hong nusia ngei lo, mawh in khial mah ta leng",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Hong "
-       },
-       {
-        "ch": "G",
-        "tx": "nusia ngei lo, "
-       },
-       {
-        "ch": "F",
-        "tx": "mawh in khial "
-       },
-       {
-        "ch": "C",
-        "tx": "mah ta leng"
-       }
-      ]
-     },
-     {
-      "c": "Dm G C",
-      "l": "A tawntung, nong ompih den hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "A "
-       },
-       {
-        "ch": "G",
-        "tx": "tawntung, nong "
-       },
-       {
-        "ch": "C",
-        "tx": "ompih den hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "C G Am Em",
-      "l": "Kikhelhun, nei ngeilo, zingsim thaksuak den hi",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Kikhelhun, "
-       },
-       {
-        "ch": "G",
-        "tx": "nei ngeilo, "
-       },
-       {
-        "ch": "Am",
-        "tx": "zingsim "
-       },
-       {
-        "ch": "Em",
-        "tx": "thaksuak den hi"
-       }
-      ]
-     },
-     {
-      "c": "F G C",
-      "l": "Nong hehpihna, tehpih ding a dang omlo",
-      "segs": [
-       {
-        "ch": "F",
-        "tx": "Nong "
-       },
-       {
-        "ch": "G",
-        "tx": "hehpihna, tehpih ding "
-       },
-       {
-        "ch": "C",
-        "tx": "a dang omlo"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "C"
+  ]
  },
  {
   "id": 40,
@@ -14841,9 +1017,6 @@ var EXTRA = [
   "artist": "San Nuam",
   "sec": "all",
   "phuak": "Thein Khai",
-  "key": "A (Numei)",
-  "bpm": 134,
-  "tsig": "6/8",
   "yt": "BtKSVBg4qWo",
   "url": "https://zomiworshipcollective.com/lyrics/a-lian-pen-itna/",
   "lyrics": [
@@ -14859,449 +1032,7 @@ var EXTRA = [
     "Chorus",
     "Phat phat ning ka hu tawp dong in\nNong itna thute sut sut ning\nIt bang lo kei lel Nong it a\nNa sisan tawh Nong tan\nNong gupna thute gen khia ning\nZeisu ka neih man nuam lua ing\nTul ngeilo Nong hehpihna\nA lianpen itna tawh kei nong it hi"
    ]
-  ],
-  "chords": [
-   {
-    "sec": "Intro",
-    "lines": [
-     {
-      "c": "C Em A Dm",
-      "l": ""
-     },
-     {
-      "c": "F Fm C G",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Instrumental",
-    "lines": [
-     {
-      "c": "C Em A Dm",
-      "l": ""
-     },
-     {
-      "c": "F Fm C",
-      "l": ""
-     },
-     {
-      "c": "Am E G Dm Dm F",
-      "l": ""
-     },
-     {
-      "c": "G",
-      "l": ""
-     }
-    ]
-   },
-   {
-    "sec": "Verse 1",
-    "lines": [
-     {
-      "c": "C Em Am",
-      "l": "La in sa ning Topa nong itna",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "La in sa "
-       },
-       {
-        "ch": "Em",
-        "tx": "ning Topa "
-       },
-       {
-        "ch": "Am",
-        "tx": "nong itna"
-       }
-      ]
-     },
-     {
-      "c": "Dm F A# G",
-      "l": "Naubang nong kem aa, nong nusia ngei kei hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Naubang nong "
-       },
-       {
-        "ch": "F",
-        "tx": "kem aa, "
-       },
-       {
-        "ch": "A#",
-        "tx": "nong nusia "
-       },
-       {
-        "ch": "G",
-        "tx": "ngei kei hi"
-       }
-      ]
-     },
-     {
-      "c": "C Em Am",
-      "l": "Abeisa ka hun leh mailam zong",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Abeisa "
-       },
-       {
-        "ch": "Em",
-        "tx": "ka hun leh "
-       },
-       {
-        "ch": "Am",
-        "tx": "mailam zong"
-       }
-      ]
-     },
-     {
-      "c": "Dm F A# G",
-      "l": "Topa nang khut sung, a vekpi in om hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Topa "
-       },
-       {
-        "ch": "F",
-        "tx": "nang khut sung, "
-       },
-       {
-        "ch": "A#",
-        "tx": "a vekpi "
-       },
-       {
-        "ch": "G",
-        "tx": "in om hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Pre-Chorus",
-    "lines": [
-     {
-      "c": "Fmaj7 Em",
-      "l": "Leimi mawhna hang, gimthuakin singkhuam tungah",
-      "segs": [
-       {
-        "ch": "Fmaj7",
-        "tx": "Leimi mawhna hang, "
-       },
-       {
-        "ch": "Em",
-        "tx": "gimthuakin singkhuam tungah"
-       }
-      ]
-     },
-     {
-      "c": "Dm G C",
-      "l": "Na nunna pia in kei nong tan zo",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Na nunna "
-       },
-       {
-        "ch": "G",
-        "tx": "pia in kei "
-       },
-       {
-        "ch": "C",
-        "tx": "nong tan zo"
-       }
-      ]
-     },
-     {
-      "c": "Fmaj7 Em A",
-      "l": "Lungkham haksatna, lungdamna tawh nong hei sak",
-      "segs": [
-       {
-        "ch": "Fmaj7",
-        "tx": "Lungkham "
-       },
-       {
-        "ch": "Em",
-        "tx": "haksatna, lungdamna "
-       },
-       {
-        "ch": "A",
-        "tx": "tawh nong hei sak"
-       }
-      ]
-     },
-     {
-      "c": "Dm D7 G",
-      "l": "Ka nunna sun nibang Nong tan hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Ka nunna "
-       },
-       {
-        "ch": "D7",
-        "tx": "sun nibang "
-       },
-       {
-        "ch": "G",
-        "tx": "Nong tan hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus",
-    "lines": [
-     {
-      "c": "C",
-      "l": "Phat phat ning ka hu tawp dong in",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Phat phat ning ka hu tawp dong in"
-       }
-      ]
-     },
-     {
-      "c": "Am",
-      "l": "Nong itna thute sut sut ning",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Nong itna thute sut sut ning"
-       }
-      ]
-     },
-     {
-      "c": "Dm F",
-      "l": "It bang lo kei lel nong it a",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "It bang lo kei "
-       },
-       {
-        "ch": "F",
-        "tx": "lel nong it a"
-       }
-      ]
-     },
-     {
-      "c": "A# G",
-      "l": "Na sisan tawh nong tan",
-      "segs": [
-       {
-        "ch": "A#",
-        "tx": "Na sisan "
-       },
-       {
-        "ch": "G",
-        "tx": "tawh nong tan"
-       }
-      ]
-     },
-     {
-      "c": "C",
-      "l": "Nong gupna thute gen khia ning",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Nong gupna thute gen khia ning"
-       }
-      ]
-     },
-     {
-      "c": "Am",
-      "l": "Zeisu ka neih man nuam lua ing",
-      "segs": [
-       {
-        "ch": "Am",
-        "tx": "Zeisu ka neih man nuam lua ing"
-       }
-      ]
-     },
-     {
-      "c": "Dm F",
-      "l": "Tul ngeilo nong hehpihna",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "Tul ngeilo "
-       },
-       {
-        "ch": "F",
-        "tx": "nong hehpihna"
-       }
-      ]
-     },
-     {
-      "c": "Dm G C",
-      "l": "A lianpen itna tawh kei nong it hi",
-      "segs": [
-       {
-        "ch": "Dm",
-        "tx": "A lianpen "
-       },
-       {
-        "ch": "G",
-        "tx": "itna tawh "
-       },
-       {
-        "ch": "C",
-        "tx": "kei nong it hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Chorus (Key Change to D)",
-    "lines": [
-     {
-      "c": "D",
-      "l": "Phat phat ning ka hu tawp dong in",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Phat phat ning ka hu tawp dong in"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Nong itna thute sut sut ning",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Nong itna thute sut sut ning"
-       }
-      ]
-     },
-     {
-      "c": "Em G",
-      "l": "It bang lo kei lel nong it a",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "It bang lo kei "
-       },
-       {
-        "ch": "G",
-        "tx": "lel nong it a"
-       }
-      ]
-     },
-     {
-      "c": "C A",
-      "l": "Na sisan tawh nong tan",
-      "segs": [
-       {
-        "ch": "C",
-        "tx": "Na sisan "
-       },
-       {
-        "ch": "A",
-        "tx": "tawh nong tan"
-       }
-      ]
-     },
-     {
-      "c": "D",
-      "l": "Nong gupna thute gen khia ning",
-      "segs": [
-       {
-        "ch": "D",
-        "tx": "Nong gupna thute gen khia ning"
-       }
-      ]
-     },
-     {
-      "c": "Bm",
-      "l": "Zeisu ka neih man nuam lua ing",
-      "segs": [
-       {
-        "ch": "Bm",
-        "tx": "Zeisu ka neih man nuam lua ing"
-       }
-      ]
-     },
-     {
-      "c": "Em G",
-      "l": "Tul ngeilo nong hehpihna",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Tul ngeilo "
-       },
-       {
-        "ch": "G",
-        "tx": "nong hehpihna"
-       }
-      ]
-     },
-     {
-      "c": "Em A D",
-      "l": "A lianpen itna tawh kei nong it hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "A lianpen "
-       },
-       {
-        "ch": "A",
-        "tx": "itna tawh "
-       },
-       {
-        "ch": "D",
-        "tx": "kei nong it hi"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "sec": "Tag",
-    "lines": [
-     {
-      "c": "Em G",
-      "l": "Tul ngeilo nong hehpihna",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "Tul ngeilo "
-       },
-       {
-        "ch": "G",
-        "tx": "nong hehpihna"
-       }
-      ]
-     },
-     {
-      "c": "Em A D",
-      "l": "A lianpen itna tawh kei nong it hi",
-      "segs": [
-       {
-        "ch": "Em",
-        "tx": "A lianpen "
-       },
-       {
-        "ch": "A",
-        "tx": "itna tawh "
-       },
-       {
-        "ch": "D",
-        "tx": "kei nong it hi"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "chordKey": "C"
+  ]
  },
  {
   "id": 41,
@@ -15309,9 +1040,6 @@ var EXTRA = [
   "artist": "Lianding Guite",
   "sec": "all",
   "phuak": "Lianding Guite",
-  "key": "E (Pasal)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "9pB3y7Rr5ck",
   "url": "https://zomiworshipcollective.com/lyrics/a-melsia-kalvari-kross/",
   "lyrics": [
@@ -15339,9 +1067,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Kim Pau",
-  "key": "E (Pasal)",
-  "bpm": 150,
-  "tsig": "4/4",
   "yt": "si9bCuipWXg",
   "url": "https://zomiworshipcollective.com/lyrics/a-nisim-in/",
   "lyrics": [
@@ -15371,6 +1096,10 @@ var EXTRA = [
   "phuak": "Phillip Piang",
   "url": "https://zomiworshipcollective.com/lyrics/a-nungta-pasian/",
   "lyrics": [
+   [
+    "Verse 1",
+    "Leipian mapek in a om Pa\nNa khempeuh te pianna bulpi\nNa muhloh na mun om kei\nNa omloh na mun om kei\nNisim in ka tuah thu khempeuh\nNa theihloh kal a piang om kei\nA piang na khempeuh sung pan\nNa vangliatna kei nong mu sak"
+   ],
    [
     "Chorus",
     "Meiphual pi sung pan in\nTopa nong dawn tuah hi\nHumpite kamsung pan, nong hon khia hi\nKa mai a suangpi pan\nKa dawn ding tui nong pia\nKa galte om na mai, an nong lui hi\nA nungta Pasian"
@@ -15409,9 +1138,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Johnson Oatman Jr",
-  "key": "A (Pasal)",
-  "bpm": 87,
-  "tsig": "3/4",
   "yt": "7qqT0jbz-x0",
   "url": "https://zomiworshipcollective.com/lyrics/a-sanna-lam-ka-kah-to-hi/",
   "lyrics": [
@@ -15443,9 +1169,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "G (Pasal)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "QSyuLhmxvDM",
   "url": "https://zomiworshipcollective.com/lyrics/a-vanglian-zeisu-sisan/",
   "lyrics": [
@@ -15473,9 +1196,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Phillip Piang, Thawng Kim, Vai",
-  "key": "A (Pasal)",
-  "bpm": 136,
-  "tsig": "4/4",
   "yt": "BsAUr7HH0nc",
   "url": "https://zomiworshipcollective.com/lyrics/a-zah-7-thupha/",
   "lyrics": [
@@ -15507,9 +1227,6 @@ var EXTRA = [
   "artist": "Vungthiankim",
   "sec": "all",
   "phuak": "David Kham",
-  "key": "D (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "1JHsPmI2qcA",
   "url": "https://zomiworshipcollective.com/lyrics/agape-itna/",
   "lyrics": [
@@ -15541,9 +1258,6 @@ var EXTRA = [
   "artist": "Tracy Ngaihching",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "E (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "Z7mftF7egXo",
   "url": "https://zomiworshipcollective.com/lyrics/amah-muan-ding/",
   "lyrics": [
@@ -15575,9 +1289,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Sanboih",
-  "key": "F (Numei)",
-  "bpm": 197,
-  "tsig": "6/8",
   "yt": "c9QYsJEjV_Y",
   "url": "https://zomiworshipcollective.com/lyrics/amah-muanhuai/",
   "lyrics": [
@@ -15605,9 +1316,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Lymn G. Cuyler",
-  "key": "C",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "lZMupj2OVx4",
   "url": "https://zomiworshipcollective.com/lyrics/amahn-ka-mawhna-teng-lakhia-zo/",
   "lyrics": [
@@ -15635,9 +1343,6 @@ var EXTRA = [
   "artist": "Khai Lian",
   "sec": "all",
   "phuak": "Khai Lian",
-  "key": "F (Pasal)",
-  "bpm": 86,
-  "tsig": "4/4",
   "yt": "Sx_f_k0NYUs",
   "url": "https://zomiworshipcollective.com/lyrics/aman-kei-hong-kem/",
   "lyrics": [
@@ -15665,9 +1370,6 @@ var EXTRA = [
   "artist": "Siannuam",
   "sec": "all",
   "phuak": "Suum Mung",
-  "key": "E (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "qmBL4_o8kuI",
   "url": "https://zomiworshipcollective.com/lyrics/aman-nei-singlamteh/",
   "lyrics": [
@@ -15695,9 +1397,6 @@ var EXTRA = [
   "artist": "MB Princess",
   "sec": "all",
   "phuak": "Lian Lam Tuang",
-  "key": "A (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "9G-ewUL8PO8",
   "url": "https://zomiworshipcollective.com/lyrics/atawntung-itna/",
   "lyrics": [
@@ -15725,9 +1424,6 @@ var EXTRA = [
   "artist": "Ningmuanching",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "E (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "1ZG9saMn280",
   "url": "https://zomiworshipcollective.com/lyrics/aw-a-lamdang-e/",
   "lyrics": [
@@ -15763,9 +1459,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "D (Numei)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "Ga2Nvf_Qsb4",
   "url": "https://zomiworshipcollective.com/lyrics/aw-lamdang-itna-lian/",
   "lyrics": [
@@ -15809,6 +1502,10 @@ var EXTRA = [
    [
     "Verse 2",
     "Mawhna sung ah, ka puk hun ciang zong\nNa hong cing a, hong taisan ngei lo\nNa itna kam khum in, hong zuan in hong ci\nKei sung ah, nong hehpihna ki cing"
+   ],
+   [
+    "Outro",
+    "Ka damna"
    ]
   ]
  },
@@ -15818,9 +1515,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "George Beverly Shea",
-  "key": "A (Pasal)",
-  "bpm": 74,
-  "tsig": "3/4",
   "yt": "b4SLfgfop_Y",
   "url": "https://zomiworshipcollective.com/lyrics/aw-hihmah-lamdang-pen-sang/",
   "lyrics": [
@@ -15844,9 +1538,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "E (Pasal)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "JX48Q4usVMc",
   "url": "https://zomiworshipcollective.com/lyrics/aw-khum/",
   "lyrics": [
@@ -15870,15 +1561,16 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "F (Pasal)",
-  "bpm": 55,
-  "tsig": "4/4",
   "yt": "uvgiFyll7EI",
   "url": "https://zomiworshipcollective.com/lyrics/aw-nem/",
   "lyrics": [
    [
     "Verse 1",
     "Hun leh nite, pian ki dang in\nLeitung nate kisia in\nVan leh lei a mangthang zong\nBei hun neilo, mong neilo in a kip tawntung\nSihna pan hong suakta sak\nTopa aw Nang kei nong itna hi"
+   ],
+   [
+    "Verse 2",
+    "Ka sak ding la, ka awi ding la\nLeitung thu leh la tampi\nSak ding ka nei zong\nSak cim thei lo, awi cim thei lo, sut cim thei lo\nKa nun sung ka sak ding la\nTopa aw ken Nang kong itna hi"
    ],
    [
     "Chorus",
@@ -15896,9 +1588,6 @@ var EXTRA = [
   "artist": "CBA India",
   "sec": "all",
   "phuak": "Placide Cappeau, John Sullivan Dwight, Hannah McClure, Paul McClure",
-  "key": "Ab (Numei)",
-  "bpm": 148,
-  "tsig": "6/8",
   "yt": "pbcluISYw2s",
   "url": "https://zomiworshipcollective.com/lyrics/aw-zan-siangtho-o-holy-night/",
   "lyrics": [
@@ -15938,9 +1627,6 @@ var EXTRA = [
   "artist": "Hillsong",
   "sec": "all",
   "phuak": "Placide Cappeau, John Sullivan Dwight, Dylan Thomas, Michael G. Chislett",
-  "key": "G (Numei)",
-  "bpm": 168,
-  "tsig": "6/8",
   "yt": "P8LuKI7cSkU",
   "url": "https://zomiworshipcollective.com/lyrics/aw-zan-siangtho-hillsong/",
   "lyrics": [
@@ -15976,9 +1662,6 @@ var EXTRA = [
   "artist": "Cing Tom",
   "sec": "all",
   "phuak": "C. Saikhuma",
-  "key": "F (Numei)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "Xb0Dti49MNA",
   "url": "https://zomiworshipcollective.com/lyrics/aw-zeisu-amen-hong-paita-in/",
   "lyrics": [
@@ -16010,9 +1693,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Robert Lowry",
-  "key": "E (Numei)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "DR2QgnHwkLU",
   "url": "https://zomiworshipcollective.com/lyrics/bang-dang-hilo-zeisu-si-hi/",
   "lyrics": [
@@ -16048,9 +1728,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Thang Tawng",
-  "key": "G (Pasal)",
-  "bpm": 100,
-  "tsig": "4/4",
   "yt": "Vd3R_x4yFPg",
   "url": "https://zomiworshipcollective.com/lyrics/bangmah-kisam-nawnlo/",
   "lyrics": [
@@ -16070,9 +1747,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "D (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "C7TD3nuRteE",
   "url": "https://zomiworshipcollective.com/lyrics/bia-veve-ning/",
   "lyrics": [
@@ -16096,9 +1770,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Fanny J. Crosby",
-  "key": "D (Pasal)",
-  "bpm": 130,
-  "tsig": "6/8",
   "yt": "7SSJicZO6_g",
   "url": "https://zomiworshipcollective.com/lyrics/ciamna-kip-thupha/",
   "lyrics": [
@@ -16126,9 +1797,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Sanboih",
-  "key": "D (Numei)",
-  "bpm": 62.5,
-  "tsig": "4/4",
   "yt": "UzaYiDSsQxY",
   "url": "https://zomiworshipcollective.com/lyrics/dakto-in/",
   "lyrics": [
@@ -16156,9 +1824,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "Db (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "jaeXfVqFjsI",
   "url": "https://zomiworshipcollective.com/lyrics/damna-mangpa/",
   "lyrics": [
@@ -16190,6 +1855,10 @@ var EXTRA = [
    [
     "Verse 2",
     "Sambang zalna peuh, van laukha'n hongkem\nLungkham huihkhi leh, tuihualte hong daisak hi\nTu ciang ciang gualzawhna hongpia\nGualzawhna mualsuang bang phut ing"
+   ],
+   [
+    "Chorus",
+    "Topa na min kong pahtawi hi\nNang bang adang Pasian omlo\nNa hoihnate sinlung ka gelciang\nLungdam luankhite'n Nang hong phatzel"
    ]
   ]
  },
@@ -16199,9 +1868,6 @@ var EXTRA = [
   "artist": "Esther (Sian Ki Cing)",
   "sec": "all",
   "phuak": "Mung Pi (GZI)",
-  "key": "G (Numei)",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "xk9X91QHCcU",
   "url": "https://zomiworshipcollective.com/lyrics/emmanuel-pasian/",
   "lyrics": [
@@ -16229,9 +1895,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "B (Pasal)",
-  "bpm": 114,
-  "tsig": "4/4",
   "yt": "9vmOUDnEo5Q",
   "url": "https://zomiworshipcollective.com/lyrics/galhang-zeisu-studio-version/",
   "lyrics": [
@@ -16263,6 +1926,10 @@ var EXTRA = [
    [
     "Verse 1",
     "Angtang zen si'ng maw Topa\nNuam zen mah si'ng maw Topa\nKa ta aw ci in nong sam\nGamhluah ding in kei nong teel\nItna anglum nong ngah sak\nItna maipha nong mu sak\nKa hihna bang in nong sang\nGupna bukim kei nong pia"
+   ],
+   [
+    "Chorus",
+    "Ka mawhna khempeuh mai ta\nKa natna khempeuh dam ta\nPasian ta takpi hi ta'ng\nPasian gamhluah ka hi ta\nKa mawhna khempeuh mai ta\nKa natna khempeuh dam ta\nPasian ta takpi hi ta'ng\nPasian gamhluah ka hi ta\nHallelujah"
    ]
   ]
  },
@@ -16275,6 +1942,10 @@ var EXTRA = [
   "url": "https://zomiworshipcollective.com/lyrics/gamsaten-luitui-luang/",
   "lyrics": [
    [
+    "Verse 1",
+    "Gamsate'n luitui luang A lunggulh bang\nTopa nang kong lunggulh hi\nNang mah bek ka lungsim\nDeihna leh biak ding in, kong lunggulh hi"
+   ],
+   [
     "Chorus",
     "Nangmah bek ka hatna ka lum\nNang kiang bek ah, ka hong ki pia hi\nNang mah bek ka lungsim\nDeihna leh biak ding in, kong lunggulh hi"
    ]
@@ -16286,9 +1957,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E",
-  "bpm": 76,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/gualzawhna-sang-pen/",
   "lyrics": [
    [
@@ -16315,9 +1983,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 138,
-  "tsig": "4/4",
   "yt": "1wZnwGZG8T0",
   "url": "https://zomiworshipcollective.com/lyrics/gualzo-pasian/",
   "lyrics": [
@@ -16344,6 +2009,7 @@ var EXTRA = [
   "title": "Gualzo Zeisu",
   "artist": "Newsong Worship",
   "sec": "all",
+  "phuak": "Abraham Thang",
   "url": "https://zomiworshipcollective.com/lyrics/gualzo-zeisu/",
   "lyrics": [
    [
@@ -16366,9 +2032,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Edwin O. Excell",
-  "key": "G (Pasal)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "JZWH8cPFOrs",
   "url": "https://zomiworshipcollective.com/lyrics/gupkhiat-ka-hih-nung-sang/",
   "lyrics": [
@@ -16400,9 +2063,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E (Numei)",
-  "bpm": 86,
-  "tsig": "4/4",
   "yt": "tZpRB9MJchs",
   "url": "https://zomiworshipcollective.com/lyrics/gupna-bukim/",
   "lyrics": [
@@ -16430,9 +2090,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "C (Pasal)",
-  "bpm": 67,
-  "tsig": "4/4",
   "yt": "liQYm-HPaa4",
   "url": "https://zomiworshipcollective.com/lyrics/hallelujah-pasian-tuuno/",
   "lyrics": [
@@ -16460,9 +2117,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Sanboih",
-  "key": "F# (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "WKvmea7rdrw",
   "url": "https://zomiworshipcollective.com/lyrics/hanciam-lai/",
   "lyrics": [
@@ -16490,9 +2144,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "E (Pasal)",
-  "bpm": 160,
-  "tsig": "6/8",
   "yt": "QqN3qSHrZlg",
   "url": "https://zomiworshipcollective.com/lyrics/hehpihna/",
   "lyrics": [
@@ -16524,9 +2175,6 @@ var EXTRA = [
   "artist": "Siamno",
   "sec": "all",
   "phuak": "Jerry Kap",
-  "key": "C (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "ewUuJggNm0I",
   "url": "https://zomiworshipcollective.com/lyrics/hehpihna-bek/",
   "lyrics": [
@@ -16558,9 +2206,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "E (Numei)",
-  "bpm": 166,
-  "tsig": "6/8",
   "yt": "A6xtQQ8yurA",
   "url": "https://zomiworshipcollective.com/lyrics/hehpihna-simloh/",
   "lyrics": [
@@ -16587,6 +2232,7 @@ var EXTRA = [
   "title": "Hehpihna Tawh Ki Dimlet",
   "artist": "Thang Tawng",
   "sec": "all",
+  "phuak": "Thang Tawng",
   "url": "https://zomiworshipcollective.com/lyrics/hehpihna-tawh-ki-dimlet/",
   "lyrics": [
    [
@@ -16609,9 +2255,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "E (Pasal)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "-2yUbheAIhU",
   "url": "https://zomiworshipcollective.com/lyrics/hehpihna-tokhom/",
   "lyrics": [
@@ -16639,9 +2282,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Tim Hughes",
-  "key": "C# (Pasal)",
-  "bpm": 67,
-  "tsig": "4/4",
   "yt": "Ra8pqEuUmy4",
   "url": "https://zomiworshipcollective.com/lyrics/hiah-om-ing-hong-bia-ding/",
   "lyrics": [
@@ -16668,11 +2308,16 @@ var EXTRA = [
   "title": "Hih Ciang Dong Topa",
   "artist": "Stephen Mang",
   "sec": "all",
+  "phuak": "TS Khai",
   "url": "https://zomiworshipcollective.com/lyrics/hih-ciang-dong-topa/",
   "lyrics": [
    [
     "Verse 1",
     "Tangtel bang lel kei nuntakna\nHoihna zangkhat bek zong neilo\nKa hihna hong thuk zen le teh\nKa thuak ding dan gel ngam keng e\nNong phawk khak zen zen ding in\nMihing in bang hilel ka hiam\nHizah nong lainat zen zen\nTopa aw kei kua ka hiam"
+   ],
+   [
+    "Verse 2",
+    "Nong hehpihna thupha sim loh\nKa maingat ding dang nei keng e\nKa sung ka pua hong tel lua teh\nNa mai mu ding dakto ngam keng\nKilawm lo pi nong tel a\nHih ciang dong nong tunpihna\nNong hehpihna thupha hi\nPhat lo in om thei keng e"
    ],
    [
     "Chorus",
@@ -16686,9 +2331,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Noah Dalpi",
-  "key": "G (Pasal)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "9UL3lOon-r8",
   "url": "https://zomiworshipcollective.com/lyrics/hih-mun-ah/",
   "lyrics": [
@@ -16720,9 +2362,6 @@ var EXTRA = [
   "artist": "Lalparzo Sanate",
   "sec": "all",
   "phuak": "T Pumkhothang",
-  "key": "E (Numei)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "eyep5lQGdUU",
   "url": "https://zomiworshipcollective.com/lyrics/hon-domsang/",
   "lyrics": [
@@ -16750,9 +2389,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "E (Pasal)",
-  "bpm": 112,
-  "tsig": "4/4",
   "yt": "4gD7zbOisdQ",
   "url": "https://zomiworshipcollective.com/lyrics/hon-pa-zeisu/",
   "lyrics": [
@@ -16780,9 +2416,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "G (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "hSeG5jCisQk",
   "url": "https://zomiworshipcollective.com/lyrics/hong-aam-pasian/",
   "lyrics": [
@@ -16810,9 +2443,6 @@ var EXTRA = [
   "artist": "Joy Nuam",
   "sec": "all",
   "phuak": "Emmanuel Gospel Team",
-  "key": "F (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "DNwH8bZDl9I",
   "url": "https://zomiworshipcollective.com/lyrics/hong-guan-in/",
   "lyrics": [
@@ -16836,9 +2466,6 @@ var EXTRA = [
   "artist": "CBA India",
   "sec": "all",
   "phuak": "Elvina M. Hall",
-  "key": "A (Numei)",
-  "bpm": 72,
-  "tsig": "3/4",
   "yt": "MNW6aHpP5YI",
   "url": "https://zomiworshipcollective.com/lyrics/hong-honpa-in-hong-kun/",
   "lyrics": [
@@ -16869,11 +2496,16 @@ var EXTRA = [
   "title": "Hong Hopih Aw",
   "artist": "TL Mungbawi",
   "sec": "all",
+  "phuak": "TL Mungbawi",
   "url": "https://zomiworshipcollective.com/lyrics/hong-hopih-aw/",
   "lyrics": [
    [
     "Verse 1",
     "Nisim hunsim in ka kalsuan nang\nNa aw mah za nuam ing\nSep ding seploh ding ka theih tel nang\nNa aw mah za nuam ing"
+   ],
+   [
+    "Verse 2",
+    "Zan caing zaalmang in, Nong hopih ciang\nKa lungnuam ka khamuang\nCih nang theilo in ka lungman ciang\nNa aw za kik kik nuam ing"
    ],
    [
     "Chorus",
@@ -16887,9 +2519,6 @@ var EXTRA = [
   "artist": "Khai Lian",
   "sec": "all",
   "phuak": "Khai Lian",
-  "key": "A (Numei)",
-  "bpm": 77,
-  "tsig": "4/4",
   "yt": "U_MebJtwKpE",
   "url": "https://zomiworshipcollective.com/lyrics/hong-hopih-in/",
   "lyrics": [
@@ -16917,9 +2546,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Sian",
-  "key": "E (Numei)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "jqpzlCPCYFE",
   "url": "https://zomiworshipcollective.com/lyrics/hong-it-gumpa/",
   "lyrics": [
@@ -16951,9 +2577,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Do Kham",
-  "key": "E (Numei)",
-  "bpm": 82,
-  "tsig": "3/4",
   "yt": "dNKEBUArOCM",
   "url": "https://zomiworshipcollective.com/lyrics/hong-it-lo-hi-leh/",
   "lyrics": [
@@ -16976,6 +2599,7 @@ var EXTRA = [
   "title": "Hong It Lua Ing Zeisu",
   "artist": "Roslyn Kimbuang Zou",
   "sec": "all",
+  "phuak": "CK Kham",
   "url": "https://zomiworshipcollective.com/lyrics/hong-it-lua-ing-zeisu/",
   "lyrics": [
    [
@@ -16985,6 +2609,10 @@ var EXTRA = [
    [
     "Verse 2",
     "Ka thanem hunciang, tha thak nong guan den\nKa puk hun ciang kei nong phong to hi\nKa lamet bei hun ciang, lamet na thak nong pia\nKei ading in nang na hoih bel hi"
+   ],
+   [
+    "Chorus",
+    "Leivui pan in kei nong lamto hi\nNinphual pan in kei nong domto hi\nMunsang na ah na khut tawh kei nong kha hi\nA kang ngeilo ciktui nong dawn sak\nA tul ngeilo itna tawh nong it\nKa nuntakna'n nong itna hang bek hi\nHong it lua ing Zeisu"
    ]
   ]
  },
@@ -17015,9 +2643,6 @@ var EXTRA = [
   "artist": "Dim En",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "D (Numei)",
-  "bpm": 140,
-  "tsig": "6/8",
   "yt": "HDCHi6_DBuk",
   "url": "https://zomiworshipcollective.com/lyrics/hong-it-pen/",
   "lyrics": [
@@ -17041,9 +2666,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "E (Numei)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "_fwfCIvkBRs",
   "url": "https://zomiworshipcollective.com/lyrics/hong-khel-aw/",
   "lyrics": [
@@ -17080,9 +2702,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "F (Pasal)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "TkPhrVJuZ8Q",
   "url": "https://zomiworshipcollective.com/lyrics/hong-len-in/",
   "lyrics": [
@@ -17110,9 +2729,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Fanny J. Crosby",
-  "key": "G",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "aoTd3FxxuUY",
   "url": "https://zomiworshipcollective.com/lyrics/hong-nai-sak-in/",
   "lyrics": [
@@ -17144,9 +2760,6 @@ var EXTRA = [
   "artist": "Manngaihsuan",
   "sec": "all",
   "phuak": "V. Khammuangin (Muantea Varte)",
-  "key": "A (Numei)",
-  "bpm": 73,
-  "tsig": "4/4",
   "yt": "Lc9uLxnBXsE",
   "url": "https://zomiworshipcollective.com/lyrics/hong-ngai-ing/",
   "lyrics": [
@@ -17174,9 +2787,6 @@ var EXTRA = [
   "artist": "Roslyn Kimbuang Zou",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "D (Numei)",
-  "bpm": 142,
-  "tsig": "4/4",
   "yt": "s9o_DxOA9Os",
   "url": "https://zomiworshipcollective.com/lyrics/hong-pah-tawi-ung/",
   "lyrics": [
@@ -17204,9 +2814,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Fanny J. Crosby",
-  "key": "G (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "LGWS3yKExZw",
   "url": "https://zomiworshipcollective.com/lyrics/hong-pai-san-ken/",
   "lyrics": [
@@ -17259,9 +2866,6 @@ var EXTRA = [
   "artist": "Mung Tawng",
   "sec": "all",
   "phuak": "Mung Tawng",
-  "key": "F (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "2D052DVUYUo",
   "url": "https://zomiworshipcollective.com/lyrics/hong-phat-ung/",
   "lyrics": [
@@ -17310,9 +2914,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Thang Deih Cin",
-  "key": "C (Pasal)",
-  "bpm": 82,
-  "tsig": "4/4",
   "yt": "6--8FsDdWr4",
   "url": "https://zomiworshipcollective.com/lyrics/hong-satsuah-kik-in/",
   "lyrics": [
@@ -17353,9 +2954,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "David Khualpu",
-  "key": "C (Pasal)",
-  "bpm": 112,
-  "tsig": "4/4",
   "yt": "Tcw9e9ZEV2M",
   "url": "https://zomiworshipcollective.com/lyrics/hong-suak-naungek/",
   "lyrics": [
@@ -17383,9 +2981,6 @@ var EXTRA = [
   "artist": "Taapi",
   "sec": "all",
   "phuak": "Cinpi (Idol)",
-  "key": "F# (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "2T1ufKQQ-JU",
   "url": "https://zomiworshipcollective.com/lyrics/hong-sung-in/",
   "lyrics": [
@@ -17413,9 +3008,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Reuben Morgan",
-  "key": "E (Pasal)",
-  "bpm": 144,
-  "tsig": "4/4",
   "yt": "xyxUB2XNk2M",
   "url": "https://zomiworshipcollective.com/lyrics/hong-tanpa-hing-hi/",
   "lyrics": [
@@ -17443,9 +3035,6 @@ var EXTRA = [
   "artist": "Ngun No",
   "sec": "all",
   "phuak": "Muang Pi",
-  "key": "G (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "2QilRMk1onU",
   "url": "https://zomiworshipcollective.com/lyrics/hong-telsak-in-topa/",
   "lyrics": [
@@ -17486,9 +3075,6 @@ var EXTRA = [
   "artist": "Ruth Huaino Piang",
   "sec": "all",
   "phuak": "David Khualpu",
-  "key": "B (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "vUT-Q4zchfM",
   "url": "https://zomiworshipcollective.com/lyrics/hong-tonpih-in/",
   "lyrics": [
@@ -17524,9 +3110,6 @@ var EXTRA = [
   "artist": "Lian Sang",
   "sec": "all",
   "phuak": "Ona Muan",
-  "key": "D (Pasal)",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "1dBKu-l8ymk",
   "url": "https://zomiworshipcollective.com/lyrics/hong-zang-in-topa/",
   "lyrics": [
@@ -17550,9 +3133,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Vai",
-  "key": "C (Pasal)",
-  "bpm": 146,
-  "tsig": "4/4",
   "yt": "cEnQVXG9U9k",
   "url": "https://zomiworshipcollective.com/lyrics/hosanna-hoih-hoih-hoih/",
   "lyrics": [
@@ -17580,9 +3160,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "G (Pasal)",
-  "bpm": 130,
-  "tsig": "4/4",
   "yt": "BRHj_g2xF6w",
   "url": "https://zomiworshipcollective.com/lyrics/hu-ka-san-lai-teng/",
   "lyrics": [
@@ -17610,9 +3187,6 @@ var EXTRA = [
   "artist": "Ciangnu",
   "sec": "all",
   "phuak": "Stephen Mang",
-  "key": "C (Numei)",
-  "bpm": 110,
-  "tsig": "4/4",
   "yt": "lMsm8_X7Fkk",
   "url": "https://zomiworshipcollective.com/lyrics/hu-sang-thei-khempeuh-in-topa-phat-ta-hen/",
   "lyrics": [
@@ -17640,9 +3214,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Francis Bottome",
-  "key": "C (Pasal)",
-  "bpm": 86,
-  "tsig": "3/4",
   "yt": "WcJXn4Is6rg",
   "url": "https://zomiworshipcollective.com/lyrics/huhpa-hong-pai-khin-ta/",
   "lyrics": [
@@ -17699,9 +3270,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Vernon J. Charlesworth",
-  "key": "F (Pasal)",
-  "bpm": 90,
-  "tsig": "4/4",
   "yt": "3KA9TIjwb4M",
   "url": "https://zomiworshipcollective.com/lyrics/huihpi-nun-ciang-a-kidalna/",
   "lyrics": [
@@ -17733,9 +3301,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E",
-  "bpm": 74,
-  "tsig": "4/4",
   "yt": "K4dH7xyyqsw",
   "url": "https://zomiworshipcollective.com/lyrics/hun-hoih-hun-nuam/",
   "lyrics": [
@@ -17763,9 +3328,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "F (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "mvtsmL9b75w",
   "url": "https://zomiworshipcollective.com/lyrics/hun-nuam-pen/",
   "lyrics": [
@@ -17793,9 +3355,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Louisa M. R. Stead",
-  "key": "G",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "XrruL3hmCzE",
   "url": "https://zomiworshipcollective.com/lyrics/i-lungnuam-hi-zeisu-muang-leng/",
   "lyrics": [
@@ -17827,9 +3386,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Fanny J. Crosby",
-  "key": "G (Numei)",
-  "bpm": 80,
-  "tsig": "4/4",
   "yt": "jpcEBxShOXc",
   "url": "https://zomiworshipcollective.com/lyrics/i-ngak-laitak-hong-tuak-diam/",
   "lyrics": [
@@ -17882,9 +3438,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Sanboih, Dennis Thawnpi",
-  "key": "B (Numei)",
-  "bpm": 62.5,
-  "tsig": "4/4",
   "yt": "R_sg-e9V_Eo",
   "url": "https://zomiworshipcollective.com/lyrics/immanuel-sanboih/",
   "lyrics": [
@@ -17946,9 +3499,6 @@ var EXTRA = [
   "artist": "Hau Huai",
   "sec": "all",
   "phuak": "Dal Mang Thangum",
-  "key": "A (Numei)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "zVvFynl5fhY",
   "url": "https://zomiworshipcollective.com/lyrics/itna-mb-princess/",
   "lyrics": [
@@ -17980,9 +3530,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "LT Tuang",
-  "key": "E (Pasal)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "tiFpKDaxL4A",
   "url": "https://zomiworshipcollective.com/lyrics/itna-khual-pi/",
   "lyrics": [
@@ -18010,9 +3557,6 @@ var EXTRA = [
   "artist": "CinBawi",
   "sec": "all",
   "phuak": "CinBawi",
-  "key": "C (Numei)",
-  "bpm": 144,
-  "tsig": "6/8",
   "yt": "CoXeG4llqJA",
   "url": "https://zomiworshipcollective.com/lyrics/itna-cinbawi/",
   "lyrics": [
@@ -18040,9 +3584,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Piang Boih",
-  "key": "D# (Numei)",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "8JebKXzk-es",
   "url": "https://zomiworshipcollective.com/lyrics/itna-anglum/",
   "lyrics": [
@@ -18099,9 +3640,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "C (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "IZ5tFw-iP-Q",
   "url": "https://zomiworshipcollective.com/lyrics/itna-guntui/",
   "lyrics": [
@@ -18129,9 +3667,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Sian",
-  "key": "D (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "WTcwDGlNh2M",
   "url": "https://zomiworshipcollective.com/lyrics/itna-langaih/",
   "lyrics": [
@@ -18159,9 +3694,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "B (Pasal)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "ABlG3IGwxAA",
   "url": "https://zomiworshipcollective.com/lyrics/itna-pasian/",
   "lyrics": [
@@ -18193,9 +3725,6 @@ var EXTRA = [
   "artist": "Esther (Sian Ki Cing)",
   "sec": "all",
   "phuak": "Ciicing, Khual Lek",
-  "key": "F (Numei)",
-  "bpm": 61,
-  "tsig": "4/4",
   "yt": "T-l65fgVRQM",
   "url": "https://zomiworshipcollective.com/lyrics/itna-sisan-esther/",
   "lyrics": [
@@ -18223,9 +3752,6 @@ var EXTRA = [
   "artist": "Sian Lun",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "E (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "u2qlyiijwqM",
   "url": "https://zomiworshipcollective.com/lyrics/itnan-hong-zo/",
   "lyrics": [
@@ -18249,9 +3775,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "G",
-  "bpm": 154,
-  "tsig": "4/4",
   "yt": "bTGC1LhQfFA",
   "url": "https://zomiworshipcollective.com/lyrics/jehovah-pasian/",
   "lyrics": [
@@ -18279,9 +3802,6 @@ var EXTRA = [
   "artist": "Sian Lun",
   "sec": "all",
   "phuak": "Sian",
-  "key": "F (Numei)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "CIcbSHwzzvQ",
   "url": "https://zomiworshipcollective.com/lyrics/ka-bangkim-na-hi-2/",
   "lyrics": [
@@ -18301,9 +3821,6 @@ var EXTRA = [
   "artist": "LZ Niang",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "D (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "EM2mPmblLLQ",
   "url": "https://zomiworshipcollective.com/lyrics/ka-bangkim-zeisu/",
   "lyrics": [
@@ -18344,9 +3861,6 @@ var EXTRA = [
   "artist": "LZ Niang",
   "sec": "all",
   "phuak": "Thawng Kim",
-  "key": "E (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "dSQlzTETfgE",
   "url": "https://zomiworshipcollective.com/lyrics/ka-gumpa-leh-ka-topa/",
   "lyrics": [
@@ -18374,9 +3888,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Charles H. Gabriel",
-  "key": "A (Pasal)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "9VJdQJsKVWw",
   "url": "https://zomiworshipcollective.com/lyrics/ka-honpa-hong-itna/",
   "lyrics": [
@@ -18412,9 +3923,6 @@ var EXTRA = [
   "artist": "Lian Sang",
   "sec": "all",
   "phuak": "Stephen Mang",
-  "key": "C (Pasal)",
-  "bpm": 105,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/ka-kha-muang-hi/",
   "lyrics": [
    [
@@ -18441,9 +3949,6 @@ var EXTRA = [
   "artist": "David Kham",
   "sec": "all",
   "phuak": "David Kham",
-  "key": "A (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "XhoOjUPyJus",
   "url": "https://zomiworshipcollective.com/lyrics/ka-ki-sak-theih-na/",
   "lyrics": [
@@ -18501,9 +4006,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Sian",
-  "key": "D (Numei)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "IkNpil4P2vc",
   "url": "https://zomiworshipcollective.com/lyrics/ka-nop-sak-pen/",
   "lyrics": [
@@ -18531,9 +4033,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "iqcvELbeV-Q",
   "url": "https://zomiworshipcollective.com/lyrics/ka-nunna-hong-bawl-hoih-sak/",
   "lyrics": [
@@ -18578,9 +4077,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "C (Pasal)",
-  "bpm": 176,
-  "tsig": "6/8",
   "yt": "tYtLpVza1q4",
   "url": "https://zomiworshipcollective.com/lyrics/ka-pasian-femc-worship/",
   "lyrics": [
@@ -18650,9 +4146,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "D (Numei)",
-  "bpm": 94,
-  "tsig": "4/4",
   "yt": "qhs5FXTr-AQ",
   "url": "https://zomiworshipcollective.com/lyrics/ka-sungah-lungnop-suahtakna-om-hi/",
   "lyrics": [
@@ -18684,9 +4177,6 @@ var EXTRA = [
   "artist": "Siannuam",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "G (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "WPvI4oEQo7k",
   "url": "https://zomiworshipcollective.com/lyrics/ka-thei-hi-siannuam/",
   "lyrics": [
@@ -18752,9 +4242,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "A (Pasal)",
-  "bpm": 71.5,
-  "tsig": "4/4",
   "yt": "sL08_F77IOI",
   "url": "https://zomiworshipcollective.com/lyrics/ka-um-hi/",
   "lyrics": [
@@ -18782,9 +4269,6 @@ var EXTRA = [
   "artist": "CBA India",
   "sec": "all",
   "phuak": "Daniel Webster Whittle, James McGranahan",
-  "key": "D (Pasal)",
-  "bpm": 76,
-  "tsig": "4/4",
   "yt": "UQKyopqkCu8",
   "url": "https://zomiworshipcollective.com/lyrics/ka-uppa-ka-thei-pasian-hong-hehpihna-thupha/",
   "lyrics": [
@@ -18816,9 +4300,6 @@ var EXTRA = [
   "artist": "Taapi",
   "sec": "all",
   "phuak": "JK Kam",
-  "key": "D (Numei)",
-  "bpm": 53,
-  "tsig": "4/4",
   "yt": "dffL3Zfb4do",
   "url": "https://zomiworshipcollective.com/lyrics/ka-zaitha-2/",
   "lyrics": [
@@ -18842,9 +4323,6 @@ var EXTRA = [
   "artist": "Ciangnu",
   "sec": "all",
   "phuak": "Michael Hang Sawk",
-  "key": "F (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "uBmuBeAG1vI",
   "url": "https://zomiworshipcollective.com/lyrics/ka-zaitha-ka-dim-kik-ding/",
   "lyrics": [
@@ -18868,9 +4346,6 @@ var EXTRA = [
   "artist": "Ciangnu",
   "sec": "all",
   "phuak": "Jnc Mawia",
-  "key": "Eb (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "kWE4h8_Km7w",
   "url": "https://zomiworshipcollective.com/lyrics/kadam-nuam-hi/",
   "lyrics": [
@@ -18902,9 +4377,6 @@ var EXTRA = [
   "artist": "H Biakson",
   "sec": "all",
   "phuak": "Thawng Za Kim",
-  "key": "F (Pasal)",
-  "bpm": 84,
-  "tsig": "3/4",
   "yt": "0ntyPCACybg",
   "url": "https://zomiworshipcollective.com/lyrics/kalvari-cross-kei-a-hi/",
   "lyrics": [
@@ -18928,9 +4400,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Jane E. Hall",
-  "key": "A",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "zrh3vrDRQ3w",
   "url": "https://zomiworshipcollective.com/lyrics/kam-a-gen-zawh-hilo/",
   "lyrics": [
@@ -18962,9 +4431,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "C (Pasal)",
-  "bpm": 69,
-  "tsig": "4/4",
   "yt": "XJdn6UN0_ZU",
   "url": "https://zomiworshipcollective.com/lyrics/kam-gen-zawh-hi-kei/",
   "lyrics": [
@@ -18992,9 +4458,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "D (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "JA5pGy87-_A",
   "url": "https://zomiworshipcollective.com/lyrics/kei-in-kua/",
   "lyrics": [
@@ -19022,9 +4485,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "C (Pasal)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "LLJfk3AB2sQ",
   "url": "https://zomiworshipcollective.com/lyrics/kei-lel/",
   "lyrics": [
@@ -19052,9 +4512,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "TL Mungbawi",
-  "key": "E (Numei)",
-  "bpm": 54,
-  "tsig": "4/4",
   "yt": "W29K3j8yLfQ",
   "url": "https://zomiworshipcollective.com/lyrics/kei-lel-hong-it/",
   "lyrics": [
@@ -19082,9 +4539,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "E (Pasal)",
-  "bpm": 74,
-  "tsig": "4/4",
   "yt": "BmBMGR3BmP4",
   "url": "https://zomiworshipcollective.com/lyrics/kei-nang-aa/",
   "lyrics": [
@@ -19129,9 +4583,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Phillip P. Bliss",
-  "key": "G (Pasal)",
-  "bpm": 156,
-  "tsig": "6/8",
   "yt": "gnQtyx973XM",
   "url": "https://zomiworshipcollective.com/lyrics/kei-nangawn-hong-it-hi/",
   "lyrics": [
@@ -19176,9 +4627,6 @@ var EXTRA = [
   "artist": "Piak Lian",
   "sec": "all",
   "phuak": "Andy Harrison, Joth Hunt",
-  "key": "D (Pasal)",
-  "bpm": 126,
-  "tsig": "4/4",
   "yt": "_LxFNfmMYOU",
   "url": "https://zomiworshipcollective.com/lyrics/kei-tungah-hoih-hi/",
   "lyrics": [
@@ -19206,9 +4654,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Fanny Jane Crosby",
-  "key": "C (Numei)",
-  "bpm": 82,
-  "tsig": "3/4",
   "yt": "Sco7lyVmGE4",
   "url": "https://zomiworshipcollective.com/lyrics/keima-topa-zeisu-lamdang-honpa-hi/",
   "lyrics": [
@@ -19261,9 +4706,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "F (Pasal)",
-  "bpm": 93,
-  "tsig": "4/4",
   "yt": "g73wGgeQu9g",
   "url": "https://zomiworshipcollective.com/lyrics/kha-siangtho-ck-khai/",
   "lyrics": [
@@ -19337,9 +4779,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "David Kham",
-  "key": "E",
-  "bpm": 148,
-  "tsig": "4/4",
   "yt": "aA-dE0YgoFk",
   "url": "https://zomiworshipcollective.com/lyrics/kha-siangtho-hong-leeng/",
   "lyrics": [
@@ -19367,9 +4806,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "C (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "HuZT1hIoT0o",
   "url": "https://zomiworshipcollective.com/lyrics/kha-siangtho-hong-ngai-ing-sian/",
   "lyrics": [
@@ -19401,9 +4837,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "TL Mungbawi",
-  "key": "B (Pasal)",
-  "bpm": 145,
-  "tsig": "4/4",
   "yt": "hjVXOL5ZWB4",
   "url": "https://zomiworshipcollective.com/lyrics/kha-siangtho-tawh/",
   "lyrics": [
@@ -19448,9 +4881,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Robert Lowry",
-  "key": "A (Numei)",
-  "bpm": 114,
-  "tsig": "4/4",
   "yt": "oIgVwhtGj2E",
   "url": "https://zomiworshipcollective.com/lyrics/khazih-tho-zo/",
   "lyrics": [
@@ -19491,9 +4921,6 @@ var EXTRA = [
   "artist": "Suan Lian",
   "sec": "all",
   "phuak": "David Pauno",
-  "key": "G (Pasal)",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "sZ0TdnTEDvk",
   "url": "https://zomiworshipcollective.com/lyrics/khen-tuam-neilo-itna/",
   "lyrics": [
@@ -19517,9 +4944,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 71,
-  "tsig": "4/4",
   "yt": "k8RGb7kAghs",
   "url": "https://zomiworshipcollective.com/lyrics/khengval/",
   "lyrics": [
@@ -19551,9 +4975,6 @@ var EXTRA = [
   "artist": "Ningmuanching",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "G (Numei)",
-  "bpm": 78,
-  "tsig": "3/4",
   "yt": "KQ0cLI6bVcc",
   "url": "https://zomiworshipcollective.com/lyrics/khrist-hoihna/",
   "lyrics": [
@@ -19577,9 +4998,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Thein Khai",
-  "key": "C (Pasal)",
-  "bpm": 130,
-  "tsig": "4/4",
   "yt": "RdWvKmIEouM",
   "url": "https://zomiworshipcollective.com/lyrics/khuavak/",
   "lyrics": [
@@ -19628,9 +5046,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "G (Pasal)",
-  "bpm": 115,
-  "tsig": "4/4",
   "yt": "3U8VtBh-xuM",
   "url": "https://zomiworshipcollective.com/lyrics/khum-ngaungau/",
   "lyrics": [
@@ -19658,9 +5073,6 @@ var EXTRA = [
   "artist": "Esther Sian",
   "sec": "all",
   "phuak": "Khai Lian",
-  "key": "F (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "yU-flShFuaU",
   "url": "https://zomiworshipcollective.com/lyrics/ki-cing-hi/",
   "lyrics": [
@@ -19705,9 +5117,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "C# (Pasal)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "VFQKgT9ZEOQ",
   "url": "https://zomiworshipcollective.com/lyrics/ki-sap-nei-keng/",
   "lyrics": [
@@ -19761,9 +5170,6 @@ var EXTRA = [
   "artist": "Lianding Guite",
   "sec": "all",
   "phuak": "Lianding Guite",
-  "key": "E (Pasal)",
-  "bpm": 146,
-  "tsig": "6/8",
   "yt": "M9I8TIOAv0Y",
   "url": "https://zomiworshipcollective.com/lyrics/kon-muang-veve/",
   "lyrics": [
@@ -19791,9 +5197,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "C (Numei)",
-  "bpm": 58,
-  "tsig": "4/4",
   "yt": "az7wkdvP9Vc",
   "url": "https://zomiworshipcollective.com/lyrics/kong-beel/",
   "lyrics": [
@@ -19817,9 +5220,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "B (Pasal)",
-  "bpm": 78,
-  "tsig": "4/4",
   "yt": "YXh7cJS1Tzc",
   "url": "https://zomiworshipcollective.com/lyrics/kong-bia-hi-newsong-worship/",
   "lyrics": [
@@ -19847,9 +5247,6 @@ var EXTRA = [
   "artist": "Agape Family Gospel",
   "sec": "all",
   "phuak": "Jerry Kap",
-  "key": "E (Numei)",
-  "bpm": 57.5,
-  "tsig": "4/4",
   "yt": "zQ5fjBNYuO4",
   "url": "https://zomiworshipcollective.com/lyrics/kong-phat-den-ding/",
   "lyrics": [
@@ -19877,9 +5274,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Sian",
-  "key": "G (Pasal)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "yVxrEIRx1Ok",
   "url": "https://zomiworshipcollective.com/lyrics/kong-tel-sem-nuam-hi-thang-tawng/",
   "lyrics": [
@@ -19907,9 +5301,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "George Whelpton",
-  "key": "C (Pasal)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "QnC7z03QkEM",
   "url": "https://zomiworshipcollective.com/lyrics/kote-hong-thumna-hong-ngai-in-topa/",
   "lyrics": [
@@ -19929,9 +5320,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Thawng Kim",
-  "key": "A (Pasal)",
-  "bpm": 141,
-  "tsig": "4/4",
   "yt": "EA3-nL4oUlI",
   "url": "https://zomiworshipcollective.com/lyrics/kumpi-pa-la/",
   "lyrics": [
@@ -19959,9 +5347,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Muansang Tonsing, T. Pumkhothang",
-  "key": "C (Numei)",
-  "bpm": 155,
-  "tsig": "6/8",
   "yt": "ViU5NajQf8o",
   "url": "https://zomiworshipcollective.com/lyrics/laktouh-in-na-om-diam/",
   "lyrics": [
@@ -19989,9 +5374,6 @@ var EXTRA = [
   "artist": "Eversmile Ministry",
   "sec": "all",
   "phuak": "Thein Khai",
-  "key": "E",
-  "bpm": 142,
-  "tsig": "4/4",
   "yt": "VaxP0cAIuFo",
   "url": "https://zomiworshipcollective.com/lyrics/lam-diang/",
   "lyrics": [
@@ -20006,6 +5388,10 @@ var EXTRA = [
    [
     "Chorus",
     "Lam lam lam, Topa phat in lam\nDiang diang diang, Topa phat in diang\nKa aw neih khempeuh, ka hihna khempeuh\nKa lungsim khempeuh tawh, Topa phat ning"
+   ],
+   [
+    "Tag",
+    "Lam lam lam"
    ]
   ]
  },
@@ -20015,9 +5401,6 @@ var EXTRA = [
   "artist": "Samuel Lianpi",
   "sec": "all",
   "phuak": "Samuel Lianpi",
-  "key": "B (Pasal)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "ZwGaHKvgw2w",
   "url": "https://zomiworshipcollective.com/lyrics/lam-maan-late-119105/",
   "lyrics": [
@@ -20045,9 +5428,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "D (Numei)",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "IKNYBVrZcy0",
   "url": "https://zomiworshipcollective.com/lyrics/lamdang-itna-late-103/",
   "lyrics": [
@@ -20075,9 +5455,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 140,
-  "tsig": "4/4",
   "yt": "ROrrfIQN5OY",
   "url": "https://zomiworshipcollective.com/lyrics/lamdang-ka-kumpipa/",
   "lyrics": [
@@ -20105,9 +5482,6 @@ var EXTRA = [
   "artist": "CBA India",
   "sec": "all",
   "phuak": "Brandon Lake, Chris Brown, Steven Furtick",
-  "key": "E (Pasal)",
-  "bpm": 100,
-  "tsig": "4/4",
   "yt": "AdYlRFQAeZI",
   "url": "https://zomiworshipcollective.com/lyrics/lamdang-lua-million-little-miracles/",
   "lyrics": [
@@ -20143,9 +5517,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Jeremy Riddle, Josh Farro, Phil Wickham",
-  "key": "D (Numei)",
-  "bpm": 98,
-  "tsig": "4/4",
   "yt": "TLPajGMc6FE",
   "url": "https://zomiworshipcollective.com/lyrics/lamdang-nong-hehpihna-this-is-amazing-grace/",
   "lyrics": [
@@ -20194,9 +5565,6 @@ var EXTRA = [
   "artist": "Deih Mang",
   "sec": "all",
   "phuak": "JK Kam",
-  "key": "G (Numei)",
-  "bpm": 124,
-  "tsig": "4/4",
   "yt": "dPDUJuoJiOs",
   "url": "https://zomiworshipcollective.com/lyrics/lampi-deih-mang/",
   "lyrics": [
@@ -20232,9 +5600,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "B (Numei)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "eh8sP1_D9fg",
   "url": "https://zomiworshipcollective.com/lyrics/late-1386/",
   "lyrics": [
@@ -20262,9 +5627,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Suan Lian Tuang, Sanboih",
-  "key": "A (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "7GpAbKP28Ds",
   "url": "https://zomiworshipcollective.com/lyrics/lau-keng/",
   "lyrics": [
@@ -20292,9 +5654,6 @@ var EXTRA = [
   "artist": "Khaipi",
   "sec": "all",
   "phuak": "Thang Tawng",
-  "key": "B (Pasal)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "DbJbYhm2VIo",
   "url": "https://zomiworshipcollective.com/lyrics/lau-khasiangtho-aw/",
   "lyrics": [
@@ -20318,9 +5677,6 @@ var EXTRA = [
   "artist": "San Lun",
   "sec": "all",
   "phuak": "TL Mungbawi",
-  "key": "A (Numei)",
-  "bpm": 55,
-  "tsig": "4/4",
   "yt": "dHbKyFfTpcE",
   "url": "https://zomiworshipcollective.com/lyrics/laukha-ading/",
   "lyrics": [
@@ -20352,9 +5708,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "E (Numei)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "QC0zN-5Tu_s",
   "url": "https://zomiworshipcollective.com/lyrics/lawnna-femc-worship/",
   "lyrics": [
@@ -20411,9 +5764,6 @@ var EXTRA = [
   "artist": "Hlimhlimi",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "A# (Numei)",
-  "bpm": 57,
-  "tsig": "4/4",
   "yt": "EuMTGCLHxQ0",
   "url": "https://zomiworshipcollective.com/lyrics/lei-ah-muan-ding-omlo/",
   "lyrics": [
@@ -20441,9 +5791,6 @@ var EXTRA = [
   "artist": "Zomi Worship Collective",
   "sec": "all",
   "phuak": "Isaac Watts, George F. Handel, Phil Wickham",
-  "key": "C (Pasal)",
-  "bpm": 140,
-  "tsig": "4/4",
   "yt": "U9DwBEm1Y7U",
   "url": "https://zomiworshipcollective.com/lyrics/leitung-lungdam-collective-sessions/",
   "lyrics": [
@@ -20471,9 +5818,6 @@ var EXTRA = [
   "artist": "Chris Tomlin",
   "sec": "all",
   "phuak": "Isaac Watts, Chris Tomlin",
-  "key": "D (Pasal)",
-  "bpm": 128,
-  "tsig": "4/4",
   "yt": "rqxMvvptf9I",
   "url": "https://zomiworshipcollective.com/lyrics/leitung-lungdam-topa-hong-pai/",
   "lyrics": [
@@ -20501,9 +5845,6 @@ var EXTRA = [
   "artist": "Cingnem",
   "sec": "all",
   "phuak": "Vum Khan Pau",
-  "key": "F# (Numei)",
-  "bpm": 130,
-  "tsig": "4/4",
   "yt": "SRg6uDnF3ps",
   "url": "https://zomiworshipcollective.com/lyrics/leitung-zawhna/",
   "lyrics": [
@@ -20535,9 +5876,6 @@ var EXTRA = [
   "artist": "Donthiansiam Tonsing",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "D (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "4xDgfGdnlxI",
   "url": "https://zomiworshipcollective.com/lyrics/lung-lau-ken/",
   "lyrics": [
@@ -20569,9 +5907,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Eliza E. Hewitt",
-  "key": "G",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "zBKcV7CSZPU",
   "url": "https://zomiworshipcollective.com/lyrics/lung-sung-khuavaakna/",
   "lyrics": [
@@ -20603,9 +5938,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Philip Doddridge",
-  "key": "G (Pasal)",
-  "bpm": 86,
-  "tsig": "3/4",
   "yt": "6ooQJqSW_Ms",
   "url": "https://zomiworshipcollective.com/lyrics/lungdam-huai-hi-nang-kong-teel-ni/",
   "lyrics": [
@@ -20692,9 +6024,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Sanboih",
-  "key": "A (Numei)",
-  "bpm": 184,
-  "tsig": "6/8",
   "yt": "cA41-qiHnOY",
   "url": "https://zomiworshipcollective.com/lyrics/lungmuang-den/",
   "lyrics": [
@@ -20726,9 +6055,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "F# (Numei)",
-  "bpm": 56,
-  "tsig": "4/4",
   "yt": "VlGzdAs_Ikk",
   "url": "https://zomiworshipcollective.com/lyrics/lungmuan-na/",
   "lyrics": [
@@ -20756,9 +6082,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "O. K. Suan",
-  "key": "F to C",
-  "bpm": 142,
-  "tsig": "4/4",
   "yt": "JRWVuPAGn0g",
   "url": "https://zomiworshipcollective.com/lyrics/lungnopna-kicing/",
   "lyrics": [
@@ -20790,9 +6113,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "D# (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "RupmFaiBHLs",
   "url": "https://zomiworshipcollective.com/lyrics/lungsim-kap/",
   "lyrics": [
@@ -20816,9 +6136,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Sanboih",
-  "key": "Bb (Numei)",
-  "bpm": 90,
-  "tsig": "6/8",
   "yt": "HfDnu8HysbA",
   "url": "https://zomiworshipcollective.com/lyrics/mailam/",
   "lyrics": [
@@ -20854,9 +6171,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "F# (Pasal)",
-  "bpm": 57,
-  "tsig": "4/4",
   "yt": "C5mNfP5AySk",
   "url": "https://zomiworshipcollective.com/lyrics/maipha/",
   "lyrics": [
@@ -20880,9 +6194,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Macleod Wylie",
-  "key": "D# (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "_hfEktgyRhU",
   "url": "https://zomiworshipcollective.com/lyrics/manpha-si/",
   "lyrics": [
@@ -20932,7 +6243,8 @@ var EXTRA = [
     "Verse 1",
     "Tu zaan in hong suak naungek\nZeisu hang, nopsakna leh\nLungmuanna hong tung den ta hen\nGualzawhna leh lungnnopna\nHong pia ding, na mai lam ah\nHong suak khin zo hi"
    ]
-  ]
+  ],
+  "phuak": "Lianpu, Niangbawi"
  },
  {
   "id": 244,
@@ -20957,9 +6269,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "G",
-  "bpm": 70,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/mi-nuamsa/",
   "lyrics": [
    [
@@ -20986,9 +6295,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "A (Pasal)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "ibNnp3fJYTE",
   "url": "https://zomiworshipcollective.com/lyrics/minute-khat/",
   "lyrics": [
@@ -21033,9 +6339,6 @@ var EXTRA = [
   "artist": "Key Mung",
   "sec": "all",
   "phuak": "En No",
-  "key": "G (Pasal)",
-  "bpm": 73,
-  "tsig": "4/4",
   "yt": "HoFlXdFcw5Q",
   "url": "https://zomiworshipcollective.com/lyrics/muan-huai-zaw/",
   "lyrics": [
@@ -21059,9 +6362,6 @@ var EXTRA = [
   "artist": "Hau Huai",
   "sec": "all",
   "phuak": "Evelyn Heideriqui, Josh Farro, Lucas Cortazio, Rebekah White, Lun Leuh",
-  "key": "F# (Numei)",
-  "bpm": 61,
-  "tsig": "4/4",
   "yt": "lEH0WcA3MhI",
   "url": "https://zomiworshipcollective.com/lyrics/mun-pia-make-room/",
   "lyrics": [
@@ -21089,9 +6389,6 @@ var EXTRA = [
   "artist": "Roslyn Kimbuang Zou",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "C# (Numei)",
-  "bpm": 51,
-  "tsig": "4/4",
   "yt": "n9RbC1opG3c",
   "url": "https://zomiworshipcollective.com/lyrics/na-ang-liim/",
   "lyrics": [
@@ -21115,9 +6412,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "C (Pasal)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "1BAbcXm9b80",
   "url": "https://zomiworshipcollective.com/lyrics/na-aw-femc-worship/",
   "lyrics": [
@@ -21145,9 +6439,6 @@ var EXTRA = [
   "artist": "Worship Lounge",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "-8_OOI8F2lM",
   "url": "https://zomiworshipcollective.com/lyrics/na-aw-worship-lounge/",
   "lyrics": [
@@ -21175,9 +6466,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "G (Pasal)",
-  "bpm": 56,
-  "tsig": "4/4",
   "yt": "M0kWvdyg4B4",
   "url": "https://zomiworshipcollective.com/lyrics/na-aw-ck-khai/",
   "lyrics": [
@@ -21222,9 +6510,6 @@ var EXTRA = [
   "artist": "Khaipi",
   "sec": "all",
   "phuak": "Sian",
-  "key": "G (Pasal)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "BLjrnjtT3og",
   "url": "https://zomiworshipcollective.com/lyrics/na-hoih-hi-topa/",
   "lyrics": [
@@ -21252,9 +6537,6 @@ var EXTRA = [
   "artist": "Piak Lian",
   "sec": "all",
   "phuak": "Sian",
-  "key": "A (Pasal)",
-  "bpm": 136,
-  "tsig": "4/4",
   "yt": "gBwE8p84kO0",
   "url": "https://zomiworshipcollective.com/lyrics/na-hoihna-lamdang-lua-hi/",
   "lyrics": [
@@ -21312,9 +6594,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "B (Pasal)",
-  "bpm": 140,
-  "tsig": "4/4",
   "yt": "1mSiY5bRE8w",
   "url": "https://zomiworshipcollective.com/lyrics/na-khempeuh-hoih/",
   "lyrics": [
@@ -21333,6 +6612,10 @@ var EXTRA = [
    [
     "Bridge",
     "Vantung nopna, kei sung nong guang hi\nVantung hauhna, kei sung nong guang hi\nVantung damna, kei sung nong guang hi\nVantung daihna, kei sung nong guang hi"
+   ],
+   [
+    "Tag",
+    "Na khempeuh hoih"
    ]
   ]
  },
@@ -21342,9 +6625,6 @@ var EXTRA = [
   "artist": "Sian Lun",
   "sec": "all",
   "phuak": "Sian",
-  "key": "D (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "NHatvDnSd4k",
   "url": "https://zomiworshipcollective.com/lyrics/na-khut/",
   "lyrics": [
@@ -21372,9 +6652,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "D",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "LIZhYfUWKws",
   "url": "https://zomiworshipcollective.com/lyrics/na-kilawm-hi/",
   "lyrics": [
@@ -21402,9 +6679,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "C (Numei)",
-  "bpm": 63.5,
-  "tsig": "4/4",
   "yt": "Z-o1zD4G75Y",
   "url": "https://zomiworshipcollective.com/lyrics/na-lian-semsem/",
   "lyrics": [
@@ -21432,9 +6706,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "Eb (Numei)",
-  "bpm": 67,
-  "tsig": "4/4",
   "yt": "mP52CwRK12w",
   "url": "https://zomiworshipcollective.com/lyrics/na-lungtang/",
   "lyrics": [
@@ -21444,7 +6715,7 @@ var EXTRA = [
    ],
    [
     "Chorus",
-    "[Na lungtang tuak nuam ing\nNa maipha mu nuam ing\nA dang lunggulh nei keng\nA dang ka ut om kei] x2\nNa lungtang tuak nuam ing"
+    "Na lungtang tuak nuam ing\nNa maipha mu nuam ing\nA dang lunggulh nei keng\nA dang ka ut om kei\nNa lungtang tuak nuam ing"
    ],
    [
     "Verse 2",
@@ -21462,9 +6733,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Muang Pi",
-  "key": "E (Pasal)",
-  "bpm": 80,
-  "tsig": "4/4",
   "yt": "PaQJbPGA_rw",
   "url": "https://zomiworshipcollective.com/lyrics/na-mai-nuai-ah/",
   "lyrics": [
@@ -21492,9 +6760,6 @@ var EXTRA = [
   "artist": "Esther Sian",
   "sec": "all",
   "phuak": "Sian",
-  "key": "A (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "7rfJv6Plu9w",
   "url": "https://zomiworshipcollective.com/lyrics/na-mai-ah/",
   "lyrics": [
@@ -21522,9 +6787,6 @@ var EXTRA = [
   "artist": "Donthiansiam Tonsing",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "D# (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "sznZaVXvEJA",
   "url": "https://zomiworshipcollective.com/lyrics/na-min-hong-lian-sak-ung/",
   "lyrics": [
@@ -21552,9 +6814,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "C (Pasal)",
-  "bpm": 142,
-  "tsig": "4/4",
   "yt": "GM4F2582eyg",
   "url": "https://zomiworshipcollective.com/lyrics/na-minthang-hi/",
   "lyrics": [
@@ -21582,9 +6841,6 @@ var EXTRA = [
   "artist": "Dove Quartet",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "A# (Numei)",
-  "bpm": 77,
-  "tsig": "4/4",
   "yt": "Ljc9LynqnA8",
   "url": "https://zomiworshipcollective.com/lyrics/na-omna-nuam/",
   "lyrics": [
@@ -21612,9 +6868,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E",
-  "bpm": 154,
-  "tsig": "4/4",
   "yt": "IOBtIie2XcM",
   "url": "https://zomiworshipcollective.com/lyrics/na-thu-sungah-nuamsa-ing/",
   "lyrics": [
@@ -21642,9 +6895,6 @@ var EXTRA = [
   "artist": "Zomi Adventist NAD",
   "sec": "all",
   "phuak": "Jerry Kap",
-  "key": "C (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/na-thupha/",
   "lyrics": [
    [
@@ -21671,9 +6921,6 @@ var EXTRA = [
   "artist": "Roslyn Kimbuang Zou",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "D (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "2CpmABL4b1U",
   "url": "https://zomiworshipcollective.com/lyrics/na-zat-nopte/",
   "lyrics": [
@@ -21701,9 +6948,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "E (Numei)",
-  "bpm": 69,
-  "tsig": "4/4",
   "yt": "yqd5qoiwHCk",
   "url": "https://zomiworshipcollective.com/lyrics/na-zia-leh-tong/",
   "lyrics": [
@@ -21752,9 +6996,6 @@ var EXTRA = [
   "artist": "LZ Niang",
   "sec": "all",
   "phuak": "Sian",
-  "key": "D (Numei)",
-  "bpm": 73,
-  "tsig": "4/4",
   "yt": "DXHFie7vTP8",
   "url": "https://zomiworshipcollective.com/lyrics/nahum-17/",
   "lyrics": [
@@ -21795,9 +7036,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "A (Pasal)",
-  "bpm": 136,
-  "tsig": "4/4",
   "yt": "q3iBk32QrGM",
   "url": "https://zomiworshipcollective.com/lyrics/nang/",
   "lyrics": [
@@ -21825,9 +7063,6 @@ var EXTRA = [
   "artist": "Siannuam",
   "sec": "all",
   "phuak": "Mang Lian (Pu2)",
-  "key": "C# (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "hwuBq8OmAbM",
   "url": "https://zomiworshipcollective.com/lyrics/nang-a-ka-hi-topa/",
   "lyrics": [
@@ -21851,9 +7086,6 @@ var EXTRA = [
   "artist": "Siannuam",
   "sec": "all",
   "phuak": "JK Kam",
-  "key": "A# (Numei)",
-  "bpm": 58,
-  "tsig": "4/4",
   "yt": "_lfXS2S2D7E",
   "url": "https://zomiworshipcollective.com/lyrics/nang-hong-ki-muhna-ding/",
   "lyrics": [
@@ -21885,9 +7117,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "William Orcutt Cushing",
-  "key": "G",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "Rzs9Ayi47sE",
   "url": "https://zomiworshipcollective.com/lyrics/nang-kong-bel-hi/",
   "lyrics": [
@@ -21915,9 +7144,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Muang Pi",
-  "key": "C (Numei)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "1yf8pxiQkjE",
   "url": "https://zomiworshipcollective.com/lyrics/nang-kong-deih-hi/",
   "lyrics": [
@@ -21945,9 +7171,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Annie S. Hawks",
-  "key": "A (Pasal)",
-  "bpm": 84,
-  "tsig": "3/4",
   "yt": "Rn_cX9sd_JM",
   "url": "https://zomiworshipcollective.com/lyrics/nang-kong-deih-tawntung-hi/",
   "lyrics": [
@@ -21996,15 +7219,12 @@ var EXTRA = [
   "artist": "S Muang",
   "sec": "all",
   "phuak": "Piangbawi Ngaihte",
-  "key": "B (Pasal)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "ecpwtKe8AYo",
   "url": "https://zomiworshipcollective.com/lyrics/nang-kong-zuan-hi/",
   "lyrics": [
    [
     "Verse 1",
-    "Leitung nuntakna ka ngaihsut ciang\nLungmuanna ding leh\nLungkim tawldamna ding mu, zo keng Topa\nNangmah bek kong lunggulh hi`\nNang kong kisam hi\nHong taisan ken maw, nang kong lunggulh hi"
+    "Leitung nuntakna ka ngaihsut ciang\nLungmuanna ding leh\nLungkim tawldamna ding mu, zo keng Topa\nNangmah bek kong lunggulh hi\nNang kong kisam hi\nHong taisan ken maw, nang kong lunggulh hi"
    ],
    [
     "Verse 2",
@@ -22022,9 +7242,6 @@ var EXTRA = [
   "artist": "Sangpi",
   "sec": "all",
   "phuak": "David Suum",
-  "key": "C (Pasal)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "6dHOxL96bAI",
   "url": "https://zomiworshipcollective.com/lyrics/nang-mah-bek-hong-muang-ing/",
   "lyrics": [
@@ -22065,9 +7282,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "B (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/nang-na-lian-hi-khual-pi/",
   "lyrics": [
    [
@@ -22094,9 +7308,6 @@ var EXTRA = [
   "artist": "Sangpi",
   "sec": "all",
   "phuak": "Sangpi, Ah Ngae Lay",
-  "key": "C (Pasal)",
-  "bpm": 140,
-  "tsig": "4/4",
   "yt": "Q5giFmtVzko",
   "url": "https://zomiworshipcollective.com/lyrics/nang-omna-ni-tuul-sang/",
   "lyrics": [
@@ -22120,9 +7331,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "Ab (Pasal)",
-  "bpm": 160,
-  "tsig": "6/8",
   "yt": "apU85qTC6L8",
   "url": "https://zomiworshipcollective.com/lyrics/nang-sung-om/",
   "lyrics": [
@@ -22150,9 +7358,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Dottie Rambo",
-  "key": "C (Numei)",
-  "bpm": 72,
-  "tsig": "3/4",
   "yt": "HdFhF7_Yc5g",
   "url": "https://zomiworshipcollective.com/lyrics/nang-tawh-a-holim-nuam-bek-hing/",
   "lyrics": [
@@ -22176,9 +7381,6 @@ var EXTRA = [
   "artist": "Cin Bawi",
   "sec": "all",
   "phuak": "Cin Bawi",
-  "key": "C",
-  "bpm": 67,
-  "tsig": "4/4",
   "yt": "F8wOHvmTERM",
   "url": "https://zomiworshipcollective.com/lyrics/nang-tawh-lo/",
   "lyrics": [
@@ -22206,9 +7408,6 @@ var EXTRA = [
   "artist": "Chingngaihlian",
   "sec": "all",
   "phuak": "Michael Hang Sawk",
-  "key": "C (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "LiNzKPu18wU",
   "url": "https://zomiworshipcollective.com/lyrics/nang-tawh-lo-in-chingngaihlian/",
   "lyrics": [
@@ -22236,9 +7435,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Sarah F. Adams",
-  "key": "A",
-  "bpm": 138,
-  "tsig": "6/8",
   "yt": "3x4QZB1BXxI",
   "url": "https://zomiworshipcollective.com/lyrics/nang-tawh-naizaw-nuam-ing/",
   "lyrics": [
@@ -22270,6 +7466,10 @@ var EXTRA = [
    [
     "Verse 1",
     "Topa nong hehpihna, kei ading kicing hi\nDeidan tuam neilo, a tawntung kip den hi\nKisuan na om nawn lo, Na sisan vangliatna'n\nKei hong tuam den in, hong kha muangsak hi"
+   ],
+   [
+    "Chorus",
+    "Ka suahtakna, lam in ka dian na\nNa khempeuh Zeisu hang bek hi\nZeisu hang bek hi\nKa gualzawhna, ka muibun na\nMavanna daupaina hatna\nHihtheihna Zeisu hang bek hi\nNgah khin"
    ]
   ]
  },
@@ -22279,9 +7479,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "D (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "urNXgBuf4xs",
   "url": "https://zomiworshipcollective.com/lyrics/ngeek-bawl/",
   "lyrics": [
@@ -22313,9 +7510,6 @@ var EXTRA = [
   "artist": "Sangpui",
   "sec": "all",
   "phuak": "TS Khai",
-  "key": "D (Numei)",
-  "bpm": 80,
-  "tsig": "4/4",
   "yt": "4jeCgty5STY",
   "url": "https://zomiworshipcollective.com/lyrics/nial-zo-keng/",
   "lyrics": [
@@ -22334,6 +7528,10 @@ var EXTRA = [
    [
     "Verse 3",
     "Thei hi leh teh, nang zong nial kei ni teh maw\nTheih loh kal hong it takpi Zeisu hi\nMipilte leh sum haute'n zong mu zo tuan lo\nKe'n nei tang e, lungnopna tak tak Zeisu"
+   ],
+   [
+    "Tag",
+    "Nial zo keng, Topa itna"
    ]
   ]
  },
@@ -22343,9 +7541,6 @@ var EXTRA = [
   "artist": "Piak Lian",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 83,
-  "tsig": "4/4",
   "yt": "zz5sxtp94vE",
   "url": "https://zomiworshipcollective.com/lyrics/nong-hehpihna-hang-bek-hi/",
   "lyrics": [
@@ -22390,9 +7585,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "A#",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "elstDht3Qps",
   "url": "https://zomiworshipcollective.com/lyrics/nong-itna-ck-khai/",
   "lyrics": [
@@ -22416,9 +7608,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "G (Pasal)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "y5ydd7fT3zs",
   "url": "https://zomiworshipcollective.com/lyrics/nong-itna-angliim/",
   "lyrics": [
@@ -22446,9 +7635,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "F (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "9zMTDmIdZM8",
   "url": "https://zomiworshipcollective.com/lyrics/nong-itna-hi/",
   "lyrics": [
@@ -22480,9 +7666,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Ben Fielding, Harrison Wood, Reuben Morgan",
-  "key": "A (Pasal)",
-  "bpm": 80,
-  "tsig": "4/4",
   "yt": "cYFOAUv-Jl4",
   "url": "https://zomiworshipcollective.com/lyrics/nong-itnan-mong-neilo/",
   "lyrics": [
@@ -22514,9 +7697,6 @@ var EXTRA = [
   "artist": "Shalomi Donngaihlian Ngaihte",
   "sec": "all",
   "phuak": "Suum Mung",
-  "key": "F (Pasal)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "npu1r1zTwMk",
   "url": "https://zomiworshipcollective.com/lyrics/nong-kep-man-hi/",
   "lyrics": [
@@ -22544,9 +7724,6 @@ var EXTRA = [
   "artist": "Khaipi",
   "sec": "all",
   "phuak": "Tuang Bawi",
-  "key": "B (Pasal)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "j7yt2cgtAzU",
   "url": "https://zomiworshipcollective.com/lyrics/nong-ompih-hi/",
   "lyrics": [
@@ -22578,6 +7755,10 @@ var EXTRA = [
    [
     "Verse 1",
     "Lamet bei, lungkia, thanem hun ciang'n\nMuan leh suan ding a omloh ciang'n\nNangma khephung ah kong zuan\nKa lungsim teng kong sung khia\nLungsim tamkham in kong thumna aw\nKa kah na aw Nong za hi\nNa itna khut tawh kei Nong phongto hi\nKei tung a hoih Pasian"
+   ],
+   [
+    "Chorus",
+    "Nong ompihna kei a ding in kicing hi\nItna aw nem tawh Nong hopih hi\nKa khitui Nong nul sak\nNa ang lum sungah, itna tawh Nong tuam hi\nKei hong huh Pa, kei hong it Pa\nNang na hi"
    ]
   ]
  },
@@ -22587,9 +7768,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Niang",
-  "key": "F (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "Gjt4xDW0b1A",
   "url": "https://zomiworshipcollective.com/lyrics/nong-ompihna-sung-ah/",
   "lyrics": [
@@ -22617,9 +7795,6 @@ var EXTRA = [
   "artist": "Sian Hoih (Idol)",
   "sec": "all",
   "phuak": "Samuel Sut Tawng",
-  "key": "B (Numei)",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "jHDbTirBjoY",
   "url": "https://zomiworshipcollective.com/lyrics/nong-sang-zo-lai-diam/",
   "lyrics": [
@@ -22643,9 +7818,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "G (Pasal)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "r2kf4xd8FDI",
   "url": "https://zomiworshipcollective.com/lyrics/nong-tel/",
   "lyrics": [
@@ -22677,9 +7849,6 @@ var EXTRA = [
   "artist": "Ciangnu",
   "sec": "all",
   "phuak": "Biak Khai",
-  "key": "F (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "WGP96ChCpOc",
   "url": "https://zomiworshipcollective.com/lyrics/nong-tel-lua/",
   "lyrics": [
@@ -22703,9 +7872,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "D (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "GC0OugcLRBA",
   "url": "https://zomiworshipcollective.com/lyrics/nong-thei/",
   "lyrics": [
@@ -22733,9 +7899,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "G (Pasal)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "0eflAeypd7U",
   "url": "https://zomiworshipcollective.com/lyrics/nong-theihpih-hi-newsong-worship/",
   "lyrics": [
@@ -22763,9 +7926,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "D (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "kWUwmjvkqfc",
   "url": "https://zomiworshipcollective.com/lyrics/nong-theihpih-hi-piano-version/",
   "lyrics": [
@@ -22793,9 +7953,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "D (Pasal)",
-  "bpm": 86,
-  "tsig": "4/4",
   "yt": "3VRZwDJdX-Y",
   "url": "https://zomiworshipcollective.com/lyrics/nong-thuman-hi-newsong-worship/",
   "lyrics": [
@@ -22844,9 +8001,6 @@ var EXTRA = [
   "artist": "MB Princess",
   "sec": "all",
   "phuak": "Jerry Kap",
-  "key": "C# (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "cyuTChOr3D0",
   "url": "https://zomiworshipcollective.com/lyrics/nu-mb-princess/",
   "lyrics": [
@@ -22882,9 +8036,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "F (Pasal)",
-  "bpm": 115,
-  "tsig": "4/4",
   "yt": "NxZAK9etzzQ",
   "url": "https://zomiworshipcollective.com/lyrics/nuam-in/",
   "lyrics": [
@@ -22941,9 +8092,6 @@ var EXTRA = [
   "artist": "SOS Trio",
   "sec": "all",
   "phuak": "Stephen Mang",
-  "key": "A# (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "gdrudmP6Q7E",
   "url": "https://zomiworshipcollective.com/lyrics/nuam-sing-topa-sos-trio/",
   "lyrics": [
@@ -22988,9 +8136,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Gloria Gaither",
-  "key": "A",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "La9Zy917JcQ",
   "url": "https://zomiworshipcollective.com/lyrics/nungta-ahih-man/",
   "lyrics": [
@@ -23018,9 +8163,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Sanboih",
-  "key": "A (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/nunna-hi/",
   "lyrics": [
    [
@@ -23047,9 +8189,6 @@ var EXTRA = [
   "artist": "Khai Lian",
   "sec": "all",
   "phuak": "Khai Lian",
-  "key": "F (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "cn69xlJzepw",
   "url": "https://zomiworshipcollective.com/lyrics/nuntakna-thak/",
   "lyrics": [
@@ -23081,9 +8220,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "Bb (Pasal)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "4_hBBIqWHY0",
   "url": "https://zomiworshipcollective.com/lyrics/om-kei-le-cin/",
   "lyrics": [
@@ -23102,6 +8238,10 @@ var EXTRA = [
    [
     "Verse 2",
     "Nang hong nei kei leng\nHih ciang tung zo kei ning\nGenthei, liangvai, haksa in\nLungleng khuangai den ning\nLametna bei in\nLungkia'n ka gammang ding\nHong gum, hong panpih ding neilo\nKoi lam ka zuan ding hiam"
+   ],
+   [
+    "Tag",
+    "Om kei le cin, Zeisu"
    ]
   ]
  },
@@ -23111,9 +8251,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "B (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "28f-lVXppbs",
   "url": "https://zomiworshipcollective.com/lyrics/ompihna/",
   "lyrics": [
@@ -23137,9 +8274,6 @@ var EXTRA = [
   "artist": "MB Princess",
   "sec": "all",
   "phuak": "Jerry Kap",
-  "key": "G (Numei)",
-  "bpm": 59.5,
-  "tsig": "4/4",
   "yt": "_zvw3exzU_A",
   "url": "https://zomiworshipcollective.com/lyrics/pa/",
   "lyrics": [
@@ -23167,9 +8301,6 @@ var EXTRA = [
   "artist": "Roslyn Kimbuang Zou",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "Eb (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "TgNRicymhlQ",
   "url": "https://zomiworshipcollective.com/lyrics/pak-palh-zu-bang/",
   "lyrics": [
@@ -23197,9 +8328,6 @@ var EXTRA = [
   "artist": "Stephen Vocal Band",
   "sec": "all",
   "phuak": "Frederick M. Lehman",
-  "key": "D# (Pasal)",
-  "bpm": 71,
-  "tsig": "4/4",
   "yt": "0sBGTLSWIgU",
   "url": "https://zomiworshipcollective.com/lyrics/pasian-hong-itna/",
   "lyrics": [
@@ -23248,9 +8376,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Edmund S. Lorenz",
-  "key": "D (Pasal)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "EesRyuhBfAo",
   "url": "https://zomiworshipcollective.com/lyrics/pasian-khut-sung-muanhuai-hi/",
   "lyrics": [
@@ -23278,9 +8403,6 @@ var EXTRA = [
   "artist": "Fishers Quartet",
   "sec": "all",
   "phuak": "Kittie L. Suffield",
-  "key": "D (Pasal)",
-  "bpm": 82,
-  "tsig": "3/4",
   "yt": "TiECqptXyi0",
   "url": "https://zomiworshipcollective.com/lyrics/pasian-kihelna-neu-cih-omlo-hymn/",
   "lyrics": [
@@ -23312,9 +8434,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Fanny J. Crosby",
-  "key": "G",
-  "bpm": 86,
-  "tsig": "3/4",
   "url": "https://zomiworshipcollective.com/lyrics/pasian-minthang-ta-hen/",
   "lyrics": [
    [
@@ -23354,9 +8473,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Rody Za Lien Sing",
-  "key": "C (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "Wz0j7WZvY1M",
   "url": "https://zomiworshipcollective.com/lyrics/pasian-tanu-gods-daughter/",
   "lyrics": [
@@ -23392,9 +8508,6 @@ var EXTRA = [
   "artist": "Stephen Mang",
   "sec": "all",
   "phuak": "Stephen Mang",
-  "key": "C (Pasal)",
-  "bpm": 84,
-  "tsig": "3/4",
   "yt": "1yOrZAwGFNQ",
   "url": "https://zomiworshipcollective.com/lyrics/penpen-tuunnu/",
   "lyrics": [
@@ -23422,9 +8535,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "G (Pasal)",
-  "bpm": 112,
-  "tsig": "4/4",
   "yt": "K3QdYjPZrbU",
   "url": "https://zomiworshipcollective.com/lyrics/phat-ding-in-ki-lawm-hi/",
   "lyrics": [
@@ -23465,9 +8575,6 @@ var EXTRA = [
   "artist": "Kim Pau",
   "sec": "all",
   "phuak": "Kim Pau",
-  "key": "C (Pasal)",
-  "bpm": 150,
-  "tsig": "4/4",
   "yt": "Th9lQeZiWXg",
   "url": "https://zomiworshipcollective.com/lyrics/phat-ta-hen/",
   "lyrics": [
@@ -23495,9 +8602,6 @@ var EXTRA = [
   "artist": "Kim Pau",
   "sec": "all",
   "phuak": "Kim Pau, Thang Tawng, Ah Ngae Lay, Khai Pi",
-  "key": "E (Pasal)",
-  "bpm": 140,
-  "tsig": "4/4",
   "yt": "yXLvXc6r6wQ",
   "url": "https://zomiworshipcollective.com/lyrics/phatna-galhiam-kim-pau/",
   "lyrics": [
@@ -23525,9 +8629,6 @@ var EXTRA = [
   "artist": "Niangpi",
   "sec": "all",
   "phuak": "Stephen Mang",
-  "key": "D# (Numei)",
-  "bpm": 192,
-  "tsig": "6/8",
   "yt": "Qjy5OsBUrDg",
   "url": "https://zomiworshipcollective.com/lyrics/phatna-late-23/",
   "lyrics": [
@@ -23555,9 +8656,6 @@ var EXTRA = [
   "artist": "Siannuam",
   "sec": "all",
   "phuak": "Zuan Niang",
-  "key": "F# (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "sgV00zzg7qo",
   "url": "https://zomiworshipcollective.com/lyrics/phatna-sungah-damna/",
   "lyrics": [
@@ -23581,9 +8679,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "D (Numei)",
-  "bpm": 170,
-  "tsig": "6/8",
   "yt": "3I_dEGAbdF4",
   "url": "https://zomiworshipcollective.com/lyrics/piang-thei-hi/",
   "lyrics": [
@@ -23615,9 +8710,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "E (Pasal)",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "89ch2M2p9UU",
   "url": "https://zomiworshipcollective.com/lyrics/sap-pen/",
   "lyrics": [
@@ -23645,9 +8737,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Lewis E. Jones",
-  "key": "G",
-  "bpm": 85,
-  "tsig": "4/4",
   "yt": "72R_uKPLLDk",
   "url": "https://zomiworshipcollective.com/lyrics/si-sungah-vangliatna-om/",
   "lyrics": [
@@ -23700,9 +8789,6 @@ var EXTRA = [
   "artist": "Newsong Worship",
   "sec": "all",
   "phuak": "Abraham Thang",
-  "key": "A (Pasal)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "2-213HNJaC8",
   "url": "https://zomiworshipcollective.com/lyrics/siangtho-newsong-worship/",
   "lyrics": [
@@ -23730,9 +8816,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "William D. Longstaff",
-  "key": "C (Numei)",
-  "bpm": 136,
-  "tsig": "6/8",
   "yt": "c8fjddWdwuo",
   "url": "https://zomiworshipcollective.com/lyrics/siantho-nang-hun-zang-in/",
   "lyrics": [
@@ -23760,9 +8843,6 @@ var EXTRA = [
   "artist": "Esther Sian",
   "sec": "all",
   "phuak": "Sian",
-  "key": "C (Numei)",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "NY8KQTJXEWA",
   "url": "https://zomiworshipcollective.com/lyrics/siit-neilo/",
   "lyrics": [
@@ -23790,9 +8870,6 @@ var EXTRA = [
   "artist": "Piak Lian",
   "sec": "all",
   "phuak": "Isaac Watts",
-  "key": "E (Numei)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "TBISLclXc7Q",
   "url": "https://zomiworshipcollective.com/lyrics/singlamteh-ah/",
   "lyrics": [
@@ -23824,9 +8901,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "William McDonald",
-  "key": "E (Numei)",
-  "bpm": 81,
-  "tsig": "3/4",
   "yt": "wnRtFl9V84w",
   "url": "https://zomiworshipcollective.com/lyrics/singlamteh-kiang-kong-pai-hi/",
   "lyrics": [
@@ -23862,9 +8936,6 @@ var EXTRA = [
   "artist": "David Kham",
   "sec": "all",
   "phuak": "David Kham",
-  "key": "A (Numei)",
-  "bpm": 78,
-  "tsig": "4/4",
   "yt": "TW0MzVV_cfo",
   "url": "https://zomiworshipcollective.com/lyrics/singlamteh-lampi/",
   "lyrics": [
@@ -23892,9 +8963,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "George Bennard",
-  "key": "G",
-  "bpm": 88,
-  "tsig": "3/4",
   "yt": "Jr4yiR3nFu0",
   "url": "https://zomiworshipcollective.com/lyrics/singlamteh-tul-gem-gam/",
   "lyrics": [
@@ -23947,9 +9015,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Jessie Brown Pounds",
-  "key": "G",
-  "bpm": 66,
-  "tsig": "4/4",
   "yt": "IY9aCx2VG3g",
   "url": "https://zomiworshipcollective.com/lyrics/singlamtehn-inn-lam-hong-hilh/",
   "lyrics": [
@@ -23977,9 +9042,6 @@ var EXTRA = [
   "artist": "CK Khai",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "F#",
-  "bpm": 75,
-  "tsig": "4/4",
   "yt": "VYW_OOdFhVg",
   "url": "https://zomiworshipcollective.com/lyrics/special-mi/",
   "lyrics": [
@@ -24007,9 +9069,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 145,
-  "tsig": "4/4",
   "yt": "7kMx0Vkkn38",
   "url": "https://zomiworshipcollective.com/lyrics/suahtakna-la-femc-worship/",
   "lyrics": [
@@ -24037,9 +9096,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "A (Pasal)",
-  "bpm": 135,
-  "tsig": "4/4",
   "yt": "VSiy5HkRmVs",
   "url": "https://zomiworshipcollective.com/lyrics/suakta/",
   "lyrics": [
@@ -24067,9 +9123,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "B (Numei)",
-  "bpm": 58,
-  "tsig": "4/4",
   "yt": "0xvpNyxAmGg",
   "url": "https://zomiworshipcollective.com/lyrics/tai-tampi/",
   "lyrics": [
@@ -24097,9 +9150,6 @@ var EXTRA = [
   "artist": "Khaipi",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "D (Pasal)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "t5nu1W7T6V8",
   "url": "https://zomiworshipcollective.com/lyrics/tamvei-pi/",
   "lyrics": [
@@ -24127,9 +9177,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Charles H. Gabriel",
-  "key": "A",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "Q7mZ4muleyo",
   "url": "https://zomiworshipcollective.com/lyrics/tang-sak-ni/",
   "lyrics": [
@@ -24157,9 +9204,6 @@ var EXTRA = [
   "artist": "Esther Sian",
   "sec": "all",
   "phuak": "Sian",
-  "key": "A (Numei)",
-  "bpm": 67,
-  "tsig": "4/4",
   "yt": "i99aRnxvzHE",
   "url": "https://zomiworshipcollective.com/lyrics/tawntung-itna-hong-nei/",
   "lyrics": [
@@ -24179,9 +9223,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "E (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "PBQIJFWVSvk",
   "url": "https://zomiworshipcollective.com/lyrics/teel-zaw-ing-phillip-ruth/",
   "lyrics": [
@@ -24226,9 +9267,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "R. Kelso Carter",
-  "key": "C",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "lfIj06j0YAQ",
   "url": "https://zomiworshipcollective.com/lyrics/thuciamna-pha-muang-ning/",
   "lyrics": [
@@ -24277,9 +9315,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Rody Za Lien Sing",
-  "key": "Ab (Numei)",
-  "bpm": 78,
-  "tsig": "4/4",
   "yt": "LK8Dv5xPTjA",
   "url": "https://zomiworshipcollective.com/lyrics/thuman-pasian/",
   "lyrics": [
@@ -24307,9 +9342,6 @@ var EXTRA = [
   "artist": "Piak Lian",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 137,
-  "tsig": "4/4",
   "yt": "GtTgKnrMi5s",
   "url": "https://zomiworshipcollective.com/lyrics/thunei-pasian/",
   "lyrics": [
@@ -24337,9 +9369,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Daniel Webster Whittle",
-  "key": "G",
-  "bpm": 72,
-  "tsig": "6/8",
   "yt": "rbqsiHO10XI",
   "url": "https://zomiworshipcollective.com/lyrics/thupha-guah-bang/",
   "lyrics": [
@@ -24371,9 +9400,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "D (Pasal)",
-  "bpm": 143,
-  "tsig": "4/4",
   "yt": "4X9KTqE9M7Y",
   "url": "https://zomiworshipcollective.com/lyrics/to-zeisu-nungta-hi/",
   "lyrics": [
@@ -24401,9 +9427,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "E (Pasal)",
-  "bpm": 62.5,
-  "tsig": "4/4",
   "yt": "Izx_Vin_4XY",
   "url": "https://zomiworshipcollective.com/lyrics/topa-ading-haksa-lo/",
   "lyrics": [
@@ -24431,9 +9454,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E (Numei)",
-  "bpm": 85,
-  "tsig": "4/4",
   "yt": "1DkPlvUwVQ0",
   "url": "https://zomiworshipcollective.com/lyrics/topa-aw-ka-lungdam-hi/",
   "lyrics": [
@@ -24461,9 +9481,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Thawng Kim",
-  "key": "D (Numei)",
-  "bpm": 82,
-  "tsig": "3/4",
   "yt": "-L39Z-JBRbw",
   "url": "https://zomiworshipcollective.com/lyrics/topa-aw-kong-muang-hi/",
   "lyrics": [
@@ -24491,9 +9508,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Carl Boberg",
-  "key": "G (Numei)",
-  "bpm": 74,
-  "tsig": "4/4",
   "yt": "JJr7WiNDQ9M",
   "url": "https://zomiworshipcollective.com/lyrics/topa-bangzah-in-lian/",
   "lyrics": [
@@ -24525,9 +9539,6 @@ var EXTRA = [
   "artist": "Khaipi",
   "sec": "all",
   "phuak": "Kim Pau, Khai Pi",
-  "key": "A (Pasal)",
-  "bpm": 144,
-  "tsig": "4/4",
   "yt": "y-yN9UJl1Yo",
   "url": "https://zomiworshipcollective.com/lyrics/topa-hoih-hi-khai-pi/",
   "lyrics": [
@@ -24555,9 +9566,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Cinpi",
-  "key": "D (Numei)",
-  "bpm": 69,
-  "tsig": "4/4",
   "yt": "_mmmnJEnyEM",
   "url": "https://zomiworshipcollective.com/lyrics/topa-hoih-hi/",
   "lyrics": [
@@ -24581,9 +9589,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Khen Mang",
-  "key": "E (Numei)",
-  "bpm": 132,
-  "tsig": "6/8",
   "yt": "2HyZAv5qVqI",
   "url": "https://zomiworshipcollective.com/lyrics/topa-hoih-hi-khen-mang/",
   "lyrics": [
@@ -24611,9 +9616,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Jenn Johnson, Jason Ingram, Ben Fielding, Ed Cash, Brian Johnson",
-  "key": "B (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "oB3oTqJr1Rs",
   "url": "https://zomiworshipcollective.com/lyrics/topa-hoihna-goodness-of-god/",
   "lyrics": [
@@ -24641,9 +9643,6 @@ var EXTRA = [
   "artist": "Khaipi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "E",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "ncIDArGevUQ",
   "url": "https://zomiworshipcollective.com/lyrics/topa-itna-khaipi/",
   "lyrics": [
@@ -24671,9 +9670,6 @@ var EXTRA = [
   "artist": "Esther (Sian Ki Cing)",
   "sec": "all",
   "phuak": "David Suum",
-  "key": "D (Numei)",
-  "bpm": 132,
-  "tsig": "4/4",
   "yt": "9OQYFFM2Ofw",
   "url": "https://zomiworshipcollective.com/lyrics/topa-ka-phat-ding-a/",
   "lyrics": [
@@ -24701,9 +9697,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "E",
-  "bpm": 57,
-  "tsig": "4/4",
   "yt": "DsmeAUXlM_o",
   "url": "https://zomiworshipcollective.com/lyrics/topa-na-khephung-ah/",
   "lyrics": [
@@ -24748,9 +9741,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Daniel Webster Whittle",
-  "key": "G (Pasal)",
-  "bpm": 80,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/topa-sungah-thahat-un/",
   "lyrics": [
    [
@@ -24777,9 +9767,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Fanny Crosby, Ida S. Taylor, William A. Ogden",
-  "key": "C (Pasal)",
-  "bpm": 72,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/topa-tawh-ton-khawm-in/",
   "lyrics": [
    [
@@ -24806,9 +9793,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "F (Numei)",
-  "bpm": 63,
-  "tsig": "4/4",
   "yt": "ruEcwsqIZZs",
   "url": "https://zomiworshipcollective.com/lyrics/topa-nang-lo-in/",
   "lyrics": [
@@ -24832,9 +9816,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "G (Pasal)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "1gdSQjKzpHM",
   "url": "https://zomiworshipcollective.com/lyrics/topa-inn/",
   "lyrics": [
@@ -24862,9 +9843,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "B (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "55cxV1-SwpI",
   "url": "https://zomiworshipcollective.com/lyrics/topan-sem-thei-hi-huhpa-kha-siangtho-album/",
   "lyrics": [
@@ -24892,9 +9870,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "D (Pasal)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "3_GaAxx9HIw",
   "url": "https://zomiworshipcollective.com/lyrics/topan-semthei-hi/",
   "lyrics": [
@@ -24922,9 +9897,6 @@ var EXTRA = [
   "artist": "Vung Hoih",
   "sec": "all",
   "phuak": "CS Sangpi",
-  "key": "C (Numei)",
-  "bpm": 159,
-  "tsig": "6/8",
   "yt": "hFJLfnnT0WQ",
   "url": "https://zomiworshipcollective.com/lyrics/topan-thei/",
   "lyrics": [
@@ -24948,9 +9920,6 @@ var EXTRA = [
   "artist": "Agape Family Gospel",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "D (Numei)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "4PkjG4EtIVw",
   "url": "https://zomiworshipcollective.com/lyrics/tu-ciang-dong/",
   "lyrics": [
@@ -24978,9 +9947,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "E (Pasal)",
-  "bpm": 78,
-  "tsig": "4/4",
   "yt": "DFrmczK-GWU",
   "url": "https://zomiworshipcollective.com/lyrics/tu-leh-a-tawntung/",
   "lyrics": [
@@ -25008,9 +9974,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "G (Pasal)",
-  "bpm": 64,
-  "tsig": "4/4",
   "yt": "JRvg_mRqdXE",
   "url": "https://zomiworshipcollective.com/lyrics/tua-itna-khual-pi/",
   "lyrics": [
@@ -25038,9 +10001,6 @@ var EXTRA = [
   "artist": "Dove Quartet",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "E (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "d5rND1a2mdY",
   "url": "https://zomiworshipcollective.com/lyrics/tua-sisan/",
   "lyrics": [
@@ -25068,9 +10028,6 @@ var EXTRA = [
   "artist": "FEMC Worship",
   "sec": "all",
   "phuak": "Sian",
-  "key": "D",
-  "bpm": 68,
-  "tsig": "4/4",
   "yt": "srOoXlv5THY",
   "url": "https://zomiworshipcollective.com/lyrics/tuam-it/",
   "lyrics": [
@@ -25102,9 +10059,6 @@ var EXTRA = [
   "artist": "Piak Lian",
   "sec": "all",
   "phuak": "Israel Houghton, Joth Hunt",
-  "key": "A# (Pasal)",
-  "bpm": 170,
-  "tsig": "6/8",
   "yt": "Fwk6v9AMlUk",
   "url": "https://zomiworshipcollective.com/lyrics/tuam-zo/",
   "lyrics": [
@@ -25145,9 +10099,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E (Numei)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "EYfEjNNNQRY",
   "url": "https://zomiworshipcollective.com/lyrics/tunglam-ka-ettoh-leh/",
   "lyrics": [
@@ -25188,9 +10139,6 @@ var EXTRA = [
   "artist": "Ruth Huaino Piang",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "C (Numei)",
-  "bpm": 60,
-  "tsig": "4/4",
   "yt": "4YyhXbPE-fc",
   "url": "https://zomiworshipcollective.com/lyrics/tuun-nunnem-ruth-huaino/",
   "lyrics": [
@@ -25214,9 +10162,6 @@ var EXTRA = [
   "artist": "Suih Lun",
   "sec": "all",
   "phuak": "CS Sangpi",
-  "key": "E (Numei)",
-  "bpm": 150,
-  "tsig": "4/4",
   "yt": "ZUq0P-h28xs",
   "url": "https://zomiworshipcollective.com/lyrics/tuunnu-aw-lungdam-ing/",
   "lyrics": [
@@ -25244,9 +10189,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E (Numei)",
-  "bpm": 84,
-  "tsig": "4/4",
   "yt": "pyR2L4wSh8A",
   "url": "https://zomiworshipcollective.com/lyrics/tuuno-pawipi-galhiam/",
   "lyrics": [
@@ -25274,9 +10216,6 @@ var EXTRA = [
   "artist": "Khual Pi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "D (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "yt": "Yr-NfWd_XNo",
   "url": "https://zomiworshipcollective.com/lyrics/um-ing-sang-ing/",
   "lyrics": [
@@ -25325,9 +10264,6 @@ var EXTRA = [
   "artist": "Hosanna Worship",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E (Numei)",
-  "bpm": 64,
-  "tsig": "3/4",
   "yt": "lZKhFdRdLBU",
   "url": "https://zomiworshipcollective.com/lyrics/van-hauhna-kei-a-hi-zo/",
   "lyrics": [
@@ -25355,9 +10291,6 @@ var EXTRA = [
   "artist": "Khaipi",
   "sec": "all",
   "phuak": "Khaipi",
-  "key": "G (Pasal)",
-  "bpm": 72,
-  "tsig": "4/4",
   "yt": "dDVi4ysSXHc",
   "url": "https://zomiworshipcollective.com/lyrics/vanglian-khut/",
   "lyrics": [
@@ -25402,9 +10335,6 @@ var EXTRA = [
   "artist": "Thang Tawng",
   "sec": "all",
   "phuak": "Sian",
-  "key": "C (Pasal)",
-  "bpm": 120,
-  "tsig": "4/4",
   "yt": "l7uctkYKBj4",
   "url": "https://zomiworshipcollective.com/lyrics/vanglian-pasian-thang-tawng/",
   "lyrics": [
@@ -25436,9 +10366,6 @@ var EXTRA = [
   "artist": "Ningmuanching",
   "sec": "all",
   "phuak": "T. Pumkhothang",
-  "key": "C# (Numei)",
-  "bpm": 76,
-  "tsig": "4/4",
   "yt": "P_agWGaqtqs",
   "url": "https://zomiworshipcollective.com/lyrics/vanglian-pen/",
   "lyrics": [
@@ -25487,9 +10414,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "James M. Blank",
-  "key": "G",
-  "bpm": 164,
-  "tsig": "4/4",
   "yt": "WXwTyjEg_4E",
   "url": "https://zomiworshipcollective.com/lyrics/vantungah-min-hong-sap-laitak/",
   "lyrics": [
@@ -25534,9 +10458,6 @@ var EXTRA = [
   "artist": "Rody Za Lien Sing",
   "sec": "all",
   "phuak": "CK Khai",
-  "key": "F# (Numei)",
-  "bpm": 57,
-  "tsig": "4/4",
   "yt": "z_06M3Yt6TQ",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-hi/",
   "lyrics": [
@@ -25568,9 +10489,6 @@ var EXTRA = [
   "artist": "Sangpi",
   "sec": "all",
   "phuak": "Khual Pi",
-  "key": "E (Pasal)",
-  "bpm": 60,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-itna/",
   "lyrics": [
    [
@@ -25593,9 +10511,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "George D. Mackay",
-  "key": "C (Pasal)",
-  "bpm": 70,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-ka-lungsim-in-ka-deih/",
   "lyrics": [
    [
@@ -25626,9 +10541,6 @@ var EXTRA = [
   "artist": "Hlimhlimi",
   "sec": "all",
   "phuak": "Phillip Piang",
-  "key": "E (Numei)",
-  "bpm": 62,
-  "tsig": "4/4",
   "yt": "2jglyCFcmDk",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-kei-a-ding/",
   "lyrics": [
@@ -25664,9 +10576,6 @@ var EXTRA = [
   "artist": "Siannuam",
   "sec": "all",
   "phuak": "Muang Pi",
-  "key": "F# (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "3THjp3HNHTw",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-khephung/",
   "lyrics": [
@@ -25711,9 +10620,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Galhiam",
-  "key": "E",
-  "bpm": 84,
-  "tsig": "3/4",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-lo-buang/",
   "lyrics": [
    [
@@ -25740,9 +10646,6 @@ var EXTRA = [
   "artist": "Mung & Nem",
   "sec": "all",
   "phuak": "Sian",
-  "key": "D",
-  "bpm": 60.5,
-  "tsig": "4/4",
   "yt": "FMV8IC-mGaI",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-lungtang/",
   "lyrics": [
@@ -25787,9 +10690,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Lydia Baxter",
-  "key": "G",
-  "bpm": 86,
-  "tsig": "4/4",
   "yt": "sIHMX_VoJbw",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-min-manpha-na-la-in/",
   "lyrics": [
@@ -25821,9 +10721,6 @@ var EXTRA = [
   "artist": "",
   "sec": "all",
   "phuak": "Darlene Zschech, Israel Houghton",
-  "key": "D (Numei)",
-  "bpm": 105,
-  "tsig": "4/4",
   "yt": "Akx4NwDeTI4",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-min-sung-in-jesus-name/",
   "lyrics": [
@@ -25855,9 +10752,6 @@ var EXTRA = [
   "artist": "Joy Nuam",
   "sec": "all",
   "phuak": "CK Kham",
-  "key": "D (Numei)",
-  "bpm": 78,
-  "tsig": "4/4",
   "yt": "qdxdC2IfJvw",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-om-hi/",
   "lyrics": [
@@ -25923,9 +10817,6 @@ var EXTRA = [
   "artist": "Sian Music",
   "sec": "all",
   "phuak": "Sian",
-  "key": "B (Pasal)",
-  "bpm": 114,
-  "tsig": "4/4",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-suah-lungdamna/",
   "lyrics": [
    [
@@ -25956,9 +10847,6 @@ var EXTRA = [
   "artist": "Phillip + Ruth",
   "sec": "all",
   "phuak": "John W. Work Jr",
-  "key": "D# (Pasal)",
-  "bpm": 125,
-  "tsig": "4/4",
   "yt": "DQe69Gce2YE",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-suahna-go-tell-it-on-the-mountains/",
   "lyrics": [
@@ -25986,9 +10874,6 @@ var EXTRA = [
   "artist": "Esther (Sian Ki Cing)",
   "sec": "all",
   "phuak": "Stuart Townend, Keith Getty",
-  "key": "Eb (Numei)",
-  "bpm": 66,
-  "tsig": "3/4",
   "yt": "mj9BQ3MsNRY",
   "url": "https://zomiworshipcollective.com/lyrics/zeisu-sung-bek-in-christ-alone/",
   "lyrics": [
@@ -26032,9 +10917,6 @@ var EXTRA = [
   "artist": "Sanboih Music",
   "sec": "all",
   "phuak": "Sanboih",
-  "key": "B (Numei)",
-  "bpm": 65,
-  "tsig": "4/4",
   "yt": "xtPM_UB9oQ8",
   "url": "https://zomiworshipcollective.com/lyrics/zeisun-sem-thei/",
   "lyrics": [
@@ -26066,9 +10948,6 @@ var EXTRA = [
   "artist": "Worship Lounge",
   "sec": "all",
   "phuak": "Thang Tawng",
-  "key": "A (Pasal)",
-  "bpm": 105,
-  "tsig": "4/4",
   "yt": "Mu3RVxizUqI",
   "url": "https://zomiworshipcollective.com/lyrics/zion-suangpi/",
   "lyrics": [
