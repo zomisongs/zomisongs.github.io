@@ -25,4 +25,5 @@ npm run build   # outputs dist/
 ## Deploy
 
 Pushing to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
-Live site: https://ensuanmunglian-creator.github.io/zomi-worship-collective/
+
+Live site: https://zomisongs.github.io/
