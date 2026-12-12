@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
-// GitHub Pages serves the site under /zomi-worship-collective/
+// GitHub Pages serves the site at the root of https://zomisongs.github.io/
 export default defineConfig({
-  base: '/zomi-worship-collective/',
+  base: '/',
   plugins: [vue()]
 })
