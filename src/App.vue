@@ -9,7 +9,7 @@
         <button type="button" class="heart" :class="{ on: favs.has(currentSong.id) }"
           :aria-pressed="favs.has(currentSong.id)"
           :aria-label="favs.has(currentSong.id) ? 'Na deih te pan lakhia in' : 'Na deih te ah koih in'"
-          @click="toggleFav(currentSong.id)">{{ favs.has(currentSong.id) ? '♥' : '♡' }}</button>
+          @click="toggleFav(currentSong)">{{ favs.has(currentSong.id) ? '♥' : '♡' }}</button>
       </div>
     </header>
 
@@ -26,13 +26,13 @@
       </div>
 
       <div class="songactions">
-        <button v-if="currentSong.yt && !showVideo" type="button" class="bigbtn" @click="showVideo = true">▶ Video</button>
+        <button v-if="currentSong.yt && !showVideo" type="button" class="bigbtn" @click="openVideo">▶ Video</button>
         <div v-if="currentSong.yt && showVideo" class="video-wrap">
           <iframe :src="'https://www.youtube.com/embed/' + currentSong.yt + '?autoplay=1&rel=0'"
             :title="currentSong.title + ' video'"
             allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
         </div>
-        <a v-if="!currentSong.yt" class="bigbtn ghost" target="_blank" rel="noopener"
+        <a v-if="!currentSong.yt" class="bigbtn ghost" target="_blank" rel="noopener" @click="trackVideo(currentSong)"
           :href="'https://www.youtube.com/results?search_query=' + encodeURIComponent(currentSong.title + ' ' + (currentSong.artist || ''))">▶ Video YouTube ah zong in</a>
         <button type="button" class="bigbtn ghost" @click="copyLyrics">La Thu Copy In</button>
         <a class="origin" :href="currentSong.url" target="_blank" rel="noopener">Original la page →</a>
@@ -116,6 +116,7 @@
 <script setup>
 import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
 import { CATALOG, ARTISTS } from './data/songs.js'
+import { trackSongOpen, trackSearch, trackVideo, trackFavorite, trackCopy } from './analytics.js'
 
 const norm = (s) => (s || '').toLowerCase().replace(/[’‘]/g, "'")
 // Sökindex byggs en gång: titel, artist och låttext
@@ -162,6 +163,7 @@ function setView(v) {
   window.scrollTo(0, 0)
 }
 function onSearchInput() {
+  trackSearch(query.value)
   if (query.value.trim() && view.value === 'artists') {
     view.value = 'songs'
     selectedArtist.value = null
@@ -176,10 +178,11 @@ function showToast(msg) {
   clearTimeout(toastTimer)
   toastTimer = setTimeout(() => { toastMsg.value = '' }, 2200)
 }
-function toggleFav(id) {
+function toggleFav(song) {
+  const id = song.id
   const next = new Set(favs.value)
-  if (next.has(id)) { next.delete(id); showToast('Na deih te pan ki lakhia hi') }
-  else { next.add(id); showToast('Na deih te ah ki koih hi ♥') }
+  if (next.has(id)) { next.delete(id); showToast('Na deih te pan ki lakhia hi'); trackFavorite(song, false) }
+  else { next.add(id); showToast('Na deih te ah ki koih hi ♥'); trackFavorite(song, true) }
   favs.value = next
   localStorage.setItem('zomi-favs', JSON.stringify([...next]))
 }
@@ -189,7 +192,12 @@ function openSong(id) {
   savedScroll = window.scrollY
   currentSong.value = s
   showVideo.value = false
+  trackSongOpen(s)
   nextTick(() => window.scrollTo(0, 0))
+}
+function openVideo() {
+  showVideo.value = true
+  if (currentSong.value) trackVideo(currentSong.value)
 }
 function closeSong() {
   currentSong.value = null
@@ -204,7 +212,7 @@ async function copyLyrics() {
   const s = currentSong.value
   if (!s) return
   const text = s.title + '\n' + (s.lyrics || []).map((p) => p[0] + '\n' + p[1]).join('\n\n')
-  try { await navigator.clipboard.writeText(text); showToast('La thu copy ki zo hi ✓') }
+  try { await navigator.clipboard.writeText(text); showToast('La thu copy ki zo hi ✓'); trackCopy(s) }
   catch { showToast('Copy theih lo hi') }
 }
 function onKey(e) { if (e.key === 'Escape' && currentSong.value) closeSong() }
