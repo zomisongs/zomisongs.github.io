@@ -1,22 +1,24 @@
 :root {
   color-scheme: light dark;
-  --bg: #faf8f4;
+  --bg: #f6f3ea;
   --surface: #ffffff;
   --text: #1c1a17;
   --muted: #5f594f;
   --border: #e3ddd2;
-  --accent: #14534a;
+  --accent: #14532d;
+  --gold: #b8860b;
   --on-accent: #ffffff;
   --heart: #b3261e;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #16140f;
-    --surface: #211e18;
+    --bg: #0e1a12;
+    --surface: #18261c;
     --text: #f2ede3;
     --muted: #b8b0a0;
     --border: #3a352b;
-    --accent: #7fc9b8;
+    --accent: #8fd0a5;
+    --gold: #e3b341;
     --on-accent: #0d2b25;
     --heart: #ff8a80;
   }
@@ -25,7 +27,11 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: var(--bg);
+  background:
+    radial-gradient(circle, rgba(255,255,255,.9) 1.2px, transparent 1.6px) 0 0/90px 90px,
+    radial-gradient(circle, rgba(255,255,255,.55) 1px, transparent 1.4px) 35px 45px/130px 130px,
+    var(--bg);
+  background-attachment: fixed;
   color: var(--text);
   font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 17px;
@@ -43,7 +49,9 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   border-bottom: 1px solid var(--border);
   padding: 12px 0 10px;
 }
-.brand { margin: 0 0 10px; font-family: Lora, Georgia, serif; font-size: 1.25rem; font-weight: 700; }
+.brand { margin: 0 0 10px; font-family: Lora, Georgia, serif; font-size: 1.25rem; font-weight: 700; color: var(--accent); }
+.xmas { color: var(--heart); font-size: .95rem; font-style: italic; white-space: nowrap; }
+.topbar { border-bottom: 3px solid var(--gold) !important; }
 .searchbar { position: relative; display: flex; }
 .searchbar input {
   flex: 1; min-height: 56px; width: 100%;

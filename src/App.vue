@@ -44,7 +44,7 @@
   <div v-else>
     <header class="topbar">
       <div class="wrap topbar-in">
-        <p class="brand">Zomi Worship Collective</p>
+        <p class="brand">🎄 Zomi Worship Collective <span class="xmas">Merry Christmas</span></p>
         <form class="searchbar" role="search" @submit.prevent>
           <input ref="searchInput" v-model="query" type="search" inputmode="search"
             placeholder="La min, la sa, la thu zong in…" aria-label="La zong in"
