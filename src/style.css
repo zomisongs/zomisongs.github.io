@@ -140,3 +140,7 @@ footer a, .origin { color: var(--accent); }
   max-width: calc(100vw - 32px); text-align: center; z-index: 20;
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+.keyline { color: var(--muted); margin: 2px 0 14px; }
+.keyline strong { color: var(--accent); }
+.keybadge { color: var(--gold); font-weight: 700; margin-left: 8px; white-space: nowrap; }

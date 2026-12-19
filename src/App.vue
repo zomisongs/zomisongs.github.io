@@ -17,6 +17,7 @@
       <h1>{{ currentSong.title }}</h1>
       <p class="by" v-if="currentSong.artist">{{ currentSong.artist }}</p>
       <p class="by" v-if="currentSong.phuak">Phuak: {{ currentSong.phuak }}</p>
+      <p class="keyline" v-if="currentSong.key">🎸 Achord: <strong>{{ currentSong.key }}</strong></p>
 
       <div class="lyrics" :style="{ fontSize: lyricSize + 'rem' }">
         <template v-for="(part, i) in currentSong.lyrics" :key="i">
@@ -77,7 +78,7 @@
             <button type="button" class="songrow" @click="openSong(song.id)">
               <span class="songtext">
                 <span class="songtitle">{{ song.title }}</span>
-                <span class="songartist" v-if="song.artist">{{ song.artist }}</span>
+                <span class="songartist" v-if="song.artist || song.key">{{ song.artist }}<span v-if="song.key" class="keybadge">🎸 {{ song.key }}</span></span>
               </span>
               <span v-if="favs.has(song.id)" class="rowheart" aria-label="Na deih la">♥</span>
               <span class="chev" aria-hidden="true">›</span>
