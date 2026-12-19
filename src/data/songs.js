@@ -24,7 +24,8 @@ var SONGS = [
     "Verse 4",
     "Hong hehpihna thupha bel in\nLeitung hong uk ding hi\nA minthang siang-tho hong itna\nMi khempeuh theisak hi\nMi khempeuh theisak hi\nMi khem, Mi khem, peuh theisak hi"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 2,
@@ -51,7 +52,8 @@ var SONGS = [
     "Bridge (x2)",
     "Khuamial sungah khua hong vak zo\nGumpa hang in, tu'n khua mu zo\nHencipna pan hong khah khia zo\nGumpa hang in, tu'n suakta zo"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 3,
@@ -78,7 +80,8 @@ var SONGS = [
     "Verse 3",
     "Betlen khua ah hong pai in\nNote'n zong hong en ve un\nKhazih Kumpi khukdin in\nNote'n zong hong phat pih un"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 4,
@@ -109,7 +112,8 @@ var SONGS = [
     "Verse 4",
     "Zeisu in zawhna tawh hong paisuk ciang\nPengkul aw tawh hong pai ding hi\nAmah'n a aw tawh keimah hong sam ding\n'Ka kiang om in' hong ci ding hi"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 5,
@@ -136,7 +140,8 @@ var SONGS = [
     "Bridge x4",
     "Lungdam ing Topa\nNang tung lungdam ing\nLungkim ing Topa\nNang sung lungkim ing"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 6,
@@ -163,7 +168,8 @@ var SONGS = [
     "Verse 3",
     "Hi hi hong hon ding Pa\nTuni'n kong dawn uh… hi\nZeisu Topa na… min thang tawn… tung ta hen\nPa Pasian deih thu\nMi bang in hong piang ta"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 7,
@@ -190,7 +196,8 @@ var SONGS = [
     "Verse 2",
     "Ka nunna ka leh et kik ciang'n\nNa khutma vive mu kik ing\nKa mailam hunte khempeuh\nNa khut sung a vekpi'n om hi"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 8,
@@ -217,7 +224,8 @@ var SONGS = [
     "Bridge",
     "Nang na siangtho hi\nNang na minthang hi\nNang kong phat ding hi\nNang na kilawm hi\nTawntung kumpipa\nNang kong bia ding hi"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 9,
@@ -240,7 +248,8 @@ var SONGS = [
     "Verse 2",
     "Lungzinna leh nat leh satna'n\nLummei bang hong tuam zel hang\nKa lungdam hun, ka cidam hun\nSim zawh loh tam zaw ee\nKa tuah thute tel zo lo in\nKhitui ka nul zel hang\nNa gelnate a sia om ngei kei\nLungdam na ding vive hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 10,
@@ -267,7 +276,8 @@ var SONGS = [
     "Verse 4",
     "Dai dide, zan siangtho\nAksipi'n hong taan hen\nVantung mite bang in ah\nSa un Kumpi phatna la\nHong Honpa hong suak hi\nHong Honpa hong suak hi"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 11,
@@ -294,7 +304,8 @@ var SONGS = [
     "Bridge",
     "Na thilbawl zia lam dang hi\nNa pilna sui vual hilo\nNa thupina a phuang uh\nNa khutsuak te'n\nTopa aw, Nang bang kua dang omlo"
    ]
-  ]
+  ],
+  "key": "C# (Numei)"
  },
  {
   "id": 12,
@@ -371,7 +382,8 @@ var SONGS = [
     "Bridge",
     "Nang bang a hoih Pasian\nNang bang a lian Pasian\nNang bang Pasian adang omkei\nNa min hong pahtawi ung\nNa min hong lian sak ung\nNang bang Pasian adang omkei"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 15,
@@ -394,7 +406,8 @@ var SONGS = [
     "Bridge",
     "Na deihte ken deih\nNa gente ken um\nNang beelseek Pa\nTo Zeisu nang thu hing"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 16,
@@ -417,7 +430,8 @@ var SONGS = [
     "Bridge",
     "Nisim nong piak, ka cidamna\nSum leh paai tawh lei zo kei ning\nNisim nong piak, ka lungnopna\nHih leitung hong piak theih hi kei"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 17,
@@ -465,7 +479,8 @@ var SONGS = [
     "Bridge",
     "Khasiangtho hong ki bua aw\nNa vangliatna hong musak aw\nKhasiangtho kei hong lawng aw\nKa khamit te hong honsak aw"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 19,
@@ -492,7 +507,8 @@ var SONGS = [
     "Chorus 2",
     "Hong it ing Zeisu, hong it ing Zeisu\nNuam sing Zeisu, kei nong hot zen zen\nTua ni zingsang hong tung pak leh ut sing\nHong it ing Zeisu, nang zong kei nong it hi\nHong it ing Zeisu, nang zong kei nong it hi"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 20,
@@ -523,7 +539,8 @@ var SONGS = [
     "Tag",
     "Phat ding pahtawi ding, kilawm Tuuno Zeisu\nPhat ding pahtawi ding, kilawm Zeisu\nPhat ding pahtawi ding, kilawm Tuuno Zeisu\nPhat ding pahtawi ding, kilawm Zeisu"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 21,
@@ -593,7 +610,8 @@ var SONGS = [
     "Tags x2",
     "Adang na khempeuh te, hong piakthuah ding hi\nAdang na khempeuh te, hong piakthuah ding hi"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 24,
@@ -624,7 +642,8 @@ var SONGS = [
     "Tag",
     "Hampha zenmah singmaw, hampha zensing\nHampha zenmah singmaw, hampha lua ing"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 25,
@@ -651,7 +670,8 @@ var SONGS = [
     "Bridge",
     "Nang a ding a haksa\nNa khat bek zong om kei\nSeplah a nei lo Pasian\nA piang theilo nate\nA pian theih loh laitak\nA piang sak thei ka Pasian"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 26,
@@ -678,7 +698,8 @@ var SONGS = [
     "Bridge x2",
     "Nang bang a thahat om kei\nNang bang a vanglian om kei\nNang bang Pasian dang om nawn kei\nA dang om kei\nNang bang a hoih dang om kei\nNang bang a ki lawm om kei\nNang bang Pasian dang om nawn kei\nA dang om kei"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 27,
@@ -709,7 +730,8 @@ var SONGS = [
     "Bridge x4",
     "Halle…Halle… Hallelujah\nHalle…Halle… Hallelujah\nHalle…Halle… Hallelujah\nHalle…Halle… Hallelujah"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 28,
@@ -732,7 +754,8 @@ var SONGS = [
     "Bridge",
     "Ka Kumpipa, Ka Kumpipa\nZeisu ka Kumpipa, Zeisu ka Kumpipa"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 29,
@@ -759,7 +782,8 @@ var SONGS = [
     "Bridge",
     "A hatlo mite tun thahat zo ta\nA damlo mite'n damna ngah zo ta\nA suakta lo te tun suakta zo ta\nAw khasiangtho in na hong sep ciang\nDawite kihem khia guallel in tai kek ta\nHaksat buaina te tun tuisuak ta\nThuumna tauna te tun phatna'n kikhek\nShekinah vangliatna'n hong tuam ciang"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 30,
@@ -811,7 +835,8 @@ var SONGS = [
     "Bridge x3",
     "Sa ni hallelujah, sa ni hallelujah\nSa ni hallelujah, Tuuno gualzo khin zo\nSa ni hallelujah, sa ni hallelujah\nSa ni hallelujah, Tuuno gualzo khin zo"
    ]
-  ]
+  ],
+  "key": "Ab (Numei)"
  },
  {
   "id": 32,
@@ -860,7 +885,8 @@ var SONGS = [
     "Bridge",
     "Na kammal ka galhiam hoih pen\nNa thu in ka zuih ding lampi\nNa min in ka gualzawhna hi\nKa hatna hi"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 34,
@@ -884,7 +910,6 @@ var SONGS = [
   ]
  }
 ];
-
 var EXTRA = [
  {
   "id": 35,
@@ -911,7 +936,8 @@ var EXTRA = [
     "Verse 3",
     "Nang na lian hi, na thuman hi\nNang tawh ki bang omlo hi\nNong lahsa thu lamdang te hang\nKa dai om mawk thei kei hi"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 36,
@@ -938,7 +964,8 @@ var EXTRA = [
     "Bridge x2",
     "Nang hang'n tun man nei tangh\nNong it ka tel sem ciang\nKa hamphat lam ki phawk ingh\nNang hang'n suakta zo tangh\nNong it ka muh sem ciang'n\nKa lungdamna khang sem"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 37,
@@ -965,7 +992,8 @@ var EXTRA = [
     "Bridge x4",
     "Leitung khempeuh Nang na uk hi\nKa hihna teng Nang kong pia hi\nKa lungsim khempeuh Nang bek kong it hi"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 38,
@@ -988,7 +1016,8 @@ var EXTRA = [
     "Chorus",
     "Na khempeuh hih thei hi\nNa khempeuh sem thei hi\nNa khempeuhte, piang sak in Na uk hi\nNang kong pahtawi den ding\nTopa Na hoih den hi\nNisim naisim, hong phat in kong bia ding\nA hoih pen Zeisu"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 39,
@@ -1032,7 +1061,8 @@ var EXTRA = [
     "Chorus",
     "Phat phat ning ka hu tawp dong in\nNong itna thute sut sut ning\nIt bang lo kei lel Nong it a\nNa sisan tawh Nong tan\nNong gupna thute gen khia ning\nZeisu ka neih man nuam lua ing\nTul ngeilo Nong hehpihna\nA lianpen itna tawh kei nong it hi"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 41,
@@ -1059,7 +1089,8 @@ var EXTRA = [
     "Verse 3",
     "Hong pai in la Amah ki kem sak\nMawhna maisak, damsak ding\nNang dah, lungkhamna hong sang ding hi\nZeisu'n nang zong hong it hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 42,
@@ -1086,7 +1117,8 @@ var EXTRA = [
     "Chorus",
     "Zekai cih om ngei lo\nLaplah cih om ngei lo\nHong len den, vanglian a khut tawh\nHong nusia ngei lo hi\nHong taisan ngei lo hi\nHong manghilh ngei lo hi\nNisim in"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 43,
@@ -1161,7 +1193,8 @@ var EXTRA = [
     "Verse 4",
     "A sang pen dong ka kah nuam hi\nVangliatna taang ka mu nuam hi\nVantung ka muh dong Topa aw\nA sangzaw ah hong pi to aw"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 46,
@@ -1188,7 +1221,8 @@ var EXTRA = [
     "Tag",
     "Tawntung nunna ka ngahna\nTawntung dikna ka ngahna\nAw vanglian mah si Zeisu sisan\nAw lamdang mah si Zeisu sisan"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 47,
@@ -1219,7 +1253,8 @@ var EXTRA = [
     "Bridge 2 x3",
     "A zah sagih thupha ka ngah zo\nA zah sagih thupha ka ngah zo\nZeisu hang in, a zah sagih, thupha ngah zo ing"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 48,
@@ -1250,7 +1285,8 @@ var EXTRA = [
     "Verse 4",
     "Na hehpihna toh hih ciang kong tung\nMailam ka nunna hong zang toto aw\nLumbang hong sung den aw\nAbraham bang in\nMite ading thupha hong hi sak aw"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 49,
@@ -1281,7 +1317,8 @@ var EXTRA = [
     "Verse 4",
     "Koimun peuh ah ka om zong in\nHon pina khut, a muanhuai hi\nKeimah hatna zaw muan ding, a omlou e\nAmah hatna, a muanhuai pen hi zaw"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 50,
@@ -1308,7 +1345,8 @@ var EXTRA = [
     "Bridge",
     "Gualzawhna pen Zeisu, Nang a hi\nGualzawhna pen Zeisu, Nang hang hi"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 51,
@@ -1335,7 +1373,8 @@ var EXTRA = [
     "Verse 3",
     "Ka hu tawpna tawh Amah phat ning\nSihna ka zawh man in ah\nAmah phat ning a tawntung in ah\nKen sasa ning hih la"
    ]
-  ]
+  ],
+  "key": "C"
  },
  {
   "id": 52,
@@ -1362,7 +1401,8 @@ var EXTRA = [
     "Chorus 2",
     "Aman nang hong kem\nAman nang hong len\nA muanhuai ama khut tawh\nAman tha hong guan\nLungkia ken ka ta hong ci hi\nNang mah tawh kong om khawm den\nA tawntung"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 53,
@@ -1389,7 +1429,8 @@ var EXTRA = [
     "Tag",
     "Zeisu tawh na ki sukkhak nak leh\nKi lamdang ding"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 54,
@@ -1416,7 +1457,8 @@ var EXTRA = [
     "Chorus x2",
     "Hih simlei ka nuntak sung\nBang bang piang bang thu bang la piang zong\nLungmuang khamuang in kei nong ompih den\nThusia, lasia, lungkham, mangbatnate pan in\nKei nong ompih, a tawntung\nKei nong ompih, a tawntung in"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 55,
@@ -1451,7 +1493,8 @@ var EXTRA = [
     "Chorus 2",
     "Aw a lamdang e, aw a hon telna\nKipak in nuamna lasa ni\nKhovel in a phawkloh\nMi ihi zong in\nA hontel na a lamdang e"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 56,
@@ -1482,7 +1525,8 @@ var EXTRA = [
     "Verse 4",
     "Pasian minthang sem sem hen\nPasian gam zai sem sem hen\nVantung nopna mikim sungah hong tung hen\nTua lamdang lungnopna\nI gualzawhna la ngaih pen\nLeitung mimal tungah hong ki zeel ta hen"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 57,
@@ -1530,7 +1574,8 @@ var EXTRA = [
     "Verse 2",
     "Tuk hun anlak hunte lamdang si e\nVantung aksi nite zong e\nKa lungsim hong khoih kha a lamdang pen in\nHih ka phawk thak hong itna thu hi"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 59,
@@ -1553,7 +1598,8 @@ var EXTRA = [
     "Bridge",
     "Nang kong bia hi Topa\nNong neihsa ka hi\nKa nuntakna khempeuh\nNang ma khut sung om hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 60,
@@ -1580,7 +1626,8 @@ var EXTRA = [
     "Verse 3",
     "Ka pillohna, ka siamloh na\nKa khialhna tampi takte\nItna tawh nong maisak hi\nHoih loh pi mah, siamlo pi mah cinglo pi mah\nTualniam pen kei nong phawk se\nTopa aw, nong itna lamdang hi"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 61,
@@ -1619,7 +1666,8 @@ var EXTRA = [
     "Bridge",
     "Amin siang phat un, aw\nAmin siang phat un, aw\nAmin siang phat un, aw\nAmin siang phat un, aw\nAmin siang phat un, aw\nAmin siang phat un, aw\nAmin siang phat un, aw"
    ]
-  ]
+  ],
+  "key": "Ab (Numei)"
  },
  {
   "id": 62,
@@ -1654,7 +1702,8 @@ var EXTRA = [
     "Chorus 2",
     "Khris Topa hi,\nAmin siang phat tawntung ni\n“Vanglian minthang”\nA tawntung'n tangko ni\n“Vanglian minthang”\nA tawntung'n tangko ni"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 63,
@@ -1685,7 +1734,8 @@ var EXTRA = [
     "Verse 4",
     "Hi gam lungdamna thu, leitung mun khempeuh ah\nGen khit mateng bei na hong pianglo ding\nKi pum piak na nei in, deihsakna tawh sem ni\nHehpihna kong khak ma in zo meng ni"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 64,
@@ -1720,7 +1770,8 @@ var EXTRA = [
     "Bridge",
     "Bangzah tak, manpha hiam\nZeisu si in vangliatna nei\nBangzah tak, manpha hiam\nZeisu si in vangliatna nei"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 65,
@@ -1739,7 +1790,8 @@ var EXTRA = [
     "Chorus",
     "Bangmah kisam nawn lo\nBangmah kisam nawn lo\nZeisu om leh, kicing hi\nBangmah kisam nawn lo\nBangmah kisam nawn lo\nZeisu om leh, piang thei hi\nNa khempeuh piang thei hi"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 66,
@@ -1762,7 +1814,8 @@ var EXTRA = [
     "Verse 2",
     "Ka tel zawh loh thu leh la om zong\nZeisu nang kong muang veve ding\nA piang na khempeuh te sung pan\nLungdam kong koh ding mu veve ing\nA piang na khempeuh te sung pan\nLungdam kong koh ding mu veve ing"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 67,
@@ -1789,7 +1842,8 @@ var EXTRA = [
     "Verse 3",
     "Thuman'na cing hi, tawlnga khin hi\nHong honpa sung lung, nuamin ka om hi\nVil kawm ngakkawm in, ka ento hi\nAma hoihna it-na hong dim hi"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 68,
@@ -1816,7 +1870,8 @@ var EXTRA = [
     "Bridge x4",
     "Honpa'n it-lah nei lo\nHonpa'n san-lah nei lo\nHonpa'n khel-lah nei lo\nMuang in"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 69,
@@ -1839,7 +1894,8 @@ var EXTRA = [
     "Verse 2",
     "Nasep theihna bei ngei lo\nKiam ngei lo kip den hi\nZanni tuni a tawntung\nKikhel lo na vangliatna\nMisi na-ngawn a phong Pa\nNa khempeuh nang thu hi\nA um mi khempeuh a ding in\nDamna Mangpa na hi"
    ]
-  ]
+  ],
+  "key": "Db (Numei)"
  },
  {
   "id": 70,
@@ -1887,7 +1943,8 @@ var EXTRA = [
     "Verse 3",
     "Ni leh kha aksi khempeuh\nVut leh vai a suak khin zong\nEmmanuel Pasian in\nEi hong ompih den ci"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 72,
@@ -1914,7 +1971,8 @@ var EXTRA = [
     "Tag",
     "Guallel ngei lo, guallel ngei lo hi\nGuallel ngei lo, guallel ngei lo hi"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 73,
@@ -1975,7 +2033,8 @@ var EXTRA = [
     "Verse 3",
     "Haksatna teng hong bei ciang\nKumpi lukhu i ngah ciang\nTua ni gualzawhna a sangpen hi ding\nA tawntung mun i tung ciang\nKumpipa mai i din ciang\nTua ni gualzawhna a sangpen hi ding"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 76,
@@ -2002,7 +2061,8 @@ var EXTRA = [
     "Verse 2",
     "Natna namkim damsak Pa\nMisite a thosak Pa\nHuihpi leh tuihual daisak Pa\nKa sung hong teeng den Pasian\nKikhel ngei lo"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 77,
@@ -2055,7 +2115,8 @@ var EXTRA = [
     "Verse 4",
     "Ke'n nei kei ading inn nuampi\nGupkhiat ka hih nung sang\nTua'h a tawntung ka teng ding hi\nGupkhiat ka hih nung sang"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 79,
@@ -2082,7 +2143,8 @@ var EXTRA = [
     "Verse 3",
     "Topa'n dam teh hong cih leh a dam hi teh\nTopa'n hau teh hong cih leh a hau hi teh\nSih ding nat ding launa pan hong gum hi\nSinglamteh tung'h hong thuak sak zo"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 80,
@@ -2109,7 +2171,8 @@ var EXTRA = [
     "Bridge",
     "Nang bang a siangtho omlo\nVan leh lei a uk ka Pasian\nNang bang Pasian dang omlo\nA tawntung phat ding na kilawm"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 81,
@@ -2136,7 +2199,8 @@ var EXTRA = [
     "Tag",
     "Khris hang in sep zawh nang'n thanei ing"
    ]
-  ]
+  ],
+  "key": "F# (Numei)"
  },
  {
   "id": 82,
@@ -2167,7 +2231,8 @@ var EXTRA = [
     "Bridge",
     "Zon theih hi leh ken mu zo kei ning\nLei theih hi leh ken lei zo kei ning\nNong it man'n\nNang leh nang nong ki niam khiat maw"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 83,
@@ -2198,7 +2263,8 @@ var EXTRA = [
     "Tag",
     "Suahtakna hong pia zo\nKei mawh kik kik nawn kei ning"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 84,
@@ -2225,7 +2291,8 @@ var EXTRA = [
     "Bridge",
     "Ka nuntak theihna, Nang hang hi\nKa thahatna teng, Nang hang hi\nKa hihna khempeuh, Nang a ding\nKong kipia hi\nHih ciang hong tunpih, Nang na hi\nKa mailam hun zong, Nang a hi\nNa khempeuh nong hehpih na hi\nNang kong bia hi"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 85,
@@ -2274,7 +2341,8 @@ var EXTRA = [
     "Tag",
     "Mawhna thaman louh ding khempeuh\nZeisu nong louh sak khin hi\nMawhna thaman piak ding khempeuh\nZeisu nong piak sak khin hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 87,
@@ -2301,7 +2369,8 @@ var EXTRA = [
     "Bridge x2",
     "Tel zo kei ning, bangzah'n lian hiam\nKa mawhnate, singkhuam tung ah\nTel zo kei ning, bangzah'n lian hiam\nKa mawhnate, singkhuam tung ah"
    ]
-  ]
+  ],
+  "key": "C# (Pasal)"
  },
  {
   "id": 88,
@@ -2354,7 +2423,8 @@ var EXTRA = [
     "Bridge",
     "Topa, Topa, kong thum hong ngai in\nMidangte kiang nabaan bangmah\nKei hong kheng kei in"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 90,
@@ -2381,7 +2451,8 @@ var EXTRA = [
     "Verse 3",
     "Itna vang siamnate leh\nSannate nei hang\nTua khempeuh i Topa vang ahi\nLamdang in thupi na e\nLobang A hong khualna\nTopa ei ding hoih na e"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 91,
@@ -2408,7 +2479,8 @@ var EXTRA = [
     "Bridge",
     "Siangtho siangtho siangtho\nPhat ding in kilawm hi\nKhutte lamto na min kong phat hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 92,
@@ -2435,7 +2507,8 @@ var EXTRA = [
     "Bridge x2",
     "Nang bek kong it hi\nNang bek kong bia hi\nNang bek la kong sak ding hi, Topa\nNang bek kong muang hi\nNang bek kong bel hi\nNang bek hong it, hong aam ka Pasian"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 93,
@@ -2458,7 +2531,8 @@ var EXTRA = [
     "Bridge x2",
     "Halle-luijah, Halle-luijah\nHalle-luijah, Halle-luijah"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 94,
@@ -2489,7 +2563,8 @@ var EXTRA = [
     "Verse 4",
     "Topa tokhom mai-ah\nKicingin ka din ciang\nMin phatna, puak ning Amah\nNga suk ning, Zeisu khe kiang"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 95,
@@ -2538,7 +2613,8 @@ var EXTRA = [
     "Bridge",
     "Suakta lo mite suahtakna\nDam lo mite dam ngah na\nThanem mi khempeuhte thahat na"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 97,
@@ -2569,7 +2645,8 @@ var EXTRA = [
     "Bridge",
     "Piak khiatna khempeuh lakpan lian pen\nVan leh lei khempeuh a manpha pen\nA sang khempeuh a ding gupna thupha\nEi a ding gumpa hong ki pia zo"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 98,
@@ -2592,7 +2669,8 @@ var EXTRA = [
     "Chorus",
     "Hong it lo hi leh\nTuipi kang ding hi\nVan ah aksi mang in\nVasa zong leng lo ding\nHong it lo hi leh\nVantung zong hawm ding\nHih sang bang siat huai zaw tam\nHong it lo hi leh"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 99,
@@ -2658,7 +2736,8 @@ var EXTRA = [
     "Verse 2",
     "Nong hehpih taak ding\nNong phawk nong et ding\nKei leh ka innkuan\nBang hi lel a hiam\nNong huai, nong vaak a\nTuni dong nong kem\nA biak tak Pasian\nNang bang omlo hi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 102,
@@ -2681,7 +2760,8 @@ var EXTRA = [
     "Chorus",
     "Kha Siangtho nisim hong khel aw\nNa deih bang bang in hong zang in\nTo Zeisu lim leh mel ka sut zawk sem na'ng\nNisim in hong makaih aw"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 103,
@@ -2721,7 +2801,8 @@ var EXTRA = [
     "Bridge",
     "Hong len in\nNa itna khut tawh hong len in\nHong len in\nNa kiang kong tun dong\nHong khahsuah ngei ken"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 105,
@@ -2752,7 +2833,8 @@ var EXTRA = [
     "Verse 4",
     "Gun gal kah bang sihna gal kai mateng\nItna thuk phawk khin zo lo\nNangmah tawh nuamtak\nKong khawlkhawm mateng\nNuamna sang kiban nai lo"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 106,
@@ -2779,7 +2861,8 @@ var EXTRA = [
     "Verse 3",
     "Nuai simlei ka khualzinna\nGamdai ka zing sung in\nNang toh tonkhawm thei di'n\nHong kem in la ka lung\nKham mangbatna teng teng\nKa pahna khitui hong\nSuak sak in"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 107,
@@ -2806,7 +2889,8 @@ var EXTRA = [
     "Verse 3",
     "Gamdai gam keu a khut toh hong len a\nLam suk lam tou a hong nu sia lou\nVualzawlna kim toh hiai tan hong pi pa\nNong kep nong huaina lian in sang e"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 108,
@@ -2837,7 +2921,8 @@ var EXTRA = [
     "Verse 4",
     "Ka nuamna teng bulpi nang mah\nHinna sang pha zaw\nLeitung vantung omlo kua mah\nNang sang a pha zaw"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 109,
@@ -2885,7 +2970,8 @@ var EXTRA = [
     "Bridge",
     "Khut siangtho te laamto in, hong phat ung\nNa thumaan na lian hi\nKhut siangtho te laamto in, hong phat ung\nNa thumaan na lian hi"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 111,
@@ -2933,7 +3019,8 @@ var EXTRA = [
     "Verse 3",
     "Zing ni no suak bang in\nNong itna thak suah zel\nBei ngei lo hehpihna\nA tawntung tawntung in"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 113,
@@ -2973,7 +3060,8 @@ var EXTRA = [
     "Verse 3",
     "Eite ading hong suak naungek\nHong pai ve va dawn ni maw\nKumpi khempeuhte Kumpipa\nTopa te Topa\nLamdang thu lak vanglian Pasian\nTawntung pa nopna Kumpipa\nMinthang naungek To Zeisu\nTu in ong suak zo hi"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 115,
@@ -3000,7 +3088,8 @@ var EXTRA = [
     "Verse 3",
     "Khua hun ki khel, thu leh la zong ki khel khel\nSimlei pian dang sang, up dan san dan ki khel ta\nU leh nau sung, ki itna lah kiam sem sem\nTopa nang lo in, leitung thu leh la haksa e"
    ]
-  ]
+  ],
+  "key": "F# (Numei)"
  },
  {
   "id": 116,
@@ -3027,7 +3116,8 @@ var EXTRA = [
     "Bridge",
     "Ka vangik teng veng zo\nNang tawh thokhia ning\nHih mual sangpi tung ah laam in\nNa Kumpi gam en ning"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 117,
@@ -3054,7 +3144,8 @@ var EXTRA = [
     "Verse 3",
     "Simlei haksatna te lel in\nVangik pua bang ka puk thei zel\nHi zong tho kik in ka ta hong ci, Zeisu'n\nNa vangik teng kei hong suan in\nLungnop tawldamna kong pia ding\nNa khatha zong kong dim kik ding Topa'n ci"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 118,
@@ -3102,7 +3193,8 @@ var EXTRA = [
     "Tag",
     "Ka paina khempeuh, a tawntung in\nHong tonpih den aw, lam hong pi den aw"
    ]
-  ]
+  ],
+  "key": "B (Numei)"
  },
  {
   "id": 120,
@@ -3125,7 +3217,8 @@ var EXTRA = [
     "Chorus 2",
     "Hong hei san ken\nKei kia in maciang suan zo keng\nIh sim leitung ih nunna ah\nNang kong ki sam hi\nHong zang in\nKa Topa ka Pasian\nIh sim leitung ah nang a ding\nNa minthanna ding"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 121,
@@ -3152,7 +3245,8 @@ var EXTRA = [
     "Bridge",
     "Zeisu hoih hi, nang leh kei tung ah\nZeisu hoih hi, mi khempeuh tung ah\nZeisu hoih hi, ka mailam hun ading\nZeisu hoih hi, ka innkuan sung ah\nZeisu hoih hi, a pawlpi sung ah\nZeisu hoih hi, a tawngtung in hoih hi"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 122,
@@ -3179,7 +3273,8 @@ var EXTRA = [
     "Bridge",
     "Na minphatna, khawl ngei kei ning\nKa lungdamna, kong suah khia hi\nNuam lo phat lo, in om thei keng\nKa aw sang khan, in kong phat hi"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 123,
@@ -3206,7 +3301,8 @@ var EXTRA = [
     "Verse 3",
     "Mi pawlkhatte in\nGammang in lam a haih laitak\nTopa aw kei lel\nKong phawk khak theih nuam sing\nMite'n hong taisan in\nSatan lam pial khin zong leh\nPuk lo ding Topa\nKei hong hehpih in maw"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 124,
@@ -3241,7 +3337,8 @@ var EXTRA = [
     "Verse 5",
     "Aw ging vankhum dawn ah\nLeng in thawn to sak un\nVantung misiangte' aw\nLeinuai mi dawng sak un\nTatsat lo itna sung\nA bei ngeilo ding la\nHuhpa hong pai khin ta"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 125,
@@ -3293,7 +3390,8 @@ var EXTRA = [
     "Verse 4",
     "Pasian Suangpi, belh ding it huai\nHuihpi nun ciang a kidalna\nTawntung hong nai, hong kem, hong huai\nHuihpi nun ciang a kidalna"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 127,
@@ -3320,7 +3418,8 @@ var EXTRA = [
     "Verse 3",
     "Lono hing silsial bang in\nUnok paakpalh bang in\nKa nuntakna hong no suak sak zel\nPahtawi ding in ki lawm pen\nPhat ding in zong hoih pen\nKa khatha hong dim zel, hong dim zel"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 128,
@@ -3347,7 +3446,8 @@ var EXTRA = [
     "Verse 2",
     "Minthanna hi kei, gualzawhna hi kei\nHauhna hi kei, lawhcinna hi kei\nTua khempeuh te sang'n, ka lunggulh den pen\nKa zon masak pen, na lungtang hi Topa"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 129,
@@ -3378,7 +3478,8 @@ var EXTRA = [
     "Verse 4",
     "Zeisu kong muantheih ka nuam hi\nA manpha lawmpa na hi\nHong honpa aw a tawp dongin\nNong ompih ding ka thei hi"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 130,
@@ -3409,7 +3510,8 @@ var EXTRA = [
     "Verse 4",
     "A ngak zote in thupha ngah ding hi\nVantung khua ah mang khawm ding\nSun kim zan kim, a hong pai kha ding hi\nI ngak laitak hong tuak diam"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 131,
@@ -3457,7 +3559,8 @@ var EXTRA = [
     "Bridge x4",
     "Nong ompihna sung, launa teng tui suak hi\nNong ompihna sung, lungmuang in ka om hi"
    ]
-  ]
+  ],
+  "key": "B (Numei)"
  },
  {
   "id": 133,
@@ -3522,7 +3625,8 @@ var EXTRA = [
     "Tag",
     "Itna nei in, na kham lukhu ding hi\nItna"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 136,
@@ -3549,7 +3653,8 @@ var EXTRA = [
     "Bridge",
     "Hong nusia lo, hong taisan ngei lo\nNong telsiam hi, nong telkhial ngei lo\nHong nusia lo, hong taisan ngei lo\nNong maisak hi, nong sawp siang khin zo"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 137,
@@ -3576,7 +3681,8 @@ var EXTRA = [
     "Bridge",
     "Hi sang hong it zawk\nTheih na ding bawl theih hi lo\nHi sang hong it loh\nZawk na ding bawl theih hi lo\nHong itna tuipi lianpen sang in thuk zaw hi\nTopa'n itna nei hilo amah itna hi"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 138,
@@ -3611,7 +3717,8 @@ var EXTRA = [
     "Bridge x3",
     "Leitung in hong piak theih loh\nHauhna in hong piak theih loh\nA kicing lungnopna\nKei nong pia hi\nLeitung in hong piak theih loh\nHauhna in hong piak theih loh\nA bucing suahtaakna\nKei nong pia hi"
    ]
-  ]
+  ],
+  "key": "D# (Numei)"
  },
  {
   "id": 139,
@@ -3659,7 +3766,8 @@ var EXTRA = [
     "Bridge",
     "Ka mawhna a liat hang in\nNong itna lian zaw lai hi\nTehpih om lo, itna sang pen\nNang kiang pan ka tai khiat hang\nNong itna tawh nong zui hi\nNial zo kei ning, kei nong itna"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 141,
@@ -3686,7 +3794,8 @@ var EXTRA = [
     "Verse 2",
     "Itna ngaihna la sak ding\nTampi a om phial zongin\nNong itna la bang'n\nHong sukha om kei\nThu hoih, thu manpha tampi\nGen ding a om phial zongin\nNong itna thu bang'n, hong bun zo om kei"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 142,
@@ -3717,7 +3826,8 @@ var EXTRA = [
     "Bridge",
     "Lian lua, zai lua\nKam tawh ki gen khin zo kei\nSang lua, thuk lua\nLaimal in at khin zo kei"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 143,
@@ -3744,7 +3854,8 @@ var EXTRA = [
     "Verse 3",
     "It huai lo kei, lel nong it man\nSingkhuam tung ah sihna nong thuak maw\nMinthanna kumpi, lukhu nusia in\nLing lukhu leh kei nong tel zaw hi"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 144,
@@ -3767,7 +3878,8 @@ var EXTRA = [
     "Bridge",
     "Ka khanggui nong khel, ka tangthu nong khel\nKa nuntak zia nong ki lamdang sak hi\nLauna pan upna, dahna pan nuamna\nSihna pan tawntung nuntakna nong pia"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 145,
@@ -3794,7 +3906,8 @@ var EXTRA = [
     "Verse 3",
     "Jehovah Jireh hong sik Pasian\nTu ciangciang hong huh Topa\nKei a ding amah hoihpen hi\nAma vangliatna sung om hauhna\nKa sapna teng hong cingsak\nHong sikpa Jehovah Jireh"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 146,
@@ -3813,7 +3926,8 @@ var EXTRA = [
     "Chorus",
     "Ka thanem ciang'n tha nong guan hi\nKa puk hun ciang'n nong phongto hi\nMun sang na-ah nong domto hi\nKa bangkim na hi\nNa hehpih na tokhom mai ah\nKi niamkhiat in nang kong bia hi\nKa hih na teng kong pumpiak hi\nNang kong deih hi"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 147,
@@ -3840,7 +3954,8 @@ var EXTRA = [
     "Bridge",
     "Khuamial vangliatna teng beisak\nSihna tung ah a gualzo vanglian pen Zeisu\nPhat ding na ki lawm pen\nThumna teng phatna'n nong laih sak\nHuihpi leh tuihual daisak natna damsak Pa\nNa khempeuh semthei Pa"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 148,
@@ -3880,7 +3995,8 @@ var EXTRA = [
     "Verse 3",
     "Leitung mawh neite taang ding\nVan tokhom nong nusia maw\nMihingte in, bang hi lel ka hi uh hiam\nItna maantak tawh hong it\nNgaihna maantak tawh hong ngai\nZeisu ka Gumpa leh ka Topa hi"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 150,
@@ -3915,7 +4031,8 @@ var EXTRA = [
     "Verse 5",
     "Tatsate tawh, minthang ding a\nAma maitang ka mu ding\nHong itna la ka sa ding a\nKhang tawntung ka lungdam ding"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 151,
@@ -3941,7 +4058,8 @@ var EXTRA = [
     "Tag",
     "A kamciam te tung ah ciampel ngeilo\nTopa, ama sung ka kha muang hi\nA kamciam te tung ah ciampel ngeilo\nTopa, ama sung ka kha muang hi\nAma sung ka kha muang hi"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 152,
@@ -3968,7 +4086,8 @@ var EXTRA = [
     "Chorus",
     "Topa ka hu tawpna dong phat phat ning\nHong itna lian bang toh ka teh thei diam\nA lamdang sisan vanglian tawh hong thoih hi\nKa kisaktheihna tua sisan bek hi"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 153,
@@ -4025,7 +4144,8 @@ var EXTRA = [
     "Verse 2",
     "Na omna mun ah, om leng nuam semsem\nNong hopihna aw khum semsem\nHaksat buaina te Na vaangliatna hang'n\nA vekpi'n tuisuak khin zo ta"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 156,
@@ -4052,7 +4172,8 @@ var EXTRA = [
     "Verse 3",
     "Kei tang ding in hong ding\nKei tang ding hong ki thawi\nKei thuak ding teng hong thuak\nKei sep tang ding hong sem\nKei ading hong thumsak\nKei tangin mawhlawh tawi\nSiat tutna teng, ama'n tual in lem"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 157,
@@ -4100,7 +4221,8 @@ var EXTRA = [
     "Bridge x2",
     "A lianpen ka Pasian\nA sangpen Pasian na hi\nMinamte khempeuh aw\nTawntung Topa phat ta un"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 159,
@@ -4169,7 +4291,8 @@ var EXTRA = [
     "Verse 4",
     "Laam in diang in Topa kong pahtawi hi\nLaam in diang in Topa kong pahtawi hi\nLaam in diang in Topa kong pahtawi hi\nKha Siangtho in kei hong tuam ciang"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 162,
@@ -4196,7 +4319,8 @@ var EXTRA = [
     "Verse 2",
     "Ka mailam hun, tun kihta nawn kei ning\nHong tonpih lam tel ingh\nSih theih natna'n kei hong nawk zong in\nKa uppa ka thei hi"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 163,
@@ -4261,7 +4385,8 @@ var EXTRA = [
     "Bridge",
     "A om nailo te om sak\nA piang theilo te piang sak\nNa khut sung ah, na khempeuh om hi"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 166,
@@ -4292,7 +4417,8 @@ var EXTRA = [
     "Verse 4",
     "Topa mai ken ka muh ma in\nA pha a sia tuah ding\nGentheihna ding nopsakna ding\nBang ka sunsiah thei keng"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 167,
@@ -4315,7 +4441,8 @@ var EXTRA = [
     "Verse 2",
     "Upna hang ze etna thuak Zawbah\nMawh lo pi mawhsakna thuak Zawbah\nTua te honkhia in a lam sang pa\nA kua hi tuan a hiam\nBang hang lung kia thanem ding ka hiam\nBang hang lam et beisak ding ka hiam\nTopa theih loh kal a piang om kei\nKa nunna ah thunei pa amah hi zaw"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 168,
@@ -4338,7 +4465,8 @@ var EXTRA = [
     "Chorus",
     "Tua in, ka lung muang sak\nTua in ka tha khauh sak\nTua kam mal in\nKa lampi hong tang sak hi\nBang dang ka tuak lai zong\nKa lau nawn kei ding a\nTua kammal tawh\nKa zaitha ka dim kik ding"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 169,
@@ -4369,7 +4497,8 @@ var EXTRA = [
     "Tag",
     "Khuamial sung pan khuavak hong tan in"
    ]
-  ]
+  ],
+  "key": "Eb (Numei)"
  },
  {
   "id": 170,
@@ -4392,7 +4521,8 @@ var EXTRA = [
     "Verse 2",
     "Tua lai ah hong luang, ka mawh ngaihdam na si\nGensiam leng aw sutsiam leng aw\nHih thu mahmah\nMite'n simmawh in, cilphih gawp mah leh uh\nKei ah etlawm kross mah hi lailai"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 171,
@@ -4423,7 +4553,8 @@ var EXTRA = [
     "Verse 4",
     "Hong nai ciang ka ngah lungdamna\nLauna kihel lo tawldamna\nAma hang lametna a pha\nKam a gen zawh hilo"
    ]
-  ]
+  ],
+  "key": "A"
  },
  {
   "id": 172,
@@ -4450,7 +4581,8 @@ var EXTRA = [
     "Bridge",
     "Kam gen zawh hi kei, lai in cin zo kei\nLamdang lua hi, kei nong it na\nKam gen zawh hi kei, lai in cin zo kei\nLamdang lua hi, kei nong it na"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 173,
@@ -4477,7 +4609,8 @@ var EXTRA = [
     "Bridge",
     "Ka khialhna bang hong thuk kik lo\nKa hih bang nong sang\nKa mawhna bangzah in lian zong\nNong hehpihna sang zaw lian zaw"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 174,
@@ -4504,7 +4637,8 @@ var EXTRA = [
     "Pre-Chorus 2",
     "Zeisu aw nang om kei le cin maw\nKa nuna lauhuai lua\nMi zawngkhal pen, mihai pen, kei lel nunna\nHong thusim in, hong domto singlamteh hi"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 175,
@@ -4531,7 +4665,8 @@ var EXTRA = [
     "Bridge",
     "Hong itna kam genzawh hi lo\nHong itna kam genzawh hi lo\nZeisu in keimah hong itna\nKam-a genzawh hi lo"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 176,
@@ -4558,7 +4693,8 @@ var EXTRA = [
     "Bridge",
     "Ka husanna khempeuh tawh\nKa neihsa teng khempeuh tawh\nKa vek pi'n nang kong bia ding hi\nKa aw neih teng khempeuh tawh\nKa thahatna khemepeuh tawh\nKa vek pi'n nang kong phat ding hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 177,
@@ -4602,7 +4738,8 @@ var EXTRA = [
     "Verse 3",
     "Zeisu'n hong it a ken zong ka it hi\nKa kha hehpih in tan ding hong kum hi\nHong it man in singlamteh tung si a\nTua ahih ciang hong it takpi hi ta"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 179,
@@ -4646,7 +4783,8 @@ var EXTRA = [
     "Bridge",
     "Nuam ung Zeisu, nang na thumaan hi\nNuam ung Zeisu, nong itna kip tawntung hi\nNuam ung Zeisu, nang na thumaan hi\nNuam ung Zeisu, nong itna kip tawntung hi"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 181,
@@ -4677,7 +4815,8 @@ var EXTRA = [
     "Verse 4",
     "Ama dikna puan paak silh a ka thawh ciang\nAmah dawn in ka leentoh ciang\nAma hong itna leh hong hotna ki cing\nVan ah awn tampi tawh sa ning"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 182,
@@ -4729,7 +4868,8 @@ var EXTRA = [
     "Verse 3",
     "Khasiangtho in hong ompih ciang\nLungmuan khamuanna om hi\nKhasiangtho in hong ompih ciang\nNa lamdang te zong piang hi"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 184,
@@ -4798,7 +4938,8 @@ var EXTRA = [
     "Verse 3",
     "Topa hoihna ke'n ka muh tak teh\nKam a genzawh ding zong hi kei\nLai a at zawh, ding zong hilo a\nLungsim leh kha tawh, phat ding hi"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 187,
@@ -4829,7 +4970,8 @@ var EXTRA = [
     "Bridge 2",
     "Ka suahtak na Nang na hi\nKa bangkim Nang mah bek na hi\nNang bek na hi\nKa lawm hoih pen Nang na hi\nKa kiang naitak Nong ompih hi\nNong ompih hi"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 188,
@@ -4856,7 +4998,8 @@ var EXTRA = [
     "Verse 3",
     "Kha Siangtho tawh awng ziah ziah\nKha Siangtho tawh awng ziah ziah\nKha Siangtho tawh awng ziah ziah\nAw nuam si, nuam si e\nKha Siangtho tawh nui ziah ziah\nKha Siangtho tawh nui ziah ziah\nKha Siangtho tawh nui ziah ziah\nAw nuam si, nuam si e"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 189,
@@ -4900,7 +5043,8 @@ var EXTRA = [
     "Verse 3",
     "Sihna'n len zo lo hi\nHong Honpa Zeisu\nDalna te su gawp hi\nKei To Zeisu'n"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 191,
@@ -4936,7 +5080,8 @@ var EXTRA = [
     "Verse 2",
     "Topa ka nun na ka ngaih sut sut ciang in\nNong phawk ding in ka nun na'n cin zo kei\nNong itna bei thei hi leh\nKei hong ban nawn ken teh\nLian lua zai lua Nong itna\nTopa ka nun na ka ngaih sut sut ciang in\nNong phawk ding in pilna-in cin zo kei\nNong itna bei thei hi leh\nKei hong ban nawn ken teh\nLian lua zai lua Nong itna"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 193,
@@ -4967,7 +5112,8 @@ var EXTRA = [
     "Bridge",
     "Ka theihloh, ka muh nailoh\nNate hang lau nawn keng\nTua khempeuh khengval in\nNang na vanglian zaw hi\nKa mailam, a piang nailo\nNate hang patau keng\nHun khempeuh na khut sung\nOm cih ka up nung sang"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 194,
@@ -4990,7 +5136,8 @@ var EXTRA = [
     "Verse 2",
     "Kei mahmah ka ki et ciang in\nSianthona hoihna ka neilo\nHizong Aman siangtho in a hon pomta hi\nAmah nate ka sem theita a\nA paina ah ka pai thei ta hi\nKhrist vak a nungta'n\nAmah bang in a hon bawlta"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 195,
@@ -5017,7 +5164,8 @@ var EXTRA = [
     "Verse 2",
     "Ze-etna lum mei bang kaai zong\nZeisu'n hong zawhpih hi\nHaksatna teng hong gualzawhpih\nKhuavak Zeisu hi"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 196,
@@ -5065,7 +5213,8 @@ var EXTRA = [
     "Verse 3",
     "Ciktui bang kang ngei lo, kei nong itna hi\nGuntui bang a luang den, nong hehpihna hi\nA lianpen gupkhiatna, kei nong ngah sak hi\nA sangpen pasian in, a niam pen te nong it hi"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 198,
@@ -5088,7 +5237,8 @@ var EXTRA = [
     "Verse 2",
     "Belh leh muan, suan ding ka nei kei zong\nKa munkip, muanhuai suangpi nang na hi\nNusia ngei lo\nKoi mun ka om zong\nNong len den hi\nLauhuai huihpi'n hong nawk ciang"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 199,
@@ -5136,7 +5286,8 @@ var EXTRA = [
     "Tag",
     "Topa nang lo, deih dang nei keng\nTopa nang lo, ki sap nei keng"
    ]
-  ]
+  ],
+  "key": "C# (Pasal)"
  },
  {
   "id": 201,
@@ -5189,7 +5340,8 @@ var EXTRA = [
     "Verse 3",
     "Nop hiam dah hiam ka tuah dingte\nNang theih pihloh omlo\nKei thu hilo, nang' thu hihen\nPha nasak bang hong tung sak aw"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 204,
@@ -5212,7 +5364,8 @@ var EXTRA = [
     "Verse 2",
     "Siavuan te damsak zawh lo\nNatnate na dam sak hi\nA ki khat lampite, nang nong hon sak hi\nA beisa ka nuntakna\nHong zawh pih Topa na hi\nKa mailam ding zong, a hoih pen nong gel sak"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 205,
@@ -5239,7 +5392,8 @@ var EXTRA = [
     "Chorus",
     "Nang na lian hi\nA tawntung Kumpi Pa\nKhut siangtho te lamto in\nNang kong bia hi\nNang na siangtho\nNang bang kua dang om kei Topa\nKhut siangtho te lamto in\nNang kong bia uh hi"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 206,
@@ -5266,7 +5420,8 @@ var EXTRA = [
     "Chorus 2",
     "Nuam lo phat lo in om thei keng\nKei a ding’n ai tuam hoih ngiat teh\nMun dang ni tulkhat om sang in\nNi khat om nuam zaw, na khalim\nKa hu san thei lai teng hong phat ning\nKa nuntakna a bei dong in maw\nNong itna leh hehpihnate\nKong phat den ding"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 207,
@@ -5293,7 +5448,8 @@ var EXTRA = [
     "Chorus",
     "Kong tel sem nuam hi\nA thukzaw zaizaw in\nNa lungtang kisai zia\nTel zaw sem nuam ing\nNa deihna bang in ah\nHong nungta theisak in\nA thukzaw Nang sung ah\nKeimah hong kha in\nKong tel sem nuam hi"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 208,
@@ -5312,7 +5468,8 @@ var EXTRA = [
     "Chorus",
     "Amen, Amen, Amen\nAmen, Amen, Amen"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 209,
@@ -5339,7 +5496,8 @@ var EXTRA = [
     "Bridge 2 x2",
     "Vei lam nuihsan in\nZiat lam nuihsan in\nLawmte nuihsan in la\nAwng in hi-5 pia in"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 210,
@@ -5366,7 +5524,8 @@ var EXTRA = [
     "Verse 3",
     "Tomkal gua bang hin sung\nNa zaitha hatna leh\nNa pilnate, Topa ding na zang hiam\nVaihawmni hong tun ciang\nA mai ah na din ciang\nNa din ngam nang, Khrist a ding nungta in"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 211,
@@ -5393,7 +5552,8 @@ var EXTRA = [
     "Tag",
     "Lam lam lam"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 212,
@@ -5420,7 +5580,8 @@ var EXTRA = [
     "Bridge",
     "Lam khialte lam maan hong hilh\nLam haihte lam maan hong pi\nKhuamial bang nuntaakna sung\nKhuavak nong taang sak hi"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 213,
@@ -5447,7 +5608,8 @@ var EXTRA = [
     "Verse 2",
     "Ka nunna an, nunna tui na hi\nHaksat hun sim hong huh Pa\nKa thanem ciang’n na aw khum te in\nNong ompih gige, lam hong phawk sak zel"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 214,
@@ -5474,7 +5636,8 @@ var EXTRA = [
     "Bridge",
     "Na min kong pahtawi hi\nSang pen kong lamto hi\nA tawntung phat ding’n ki lawm hi\nNa maang tawntung hi"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 215,
@@ -5509,7 +5672,8 @@ var EXTRA = [
     "Bridge x2",
     "Sim khin zo keng, sim khin zo keng avek pi’n\nSim khin zo keng, sim khin zo keng avek pi’n\nSim khin zo keng, sim khin zo keng avek pi’n\nKhat, nih, thum, li, tamlua sim khin zo kei ing"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 216,
@@ -5536,7 +5700,8 @@ var EXTRA = [
     "Bridge",
     "Thahna thuak tuuno ki lawm hi\nHankhuk tung gual zo kumpipa ki lawm hi\nThahna thuak tuuno ki lawm hi\nHankhuk tung gual zo kumpipa ki lawm hi\nThahna thuak tuuno ki lawm hi\nHankhuk tung gual zo kumpipa ki lawm hi\nThahna thuak tuuno ki lawm hi\nKi lawm, ki lawm, ki lawm"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 217,
@@ -5592,7 +5757,8 @@ var EXTRA = [
     "Verse 3",
     "Khat veivei lah lungdam in ki pak\nKhat veivei lah lungkia zaitha nem\nKiimkhat te lah thumaan lo in khangto\nKiimkhat te lah thumaan napi in genthei\nKhat veivei lah haksatna thuak lah\nKhat veivei lah nuam in lam in diang\nKiimkhat ten Kha Siangtho ki uk sak\nKiimkhat ten Kha Siangtho deihkaih zel\nAw oh, Sianmang Laukha\nAw oh, lampi khat bek om"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 219,
@@ -5619,7 +5785,8 @@ var EXTRA = [
     "Verse 3",
     "Kumpi te Kumpi Topa te Topa\nVantung leh leitung a hoih pen na hi\nA lian pen zong na hi\nA hoih pen leh a lian pen Topa in\nA neu pen pen ko te nong phawk khak se\nHi mah lamdang pen sang"
    ]
-  ]
+  ],
+  "key": "B (Numei)"
  },
  {
   "id": 220,
@@ -5646,7 +5813,8 @@ var EXTRA = [
     "Tag",
     "Nang nong nai ciang lau keng"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 221,
@@ -5669,7 +5837,8 @@ var EXTRA = [
     "Bridge",
     "Guahbang hong zu suk aw\nMeibang in hong kuang aw\nHuihpi bang in hong nung in maw"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 222,
@@ -5700,7 +5869,8 @@ var EXTRA = [
     "Verse 3",
     "Aw kong it, khang thak momno\nLia leh taang, teng aw\nNapaal lai hun\nKoi bang in, na zang hiam\nPham nua ciang, na gamtat bang\nThu hong ki, khen ding\nPham na ni’n, hai bang nang hong ngak"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 223,
@@ -5727,7 +5897,8 @@ var EXTRA = [
     "Verse 2",
     "A zawm khut leh khe\nA thakhauh sak thei a phongto thei\nA keu nuntakna\nHinna pia in a nosuak sak thei\nA sak lungtang te\nA nemkik sak thei a satzaan thei\nTehpih dang omlo\nA vanglian a nuam nong lawnna hi"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 224,
@@ -5783,7 +5954,8 @@ var EXTRA = [
     "Verse 3",
     "Lei ah muan ding bangmah omlo\nTangtawn daih ding omlo\nLei ah belh ding bangmah omlo\nA kip bangmah omlo\nLeitung a thupina toh mang ding\nEt lawm na khempeuh toh\nTopa aw nang mah kong muang zaw hi\nNang a muanna, bang teng sang muanhuai zaw"
    ]
-  ]
+  ],
+  "key": "A# (Numei)"
  },
  {
   "id": 226,
@@ -5810,7 +5982,8 @@ var EXTRA = [
     "Post Chorus",
     "Hong itna kam genzawh hi lo\nHong itna kam genzawh hi lo\nZeisu in keimah hong itna\nKam a genzawh hi lo"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 227,
@@ -5837,7 +6010,8 @@ var EXTRA = [
     "Verse 4",
     "Hong hehpihna thupha bel in\nLeitung hong uk ding hi\nA minthang siang-tho hong itna\nMi khempeuh theisak hi\nMi khempeuh theisak hi\nMi khem, Mi khem, peuh theisak hi"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 228,
@@ -5868,7 +6042,8 @@ var EXTRA = [
     "Verse 4",
     "Thupha hong piak hang, bek a nui hi leng\nVul in kun in ka nun-na’n mual liam ta ding\nAi zong ka kha in nang, hong nei khin Topa\nHalleluiah ka lungdam hi"
    ]
-  ]
+  ],
+  "key": "F# (Numei)"
  },
  {
   "id": 229,
@@ -5899,7 +6074,8 @@ var EXTRA = [
     "Verse 4",
     "Na vai khempeuh zong Toupa tung nga in\nAman hon pi ding na muan peuh leh\nNuntakna haksa bangteng hong tung zong\nToupa nang ding in a muanhuai hi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 230,
@@ -5930,7 +6106,8 @@ var EXTRA = [
     "Verse 4",
     "Tuni in keima lung sim sungah\nNuamna, lawpna, dim hi\nHong piaksa leh hong piak lai ding\nThupha, nuamna, hang hi"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 231,
@@ -5961,7 +6138,8 @@ var EXTRA = [
     "Verse 4",
     "Lungsim takpi, tawh ka ciamsa\nNisim in ka, ciam pha pha ding\nLungdam huaibel, hih ki ciamna\nKa sih ciang zong, thupha hi ding"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 232,
@@ -6047,7 +6225,8 @@ var EXTRA = [
     "Tag",
     "Ka paina lampite khua hong mial hang in\nKei kia bek hi tuan lo\nKa Honpa’n hong len hi"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 236,
@@ -6074,7 +6253,8 @@ var EXTRA = [
     "Verse 3",
     "Dah leh kahna sihna beidawnna ten\nHong nawkin lungleng na khawngaih ciang\nHong hehnem ding, hong lungnuamsak dingin\nLeitung nate mitsuan kha kei in"
    ]
-  ]
+  ],
+  "key": "F# (Numei)"
  },
  {
   "id": 237,
@@ -6105,7 +6285,8 @@ var EXTRA = [
     "Verse 4",
     "Leitung siamna’n lungnop hong pia theih ding sa’n\nKa khuak neih sun teng siamna sinna’n ka zang\nHih hang misiam ten lungnopna nei tuan lo\nLungsim ngaih sut zawngkhal in sih ding ngak hi"
    ]
-  ]
+  ],
+  "key": "F to C"
  },
  {
   "id": 238,
@@ -6128,7 +6309,8 @@ var EXTRA = [
     "Verse 2",
     "Tonkhoppih ding khat zong neilo\nVangikte hong dawn ding omlo\nSuunni tum kuan bang ei, ka khualzinna lampi\nKhuamial ma in inn kung tung zo diam maw\nNi aw khatvei hong tang lai aw\nGuah aw khatvei hong zu lai aw\nA po nailo khaici te hong po sak in la\nAn lim an namtui pen hong gah sak aw"
    ]
-  ]
+  ],
+  "key": "D# (Pasal)"
  },
  {
   "id": 239,
@@ -6163,7 +6345,8 @@ var EXTRA = [
     "Tag",
     "Ka mailam hun, bit hi\nKa mailam To-pa’, khut sung om"
    ]
-  ]
+  ],
+  "key": "Bb (Numei)"
  },
  {
   "id": 240,
@@ -6186,7 +6369,8 @@ var EXTRA = [
     "Chorus",
     "Nong hehpihna guntui luang\nA khum penpen tua guntui\nKei leh ka innkuan pihte\nNong dawn sak a\nNa laptohte kuaman nengniam zo kei\nNa panpihte kuaman langpan zolo\nNong it natate na maipha nong ngahsak"
    ]
-  ]
+  ],
+  "key": "F# (Pasal)"
  },
  {
   "id": 241,
@@ -6217,7 +6401,8 @@ var EXTRA = [
     "Verse 4",
     "A cimawh lungsim le pumpi\nSi ding a lum zong in\nLungnuam takin kei ka si ding\nTua manpha sisan hang"
    ]
-  ]
+  ],
+  "key": "D# (Pasal)"
  },
  {
   "id": 242,
@@ -6287,7 +6472,8 @@ var EXTRA = [
     "Verse 3",
     "Lungdam kohna tawh, lungdam kohna tawh\nTatsa lo in, Topa hoihna gengen ning\nA thu lungngai leng\nLungngai leng nuam sem sem\nA hoihna gen, gengen ning phat tawntung ning"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 246,
@@ -6310,7 +6496,8 @@ var EXTRA = [
     "Chorus",
     "Minute khat sung, oh\nNang tawh ki gamlat ding lau lua ing\nMit phiat khat sung, oh\nKei nong tel khialh khak ding lau lua ing\nNang tawh lo ka nunna'n man nei kei\nNang tawh lo in ka gammang ding hi\nKa nuntakna ka dik huih in\nTopa nang na hi"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 247,
@@ -6354,7 +6541,8 @@ var EXTRA = [
     "Verse 2",
     "Huihpi tuihualte a daisak thei Topa\nMite na muan hang\nKha muanna hong pia theilo\nNa lungmuan laitak in zong hong nusia thei\nTopa muang lecin\nA tawntung in hong ompih den\nItna mong neilo Topa ken muang zaw ning"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 249,
@@ -6381,7 +6569,8 @@ var EXTRA = [
     "Verse 2",
     "Hih mun ah hong sung khia ingh\nNang bek mah kong sulzuih hi\nKong ki ap hi Topa, kong ki ap hi Topa\nHih mun ah hong sung khia ingh\nNang bek mah kong sulzuih hi\nKong ki ap hi Topa, kong ki ap hi Topa"
    ]
-  ]
+  ],
+  "key": "F# (Numei)"
  },
  {
   "id": 250,
@@ -6404,7 +6593,8 @@ var EXTRA = [
     "Chorus",
     "Nuam zung zung e\nNang tawh ki khawlh, mah nuam penpen e\nLunggim singim na vangikte\nNong lak khiat sak\nNui in kap in lam in diang in\nLungnop suaktak na ka ngah theihna\nMun dang hi kei\nTopa na ang liim sung bek hi"
    ]
-  ]
+  ],
+  "key": "C# (Numei)"
  },
  {
   "id": 251,
@@ -6431,7 +6621,8 @@ var EXTRA = [
     "Bridge x2",
     "Natna'n nang zo lo hi\nSihna'n nial zo lo hi\nHuihpi tuihual te'n dal zo lo\nDawite lau in ling hi\nKolh te tolhkhia sak hi\nTo Zeisu na aw vanglian hi"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 252,
@@ -6458,7 +6649,8 @@ var EXTRA = [
     "Bridge x2",
     "Natna'n nang zo lo hi\nSihna'n nial zo lo hi\nHuihpi tuihual te'n dal zo lo\nDawite lau in ling hi\nKolh te tolhkhia sak hi\nTo Zeisu na aw vanglian hi"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 253,
@@ -6485,7 +6677,8 @@ var EXTRA = [
     "Bridge",
     "Leitung thu le la tampite sang ka lunggulh zawk\nNisim naisim in Topa kei nong hopihna hi\nLeitung thu le la tampite sang ka lunggulh zawk\nNisim naisim in Topa kei nong hopih ding hi"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 254,
@@ -6529,7 +6722,8 @@ var EXTRA = [
     "Verse 2",
     "Hauh na tawh lei theih hilo\nDik ding huih siangtho nong pia hi\nGuah tui ni tang te zong nong pia hi\nHaksakna ka thuak hun ciang\nNa itna a kiam hi tuan lo\nNa hoih na a thuk zaw nong musak"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 256,
@@ -6556,7 +6750,8 @@ var EXTRA = [
     "Bridge x4",
     "Ka lungsim khempeuh, ka hatna teng\nKa husanna teng, ka vekpi-in\nKi neihna omlo nakpi'n nang kong phat ding hi"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 257,
@@ -6617,7 +6812,8 @@ var EXTRA = [
     "Tag",
     "Na khempeuh hoih"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 260,
@@ -6644,7 +6840,8 @@ var EXTRA = [
     "Tag",
     "A muanhuai pen, kei hong hum den\nPasian itna khut hi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 261,
@@ -6671,7 +6868,8 @@ var EXTRA = [
     "Verse 3",
     "Tapa khat neihsun a hong pia Pa\nKa suahtak nang lam hong honsak Pa\nDamna hauhna nopna hong pia Pa\nNuntakna hong tha hatsak Pa"
    ]
-  ]
+  ],
+  "key": "D"
  },
  {
   "id": 262,
@@ -6698,7 +6896,8 @@ var EXTRA = [
     "Bridge x2",
     "Zeisu mah lian bel ta hen\nZeisu mah lian bel ta hen\nKa nuntakna sung, na khempeuh te tung\nZeisu mah lian bel ta hen"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 263,
@@ -6725,7 +6924,8 @@ var EXTRA = [
     "Verse 3",
     "Meigong tagah te na it bang it in\nKha mangthang te na it bang it nuam ing\nNa khut, na khe, kam leh muk hi nuam ing\nNa lungtang sung a thuk zawn tel nuam ing"
    ]
-  ]
+  ],
+  "key": "Eb (Numei)"
  },
  {
   "id": 264,
@@ -6752,7 +6952,8 @@ var EXTRA = [
     "Bridge",
     "Kha siangtho hong makaih in\nKa khamit hong honsak in\nNa aw khum kei hong muam in\nNuntak zia ding hong hilh in\nKha siangtho hong makaih in\nKa khamit hong honsak in\nNa aw khum kei hong muam in\nKa nunna hong thaksuak sak in"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 265,
@@ -6779,7 +6980,8 @@ var EXTRA = [
     "Bridge",
     "Na mai-ah natna dam zo\nHaksat na teng tuisuak zo\nLungkham dahna teng zong veng zo\nKa vangik teng tolhkhia zo\nThanem, zawngkhal na bei zo\nLungnop tawldam na kicing zo"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 266,
@@ -6806,7 +7008,8 @@ var EXTRA = [
     "Verse 3",
     "Ka kilawmna, ka sianthouna, na sisan pha ahi\nKa siamtanna, ka moh maina na hi\nNang hong zuan ung\nNa khebul ah, zahtakna sang pen toh\nNang kia bia in, na min ngaih hong phat ung"
    ]
-  ]
+  ],
+  "key": "D# (Numei)"
  },
  {
   "id": 267,
@@ -6833,7 +7036,8 @@ var EXTRA = [
     "Bridge",
     "Kumpi lian pen pa, to khempeuh Topa\nPhat ding in kilawm hi, biak ding'n ki lawm hi\nNang na thahat hi, Nang bang omlo hi\nA tawntung na mang hi"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 268,
@@ -6860,7 +7064,8 @@ var EXTRA = [
     "Verse 3",
     "Sum leh pai hauhna pilna siamna leh sanna te\nManna ding a omlo na omloh leh\nHinna khempeuh sang na manpha zaw\nTopa na om leh nuam hi"
    ]
-  ]
+  ],
+  "key": "A# (Numei)"
  },
  {
   "id": 269,
@@ -6887,7 +7092,8 @@ var EXTRA = [
     "Verse 3",
     "Topa a muang khempeuhte\nTopa a muang khempeuhte\nZan a ihmut kalin hong cing ding hi\nNa khanlawh ciang zong hong hopih ding hi\nNa gamtatzia ding zong hong hilh ding hi"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 270,
@@ -6913,7 +7119,8 @@ var EXTRA = [
     "Bridge",
     "Ka nunna hi ciang dong nong tonpih ka Pasian\nHaksatna hong gualzawh pih ka Pasian in\nKa mailam hong gualzawh pih ding"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 271,
@@ -6940,7 +7147,8 @@ var EXTRA = [
     "Verse 3",
     "Leitung mite'n kei hong taisan\nKei hong pampaih zong leh\nHong nusia lo hong taisan lo\nTopa nang na om hi\nNang deih bang in hong zang lai in\nKa hih theih bang bang in\nA niam te zong a zang thei Pasian aw"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 272,
@@ -6967,7 +7175,8 @@ var EXTRA = [
     "Bridge x4",
     "Kha Siangtho hong ompih den in\nKha Siangtho hong makaih den in\nKha Siangtho a tawntung\nNong huhna ki sam ing"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 273,
@@ -7011,7 +7220,8 @@ var EXTRA = [
     "Verse 2",
     "Ka hun khempeuh a nei Pa\nKa husan na nei Pa\nKa thuak na khempeuh Nong thei hi\nKa tuk ciang Na liangko tung ah\nKei Nong pua to hi\nKei tung ah Nong thuman hi\nKei tung Nong citak hi\nNang ma theih loh a piang om kei\nNa khempeuh kei hoih na ding'n\nA piang na hi zaw"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 275,
@@ -7055,7 +7265,8 @@ var EXTRA = [
     "Verse 2",
     "Kumpi lian pen kei gum ding'n nong pai hi\nKa nuntak nang'n sihna nong thuak\nSihna' vangliatna susia'n thokik zo\nNang bang Pasian om kei"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 277,
@@ -7078,7 +7289,8 @@ var EXTRA = [
     "Bridge",
     "Nong itna kiam ngei lo\nNong itna kip den hi\nNong hehpihna hang bek hi Topa\nNong itna kiam ngei lo\nNong itna kip den hi\nNong hehpihna hang bek hi"
    ]
-  ]
+  ],
+  "key": "C# (Numei)"
  },
  {
   "id": 278,
@@ -7109,7 +7321,8 @@ var EXTRA = [
     "Tag",
     "Kei hong zang in, nang hong ki muhna ding\nKei hong luah in, nang hong ki muhna ding"
    ]
-  ]
+  ],
+  "key": "A# (Numei)"
  },
  {
   "id": 279,
@@ -7136,7 +7349,8 @@ var EXTRA = [
     "Verse 3",
     "Galdo lai takin, gal in hong neh ciangin\nTai in kong ko zel, hi ka belh Suangpi aw\nTuihual bang ze-et, gimna hong tun ciang in\nNa sung kong bu hi, keima kha Suangpi aw"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 280,
@@ -7163,7 +7377,8 @@ var EXTRA = [
     "Verse 2",
     "Leitung hauhna sum leh pai leh\nMinthanna gualnopna te sang\nNang tawh ki khawl, holung kup\nMah nuam pen e, Topa"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 281,
@@ -7198,7 +7413,8 @@ var EXTRA = [
     "Verse 5",
     "Nang kong deih tawntung hi\nSang pen Pa aw\nNang a tak hong hi ning\nTapa pha aw"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 282,
@@ -7234,7 +7450,8 @@ var EXTRA = [
     "Chorus",
     "Nang kong zuan hi\nNang kong kisam hi Topa\nNangmah bek kong lunggulh hi\nNang kong sam hi, kei hong dawng aw\nNa mualsiangtho pan in\nKong thumna aw hong dawng aw"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 284,
@@ -7257,7 +7474,8 @@ var EXTRA = [
     "Verse 2",
     "Ka mailam hun ding, tun kihta nawn keng\nKa mailam hun ding lungkham zo kei a ding\nLungdam sing, Topa ka neih man\nLung muang tak in tun kei ka om thei ta\nHaksat hun ciang, aman hong ompih\nKa mai ah meivom pi hong hep khiat sak hi\nLungdam sing, Topa ka neih ma'n\nLung muang tak in, tun kei ka om thei ta"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 285,
@@ -7300,7 +7518,8 @@ var EXTRA = [
     "Chorus 2",
     "Nang na lian hi, Nang na hoih hi\nKa ngaihsut teng kong ap hi\nKa lungsim tawh kong bia hi\nNang na lian hi, Nang na hoih hi\nKa ngaihsut teng kong ap hi\nKa lungsim tawh kong bia hi\nNang na lian hi\nNang na hoih hi, Topa"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 287,
@@ -7323,7 +7542,8 @@ var EXTRA = [
     "Chorus",
     "Nang kiang ah ni khat sung om in\nMundang te ah ni tuul khat om sang in\nA ki cing zawk lam ka thei sem sem ta\nKa deih pen ka ngaih pen\nNang kiang ah ni khat sung om in\nMundang te ah ni tuul khat om sang in\nA ki cing zawk lam ka thei sem sem ta\nKa deih pen ka ngaih pen\nNang omna"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 288,
@@ -7350,7 +7570,8 @@ var EXTRA = [
     "Bridge",
     "Nopna, daihna, damna om hi\nLungnop, tawldam, hatna om hi\nTu leh ka mailam hun khempeuh\nNang sung om hi, Zeisu"
    ]
-  ]
+  ],
+  "key": "Ab (Pasal)"
  },
  {
   "id": 289,
@@ -7373,7 +7594,8 @@ var EXTRA = [
     "Verse 2",
     "Haksatna te in\nThu hong ngensak pahpah a\nTu'n bel a holim nuam bek hi'ng\nKi phatsakna them zong neilo in\nLungdam hong ko nuam ing Topa aw\nNang tawh a holim nuam bek hi'ng"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 290,
@@ -7400,7 +7622,8 @@ var EXTRA = [
     "Chorus 2",
     "Oh Oh, Nang tawh lo\nGaldo in kuan khia kei ning\nOh Oh, Gual zawh na\nKhempeuh a tawntung nang a\nLam et bei pai nang thei lo in\nKa om lai in nong ompih lam thei ing\nNang tawh lo kal suan kei ning"
    ]
-  ]
+  ],
+  "key": "C"
  },
  {
   "id": 291,
@@ -7427,7 +7650,8 @@ var EXTRA = [
     "Verse 3",
     "Ze-et na leh mite\nElbawlna ka tuak zong\nKa puuk loh nan'g, kei hong len in\nKa sep ka bawl khempeuh\nNang a ding hi ta hen\nTopa aw, ka lampi hong taan in"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 292,
@@ -7454,7 +7678,8 @@ var EXTRA = [
     "Verse 4",
     "Nang ma minphatna tawh, Ka khang lo ding\nKa dahna teng Pasian\nPhat na'n nei ning\nTua bangin dahna hang\nNang tawh kinai zawh na'ng\nNang tawh kinai zawh na'ng, ka Pasian aw"
    ]
-  ]
+  ],
+  "key": "A"
  },
  {
   "id": 293,
@@ -7502,7 +7727,8 @@ var EXTRA = [
     "Chorus 2",
     "Topa aw kong piak ding\nPilna siamna nei keng\nHauhna sum leh pai nei keng\nMinthanna vangneihna\nBangmah ka neih loh hang\nKa lungtang nang kong pia hi\nHong it lua ing Zeisu\nKa lunggulh pen Zeisu\nLeitung nate ka neih loh hang\nNang kong neih man ka kha muang hi\nKa bangkim nahi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 295,
@@ -7533,7 +7759,8 @@ var EXTRA = [
     "Tag",
     "Nial zo keng, Topa itna"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 296,
@@ -7560,7 +7787,8 @@ var EXTRA = [
     "Chorus",
     "Ka bangkim nang bek na hi Topa\nKa bukna suangpi na hi Topa\nNisim in na hoihna nong mu sak\nNa khempeuh tung thunei Pa\nNa khempeuh nong hehpihna hang hi\nTawntung itna tawh kei nong it hi\nNa khanuai bit tak nong hum hi\nNang na hoih hi Topa"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 297,
@@ -7600,7 +7828,8 @@ var EXTRA = [
     "Chorus",
     "A niam pen ah ka om zong\nTopa kei nong phawk hi\nNong itna huang sung ah\nKei nong tumpih maw\nA mial pen sung ka om zong\nTopa kei nong mu hi\nLei theih hi leh lei zo kei ning\nNong itna"
    ]
-  ]
+  ],
+  "key": "A#"
  },
  {
   "id": 299,
@@ -7627,7 +7856,8 @@ var EXTRA = [
     "Bridge",
     "Ka gualzawhna, ka lawhcinna\nKa tawldamna na hi\nKei hong sik Pa, hong damsak Pa\nNa min kong liansak hi\nKei hong huh Pa, kei hong kem Pa\nNong nusia ngei kei hi\nKei nong it bang'n, a dang om kei\nKa bangkim nang na hi"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 300,
@@ -7658,7 +7888,8 @@ var EXTRA = [
     "Bridge x3",
     "Hong suakta sak, launa veng sak\nA vanglian pen, kei nong itna\nSihna nangawn'n, khen zo ke'n teh\nA thahat pen, kei nong itna"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 301,
@@ -7689,7 +7920,8 @@ var EXTRA = [
     "Bridge",
     "Na maang tawntung hi\nNa maang tawntung hi\nLeitung khuavak, nangmah na hi"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 302,
@@ -7716,7 +7948,8 @@ var EXTRA = [
     "Tag",
     "A ngeina hi peuh mah lo, Nong kep man hi"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 303,
@@ -7743,7 +7976,8 @@ var EXTRA = [
     "Verse 2",
     "Nong ompihna sung\nGentheihna lauhuai na te\nBang mah hong cih zo lo ka lei nunna\nLungmuanna nong pia hi\nLungnopna nong pia hi\nNong hehpihna'n nisim hong ban den"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 304,
@@ -7787,7 +8021,8 @@ var EXTRA = [
     "Bridge",
     "Topa Nong ompihna sungah\nSuakta lo ten suahtakna ngah\nLungnop kicing tawldamna\nNang sung om hi"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 306,
@@ -7810,7 +8045,8 @@ var EXTRA = [
     "Chorus",
     "Ka mawh na tam, ka cinloh na\nTopa aw, nong maisak zo diam\nNa deih na bang, nungta nuam ing\nHong zuan ing, ka hih na bang in\nNong sang zo lai diam"
    ]
-  ]
+  ],
+  "key": "B (Numei)"
  },
  {
   "id": 307,
@@ -7841,7 +8077,8 @@ var EXTRA = [
     "Verse 4",
     "Nong sepsak sate lamdang in lian lua e\nA sia pen nangawn hoihna tawh nong laih sak\nKei ading na gel na te\nManpha in zai lua hi\nSim zawh ngei ding hi kei e\nKei tung nong hoihna\nNisim in"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 308,
@@ -7864,7 +8101,8 @@ var EXTRA = [
     "Verse 2",
     "Na thulo a piang omlo\nNa theihloh kal piang omlo hi\nVangtung leitung ah\nVangliatna khempeuh nang a hi\nPhatna khempeuh nang a ding\nHoihna khempeuh nang a hi hen\nGualzawhna khempeuh\nA ngah ding na kilawm bel hi"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 309,
@@ -7891,7 +8129,8 @@ var EXTRA = [
     "Verse 3",
     "U Leh nau suan leh muan ding om loh ciang\nKim le pam nung leh mai hong bin ciang\nLam hong honsak den Zeisu\nKa lauh ciang ka gei ah nong dinpih a\nKa kihtaak ciang ka mai ah nong pai\nKa hatloh hun ciang nong pua"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 310,
@@ -7918,7 +8157,8 @@ var EXTRA = [
     "Bridge",
     "Ka mit tawh kong muh theih loh hang\nKei nong mu nong tel lua hi\nKa khut tawh kong lawn theih loh hang\nKei nong lawn lam tel lua ing"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 311,
@@ -7945,7 +8185,8 @@ var EXTRA = [
     "Bridge",
     "Ka mit tawh kong muh theih loh hang\nKei nong mu nong tel lua hi\nKa khut tawh kong lawn theih loh hang\nKei nong lawn lam tel lua ing"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 312,
@@ -7972,7 +8213,8 @@ var EXTRA = [
     "Bridge",
     "Lungdam koh biakpiakna\nKong pai pih hi ka Topa\nMit muh thupha hang bek hi kei\nSim zawh loh tampi om lai\nKa lungdamna luankhi'n\nGuntui bang a luang zong in\nHong thuk kik zo ngei kei ning e\nLamdang nong itna"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 313,
@@ -8028,7 +8270,8 @@ var EXTRA = [
     "Bridge",
     "Nong itna kong thukzo kei zong\nZaila awi in, hong pahtawi ning Nu"
    ]
-  ]
+  ],
+  "key": "C# (Numei)"
  },
  {
   "id": 315,
@@ -8063,7 +8306,8 @@ var EXTRA = [
     "Bridge 2",
     "A nunna ka nuntakna\nA thuakna ka suahtakna\nZeisu'n sem khin zo\nZeisu'n sem khin zo"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 316,
@@ -8111,7 +8355,8 @@ var EXTRA = [
     "Verse 3",
     "Haksatna ka tuah khak khempeuh zong\nNangma muhna asia khat beek om kei\nTopa aw nangma muh bang\nHong musak, hong telsak in\nNazia, natong hong tel sem sem nuam ing"
    ]
-  ]
+  ],
+  "key": "A# (Numei)"
  },
  {
   "id": 318,
@@ -8155,7 +8400,8 @@ var EXTRA = [
     "Verse 3",
     "Ni khat ni ciang sihna gungal ah\nHaksa pi in ka kan ding hi\nTua ni ciangin sihna zozo in\nAmah Kumpi ahih lam ka mu thei ding hi"
    ]
-  ]
+  ],
+  "key": "A"
  },
  {
   "id": 320,
@@ -8181,7 +8427,8 @@ var EXTRA = [
     "Tag",
     "Lei nunzia hi, a nuam, haksa om hi"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 321,
@@ -8212,7 +8459,8 @@ var EXTRA = [
     "Bridge 1",
     "Khuk khempeuh khukdin in hong bia hen\nKam khempeuh in na liatna gen ta hen\nKhuk khempeuh khukdin in hong bia hen\nKam khempeuh in na liatna gen ta hen"
    ]
-  ]
+  ],
+  "key": "F (Pasal)"
  },
  {
   "id": 322,
@@ -8243,7 +8491,8 @@ var EXTRA = [
     "Tag",
     "Om kei le cin, Zeisu"
    ]
-  ]
+  ],
+  "key": "Bb (Pasal)"
  },
  {
   "id": 323,
@@ -8266,7 +8515,8 @@ var EXTRA = [
     "Bridge",
     "Nong om loh ciang kei hawm luang ing\nNong om loh ciang kei keu lua ing\nNong om loh ciang kei hawm luang ing\nNong om loh ciang kei keu lua ing\nNong om loh ciang kei hawm luang ing\nNong om loh ciang kei keu lua ing\nNong ompihna kisam ing"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 324,
@@ -8293,7 +8543,8 @@ var EXTRA = [
     "Bridge",
     "Na von nihthum te han lungciam ung ee\nNunnop zilta ding han lungciam ung ee"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 325,
@@ -8320,7 +8571,8 @@ var EXTRA = [
     "Verse 3",
     "Tantawk ah hong lungkim pih in\nTopa nang ding ki zang nuam ing\nSep theih bang ka sep ding hong nial ken\nNang ding liimsing bang hi nuam ing"
    ]
-  ]
+  ],
+  "key": "Eb (Numei)"
  },
  {
   "id": 326,
@@ -8347,7 +8599,8 @@ var EXTRA = [
     "Verse 3",
     "Tuipi khempeuh laitui hi in\nVantung khempeuh laidal hi leh\nSingkung khempeuh laikung hi leh\nMi khempeuh in gelh thei hi leh\nPasian hong itna gelh sak leng\nTuipi hong bei ding hi\nVantung dim in ih gelh zong in\nKi cing zolo ding hi"
    ]
-  ]
+  ],
+  "key": "D# (Pasal)"
  },
  {
   "id": 327,
@@ -8395,7 +8648,8 @@ var EXTRA = [
     "Verse 3",
     "Ka kha kem, kei hong nusia nawnlo ding\nHong itna khau tatsak zo om nawnlo\nKa thei hi A mah in hong kem den ding\nA khut kuak sung muanhuai hi"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 329,
@@ -8426,7 +8680,8 @@ var EXTRA = [
     "Verse 4",
     "Leitung haksatnate nusia’n\nIh nasep ih zawh khit ciang\nCitak a nasem pa tung ah\nPha hi ta, hong ciah ta’n ci"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 330,
@@ -8452,7 +8707,8 @@ var EXTRA = [
     "Verse 3",
     "Na lianpi hong hilh a, na lianpi bawl hi\nPasian ta hangin nopna, cing i ngah hi\nHi hang lamdang Honpa, Zeisu i muh teh\nLungdamna, nuamna, lianzaw kan ding hi ven"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 331,
@@ -8500,7 +8756,8 @@ var EXTRA = [
     "Bridge",
     "Abba Pa aw\nNa angsung ah tawldam hithiat ning\nNisim naisim\nIn nang tawh hong ki nai den nuam ing\nKa ta aw ci’n\nNong sam khin zo\nLing nawn kei ning"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 333,
@@ -8527,7 +8784,8 @@ var EXTRA = [
     "Chorus 2",
     "Tuunnu aw hong it pen ing\nKa ngaih pen tuun aw\nNa sakmel zong etlawm semsem e\nKong itna lian semsem e\nKong ngaihna khang semsem e\nTuunnu siang mah, nuam pen, lungmuang pen\nTuunnu siang mah, maitai lungdam pen"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 334,
@@ -8554,7 +8812,8 @@ var EXTRA = [
     "Bridge",
     "Gualzawhna, nopsakna\nVangliatna hong pia\nHell gam pan, hong gum in\nNuntakna hong pia\nHallelu Hallelujah"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 335,
@@ -8594,7 +8853,8 @@ var EXTRA = [
     "Chorus",
     "Suahtakna tawh ka laam hi\nLungdamna tawh ka awng hi\nSuahtakna tawh ka laam hi\nLungdamna tawh ka awng hi\nTopa mai ah"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 337,
@@ -8621,7 +8881,8 @@ var EXTRA = [
     "Chorus",
     "Phatna la aw ging thawn in\nGal khempeuh pukmang khin uh hi\nPhatna’n eite gualzawhna galhiam hi\nGalte bangzah’n tam phial zong in\nHunte bangzah’n kisia zong in\nPhatna’n eite gualzawhna galhiam hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 338,
@@ -8648,7 +8909,8 @@ var EXTRA = [
     "Verse 3",
     "Hoihna leh hehpihna in ka khan sung\nHong zui taktak ka nun sung teng in ah\nLungkim lungmuan tawntung na Sian anglai\nKa Topa innsung khawl den ta ning"
    ]
-  ]
+  ],
+  "key": "D# (Numei)"
  },
  {
   "id": 339,
@@ -8671,7 +8933,8 @@ var EXTRA = [
     "Chorus",
     "Hong phat ning\nPhatna sungah damna om\nHong phat den ning\nPhatna sung lungnopna om\nHong phat den ning maw\nPhatna sung deih teng ki cing\nKong phat zaila\nVanmi aw bang hong sang aw"
    ]
-  ]
+  ],
+  "key": "F# (Numei)"
  },
  {
   "id": 340,
@@ -8702,7 +8965,8 @@ var EXTRA = [
     "Tag",
     "A vangliatna sung\nNa khempeuh piang thei hi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 341,
@@ -8729,7 +8993,8 @@ var EXTRA = [
     "Verse 2",
     "Topa, nong ompih man’n\nBangmah ka lau kei ding\nNa molhtum leh ciangkhut\nKa lung muanna a hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 342,
@@ -8760,7 +9025,8 @@ var EXTRA = [
     "Verse 4",
     "Na Kumpi Zeisu’ na nasem ding hiam\nSi sung, si sung vangliatna om hi\nNisim amah phatna na sa ding hiam\nSi sung vanglian lamdang om hi"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 343,
@@ -8808,7 +9074,8 @@ var EXTRA = [
     "Bridge",
     "Khuk khempeuh khuk din in\nLei khempeuh in mang ding hi\nSiangtho siangtho"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 345,
@@ -8835,7 +9102,8 @@ var EXTRA = [
     "Verse 4",
     "Siantho na’ng hun zang in, lung hi dide in\nNgaihsut a namkim in, amah uk sak in\nKha Siangtho tua bang in, ki kai sak le cin\nVantung na sem ding in, siam ding sawt lo in"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 346,
@@ -8862,7 +9130,8 @@ var EXTRA = [
     "Verse 3",
     "Khatvei nong lawnna kicing napi’n\nKa nai-ah nong ompih den hi\nKa tuk hun ciang’n itna khut tawh nong phongto hi\nNong itna angsung ah\nNong pom ciang’n ka launa teng bei"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 347,
@@ -8893,7 +9162,8 @@ var EXTRA = [
     "Verse 4",
     "Tua ciang A Pa Pasian mai-ah\nKa min hong sam ding a\nJerusalem khua thak sungah\nOmna hong pia ding ta"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 348,
@@ -8928,7 +9198,8 @@ var EXTRA = [
     "Verse 5",
     "Zeisu ka lung sung tum zo\nAma sung ka ki cing zo\nKa pumpi’n ka dam siang zo\nMinthang hen, Pasian Tuuno"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 349,
@@ -8955,7 +9226,8 @@ var EXTRA = [
     "Verse 3",
     "Ka paina keen sia guam thuk tam lua\nKhat veivei ka lampi sik pial dek zel ing\nKha Siangtho in kei hong tonpih lo hi leh\nA gammang ding hi zen veng, hi zen veng"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 350,
@@ -8986,7 +9258,8 @@ var EXTRA = [
     "Verse 4",
     "Tua singlamteh khuampi\nKen nusia ngeikei ning\nTaina, zumna ka thuakpih hangin\nTua hi leh khatvei ciang\nHong sam ding A inn ah\nAmah tawh a minthang khawm dingin"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 351,
@@ -9034,7 +9307,8 @@ var EXTRA = [
     "Verse 3",
     "Si kithehna lam tawn ka ciah suak ding hi\nTopa totsa lampi mah\nA dawn dong in kei, ka kahtoh theih leh\nPasian inn sung ka kha teng ding"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 353,
@@ -9061,7 +9335,8 @@ var EXTRA = [
     "Verse 3",
     "Kihtaak ding om kei, lauh ding zong om kei\nKei hong ompihna, ka tel nung sang\nBuai luat ding om kei, manlah nang omkei\nA hun hong cin ciang, a kamciam bang sem ding"
    ]
-  ]
+  ],
+  "key": "F#"
  },
  {
   "id": 354,
@@ -9088,7 +9363,8 @@ var EXTRA = [
     "Verse 2",
     "Ka lawhsapna ah, lawhcinna nong pia\nNa hehpihna kang ngei lo hi\nKa mai ah bang bang a om zong’n lau tuan keng\nGuallelhna mun ah, gualzawhna nong pia\nNong nusiat loh ding ka thei hi"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 355,
@@ -9115,7 +9391,8 @@ var EXTRA = [
     "Bridge",
     "Zeisu’n hong suakta khin sak zo\nA suakta taktak ka hi\nTopa ei lam hong pang peuh leh\nKua ma’n hong nial thei kei"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 356,
@@ -9142,7 +9419,8 @@ var EXTRA = [
     "Verse 3",
     "Lungmawl penpen naupang khat lel\nTopa kei nong tel se\nHauhna minthan nate sangin\nManpha zaw sa ing\nZe-etna pan ka puk loh nang\nTopa kei hong kem in\nKa masuan leh ka zing vai te\nNa zia leh tong bang in hong zek aw"
    ]
-  ]
+  ],
+  "key": "B (Numei)"
  },
  {
   "id": 357,
@@ -9169,7 +9447,8 @@ var EXTRA = [
     "Bridge x4",
     "Nong thei, ka min nong thei\nLeipian ma pek in nong teel hi\nNong zong, nong sam khia hi\nNong itna in banlah neilo"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 358,
@@ -9196,7 +9475,8 @@ var EXTRA = [
     "Verse 3",
     "Zeisu hong hehpihna, mi’n ngah kim na ding\nTangsak ni, tang sak ni\nKhazih lungsim bang, kimuh kawikawi nading\nTangsak ni, tangsak ni"
    ]
-  ]
+  ],
+  "key": "A"
  },
  {
   "id": 359,
@@ -9215,7 +9495,8 @@ var EXTRA = [
     "Chorus",
     "Na khephung mah om nuam pen e\nNa ang sung mah muanhuai pen e\nNa sung pan hong luang nunna tui\nKa kha tha hong dim sak\nNang tawh holim hun nuam pen e\nKei tung hong lungkia ngei het lo\nTawntung itna hong nei, Topa"
    ]
-  ]
+  ],
+  "key": "A (Numei)"
  },
  {
   "id": 360,
@@ -9242,7 +9523,8 @@ var EXTRA = [
     "Chorus",
     "Ka kha’n, Topa ngai in tau den ei\nKa lungtang in, nang bek hong lunggulh\nNang kiang lo ngal, utna nei keng\nNopna mu keng\nKa nuntakna buppi’n hong ngai e\nKa zon masak ding nang lo om kei\nA tawntung in, nang kong it ding\nKen teel zaw ing"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 361,
@@ -9290,7 +9572,8 @@ var EXTRA = [
     "Verse 4",
     "Topa Zeisu na thuciamna ka muang hi\nA thupha tawh khau bang in hong hen ding hi\nKhasiangtho tawh dawi mangpa ka zo ding hi\nA thuciamna pha ka muang ding hi"
    ]
-  ]
+  ],
+  "key": "C"
  },
  {
   "id": 363,
@@ -9334,7 +9617,8 @@ var EXTRA = [
     "Bridge x4",
     "Vaihawm ni hong tun dong\nNa mel kong muh dong\nHong len kip den ning Topa"
    ]
-  ]
+  ],
+  "key": "Ab (Numei)"
  },
  {
   "id": 365,
@@ -9361,7 +9645,8 @@ var EXTRA = [
     "Bridge x2",
     "Sihna tung ah gualzo Pa\nKei lam hong pang den Topa\nNang a ding in a haksa khat beek om kei\nThu khempeuh tung gualzo Pa\nKa suangpi leh ka bukna\nNang a ding a piang thei lo khat zong om kei"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 366,
@@ -9392,7 +9677,8 @@ var EXTRA = [
     "Verse 4",
     "Thupha guah bang hong zu ding hi\nTu ni’n hong zu ta leh maw\nZeisu kiang ah thu I ngen hi\nPulak in Pa kiang I mawh"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 367,
@@ -9419,7 +9705,8 @@ var EXTRA = [
     "Bridge",
     "Nong itna kip den hi, hong khen zo om kei\nHaksatna, bawlsiatna, buaina’n khen zo kei\nNang sung ah, na khempeuh\nNong zawhpih khin zo hi\nKumpi te Kumpipa, to khempeuh’ Topa\nSangpen ah na min lian kong lamto uh hi\nMinthanna, vangliatna, ukzawhna teng nang a"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 368,
@@ -9446,7 +9733,8 @@ var EXTRA = [
     "Bridge",
     "Sih theihna guampi\nGualzawhna lampi nong suak sak hi\nGentheihna te zong\nThupha nong hi sak"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 369,
@@ -9473,7 +9761,8 @@ var EXTRA = [
     "Verse 3",
     "Khat veivei neek ding neilo\nKhat veivei silh ding neilo\nAhi zong Topa hoihna ka phawk hi\nVan a leng vasate leh\nGamlak unok paakte in\nKa nunna nisim in tha hong dim zel"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 370,
@@ -9500,7 +9789,8 @@ var EXTRA = [
     "Verse 3",
     "Hong thei khial ngei lo hi\nHong tel khial ngei lo hi\nAmah muanna sung ah\nDotna khempeuh veng hi\nHong en khial ngei lo hi\nHong ho khial ngei lo hi\nHih leitung ka nun sung\nTopa bek kong muang hi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 371,
@@ -9531,7 +9821,8 @@ var EXTRA = [
     "Verse 4",
     "Kikona tawh Khazih hong pai kik ciang in\nHong ciahpih ding, bangzah ka nuam ding hiam\nTua ciang ki niam khiatna tawh ka bia ding a\nKa Pasian lian hi’ ci’n ka kiko ding"
    ]
-  ]
+  ],
+  "key": "G (Numei)"
  },
  {
   "id": 372,
@@ -9558,7 +9849,8 @@ var EXTRA = [
     "Bridge x3",
     "Nang leh kei a ding in\nNa lianpi hong bawl sak hi\nLungdam in lasa ni\nIh Topa hoih hi"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  },
  {
   "id": 373,
@@ -9581,7 +9873,8 @@ var EXTRA = [
     "Chorus",
     "Topa hoih hi, Topa hoih hi\nKei ading in ka bang kim ah\nTopa hoih hi\nTopa hoih hi, Topa hoih hi\nKei a ding in Topa hoih hi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 374,
@@ -9608,7 +9901,8 @@ var EXTRA = [
     "Verse 3",
     "Ka khualzinna, hih leitung ah hong tonpih\nHong khah ngeilo, itna khut tawh nong len a\nKa lampi sau, suk leh to ah\nLungkhamna huih-pi’n hong nawk ciang\nNong ompihna, itna aw nem ka za"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 375,
@@ -9635,7 +9929,8 @@ var EXTRA = [
     "Bridge",
     "Na hoihna in kei hong nung zuih hi\nKei hong nung zuih den hi\nNa hoihna in kei hong nung zuih hi\nKei hong nung zuih den hi\nKa nunna paai in, kong ki pumpiak hi\nA vek’pn kong pia hi\nNa hoihna in kei hong nung zuih hi\nKei hong nung zuih den hi"
    ]
-  ]
+  ],
+  "key": "B (Numei)"
  },
  {
   "id": 376,
@@ -9662,7 +9957,8 @@ var EXTRA = [
     "Bridge x2",
     "Hong itna thusim lo lai nangawn\nMawhna sung ah ka om lai nangawn\nHong itna kiam lo, ki khel hun nei ngei lo"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 377,
@@ -9689,7 +9985,8 @@ var EXTRA = [
     "Tag",
     "Ama itna ka sut sut, den ding hi\nAma hoihna ka phatphat dending hi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 378,
@@ -9712,7 +10009,8 @@ var EXTRA = [
     "Verse 2",
     "Lungsim tamzan ciang damna mun\nNop hun dah hun ka tun na\nHehnepna ki cing om na\nMun dang bang tawh ka teh thei diam\nNui zel kap zel Topa nang tawh\nNaitak ki holimna mun\nLungkham buaina om nawnlo\nNuam na vive ki dim"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 379,
@@ -9759,7 +10057,8 @@ var EXTRA = [
     "Verse 3",
     "Topa leh a vangliat-na sungah thahat un\nAma thuciam nate pel, ngeilo ding\nThumaan galsim laitak\nNa taklam khut len ding\nAmah muang in na gualzo, tawntung ding"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 381,
@@ -9785,7 +10084,8 @@ var EXTRA = [
     "Verse 3",
     "Topa tawh ton khawm in, nang thu’n tawlnga ken\nHong thupiakna bang in, na gamta ding hi\nHong sawlna bang mang in, ama tha muang in\nZeisu nung na zuih leh, na khial ngei kei ding"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 382,
@@ -9808,7 +10108,8 @@ var EXTRA = [
     "Verse 2",
     "Topa, nang tawh lo\nSep theih khat zong nei keng\nLam tawp dong kei hong tonpih in\nHong makaih tawntung in\nTopa, nang simloh\nKi sap bangmah nei keng\nKi sak theihpih ding zong nei keng\nNang hang bek nungta ing"
    ]
-  ]
+  ],
+  "key": "F (Numei)"
  },
  {
   "id": 383,
@@ -9835,7 +10136,8 @@ var EXTRA = [
     "Bridge",
     "Thupha ngah mi hi, na inn sung ah nuam a sa te\nThupha ngah mi hi, na min phatna nuam a sa te\nThupha ngah mi hi, na inn sung ah nuam a sa te\nThupha ngah mi hi, na min phatna nuam a sa te\nThupha ngah, thupha ngah mi hi"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 384,
@@ -9862,7 +10164,8 @@ var EXTRA = [
     "Bridge",
     "Damlote damna pia hi\nMisite thupia in, hing kiksak hi\nSuangpi pan tui phul sak hi\nTuikha khum sak hi, Topa’n semthei hi"
    ]
-  ]
+  ],
+  "key": "B (Numei)"
  },
  {
   "id": 385,
@@ -9889,7 +10192,8 @@ var EXTRA = [
     "Bridge",
     "Damlote damna pia hi\nMisite thupia in, hing kiksak hi\nSuangpi pan tui phul sak hi\nTuikha khum sak hi, Topa’n semthei hi"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 386,
@@ -9912,7 +10216,8 @@ var EXTRA = [
     "Verse 2",
     "Na lungmuanna te kisia in\nNa lametna hong bei zong in\nBang kim a bawl thei Pa’n nang hong nusia lo hi\nKhuavak sung ah na pai zong in\nKhuamialpi sung na nawk zong in\nAma’n hong cing, Ama’n hong kem\nHong ompih hi"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 387,
@@ -9939,7 +10244,8 @@ var EXTRA = [
     "Verse 3",
     "Khatvei leh hun haksatna thuak mah leng\nLungkia in, lungkham in ka om zong a\nNa khut muanhuai in, hong nusia ngei lo\nTua hang hi e, bah lo a ka pai"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 388,
@@ -9966,7 +10272,8 @@ var EXTRA = [
     "Bridge",
     "Topa nang kong deih, nang kong lunggulh hi\nTopa nang kong deih, nang kong lunggulh hi\nTuni leh a tawntung, a tawntung\nTopa nang kong deih, nang kong lunggulh hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 389,
@@ -9993,7 +10300,8 @@ var EXTRA = [
     "Bridge x4",
     "Tua itna la in sa ning\nTua itna thu in gen ning\nTua itna mah lian penpen e"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 390,
@@ -10020,7 +10328,8 @@ var EXTRA = [
     "Verse 3",
     "Mihingte it vangin aw, ahong thuak a\nI mohna liam mate, a damsak ta\nAw miteng dia hinna lui, a hong luanna\nA dawnte di’n damna lui ahong hita"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 391,
@@ -10051,7 +10360,8 @@ var EXTRA = [
     "Bridge",
     "Mailam bang piang ding thei keng\nA hih hang kei patau keng\nMai lam hun a nei Pa, ka neih nung sang\nAman hong nusia ngei lo\nAmah kamciam pel ngeilo\nAma a ka hi zo"
    ]
-  ]
+  ],
+  "key": "D"
  },
  {
   "id": 392,
@@ -10074,7 +10384,8 @@ var EXTRA = [
     "Bridge",
     "Bang bang ka semkhin a\nKoi koi ka tung zong in\nBangbang in ka puuk hang’n\nKei nong phong to kik hi\nKa zumna teng seel in\nKa hih bang nong sang hi\nMidik nong tang sak hi\nTun nong hehpihna’n hong\nTuam zo"
    ]
-  ]
+  ],
+  "key": "A# (Pasal)"
  },
  {
   "id": 393,
@@ -10118,7 +10429,8 @@ var EXTRA = [
     "Verse 3",
     "Vantung vannuai mun khempeuh\nAh nang na om hi\nTuipi thuk sung nangawn\nAh zong na ki zel hi\nNa thu sung na koihsa te\nDam dam nong musak a\nHih thu ka ngaihsut ciang\nTopa bangzah na lian"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 395,
@@ -10154,7 +10466,8 @@ var EXTRA = [
     "Verse 2",
     "Na silh leh na nek tang ding\nNa vontawite nong pia a\nHong khual pen in\nHong deih sak pen tuun nem aw\nSian sinthu an bang nong muam\nHi ciang dong ka tun theih na’ng in\nSianmang siang ah\nNong thum sak maw ka tuun nu aw"
    ]
-  ]
+  ],
+  "key": "C (Numei)"
  },
  {
   "id": 397,
@@ -10181,7 +10494,8 @@ var EXTRA = [
     "Verse 3",
     "Haksatna’n kei hong tuam in\nBuaina te’n kei hong nawk ciang\nLaisiangtho hong simpih in\nTha nong guan den\nNitak ka lup ding ciang leh\nZingsang ka thawh ding ciang\nThu hong ngetsak den in thupha nong pia"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 398,
@@ -10208,7 +10522,8 @@ var EXTRA = [
     "Verse 3",
     "Hih leitung pan vantung ah\nKa lentoh ni ciang in\nHong Honpa vangliatna tawh\nMitphiat kal ka leng ding\nLeitung mangpha ci ding\nAw nuam zen si’n teh maw\nHallelu, Hallelujah ci’n\nPhatna la sasa ding"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 399,
@@ -10235,7 +10550,8 @@ var EXTRA = [
     "Bridge",
     "Santuipi khenkham in\nLampai sak hi\nHuihpi tuihual te thupia in\nA veng sak hi"
    ]
-  ]
+  ],
+  "key": "D (Pasal)"
  },
  {
   "id": 400,
@@ -10283,7 +10599,8 @@ var EXTRA = [
     "Verse 3",
     "Ka lamet-na mikim in\nHong theihpih leh ut sing maw\nPasian ta ka suah na\nKa Honpa hang kisa thei ing\nVan mite khat ka hi ta\nAw tua ni ciang aksi bang ka tang ding"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 402,
@@ -10310,7 +10627,8 @@ var EXTRA = [
     "Bridge x4",
     "A vanglian khut in nasem\nA vanglian khut in nasem\nHih mun ah tu in na hong sem hi\nA vangliatna hong ki lang\nA vangliatna hong ki lang\nHih mun ah tu in hong ki lang hi"
    ]
-  ]
+  ],
+  "key": "G (Pasal)"
  },
  {
   "id": 403,
@@ -10358,7 +10676,8 @@ var EXTRA = [
     "Bridge",
     "Ka aw khempeuh tawh-hong phat ning\nKa tha neih teng khempeuh tawh\nNa min vanglian kong phat hi\nKa vekpi’n"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 405,
@@ -10385,7 +10704,8 @@ var EXTRA = [
     "Verse 3",
     "Ka dahna uh thei, ka lungkham uh thei\nKa mangbatna uh thei pa na hi\nCina damsak chia, misi hingsak chia\nThuneihna teng Nang a hi"
    ]
-  ]
+  ],
+  "key": "C# (Numei)"
  },
  {
   "id": 406,
@@ -10433,7 +10753,8 @@ var EXTRA = [
     "Verse 3",
     "Topa a na hong sem sak a\nZing nitum dong mateng in\nKidopna tawh ama itna gensak ni\nLeitung sihna hun hong kheng ding hi\nNasepna tang zo in\nMin hong sap laitak keimah zong om ding hi'ng"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 408,
@@ -10481,7 +10802,8 @@ var EXTRA = [
     "Verse 4",
     "Na-nat ciang hong dam sak ding a\nNa dah ciang heh hong nem ding a\nNa zawngkhal hun ciang hong tha\nKhauh sak ding a\nNa lungkhamna khuampi khempeuh\nLametna kongpi suak sak in\nNa gal te mai-ah gualzawhna hong pia ding"
    ]
-  ]
+  ],
+  "key": "F# (Numei)"
  },
  {
   "id": 410,
@@ -10503,7 +10825,8 @@ var EXTRA = [
     "Bridge",
     "Zeisu itna deidan nei lo\nMong neilo itna tawh kei hong it hi\nZeisu itna agape itna\nA tawntung itna tawh kei hong it hi"
    ]
-  ]
+  ],
+  "key": "E (Pasal)"
  },
  {
   "id": 411,
@@ -10533,7 +10856,8 @@ var EXTRA = [
     "Verse 4",
     "Nang lo in nopna om thei kei\nKa lungsim hong dam sak thei ding\nNang na om ciang dahna nuam sak\nVantung nopna kei sung hong taang"
    ]
-  ]
+  ],
+  "key": "C (Pasal)"
  },
  {
   "id": 412,
@@ -10568,7 +10892,8 @@ var EXTRA = [
     "Bridge x4",
     "Singkhuam tung ah, kei a ding\nSisan nong bua, kei a ding\nSihna zo in, kei a ding na tho kik hi"
    ]
-  ]
+  ],
+  "key": "E (Numei)"
  },
  {
   "id": 413,
@@ -10599,7 +10924,8 @@ var EXTRA = [
     "Bridge",
     "Vangik pua a gim mi khempeuh te\nKei tung hong suan un na vangik teng\nLungnop tawldamna suahtakna\nKong pia ding hi\nKei sung ah nuntakna ciktui om hi"
    ]
-  ]
+  ],
+  "key": "F# (Numei)"
  },
  {
   "id": 414,
@@ -10638,7 +10964,8 @@ var EXTRA = [
     "Verse 3",
     "I hunte bei hong kheng diai diai\nAnlak hun kheng dek ta\nA pil ngabang meivak taang sak, taang sak ve ni\nMi tul tampi ki khawm mai ah\nMeivak taanglo a paite\nZumna bek hi ding ai ve, Zeisu mai ah"
    ]
-  ]
+  ],
+  "key": "E"
  },
  {
   "id": 416,
@@ -10661,7 +10988,8 @@ var EXTRA = [
     "Chorus",
     "Na pumpi khempeuh pan hong luang\nItna sisan kei ading hi\nTua sisan mal khempeuh te in\nKong it hi ci'n hong gen\nHih bang itna mundang koi mah ah\nMu zo ngei kei ning\nZeisu lungtang lo ngal mundang om kei"
    ]
-  ]
+  ],
+  "key": "D"
  },
  {
   "id": 417,
@@ -10713,7 +11041,8 @@ var EXTRA = [
     "Verse 4",
     "Lamtawp vantung ih tun ciangin\nZeisu khe ah i bok ding\nKumpi khempeuh tung Kumpi ci'n\nAma mai-ah i bia ding"
    ]
-  ]
+  ],
+  "key": "G"
  },
  {
   "id": 419,
@@ -10744,7 +11073,8 @@ var EXTRA = [
     "Bridge",
     "Pasian in hong do sak, khuamialpi sawn pai in\nKumpi gam hong phut hi, tun ka ling thei nawn kei\nZeisu min suang peuh leng, galte gual lel khin hi\nEite ih awng ding hi, awng ding hi"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 420,
@@ -10771,7 +11101,8 @@ var EXTRA = [
     "Tag",
     "Lungkia ngei ken Zeisu om hi\nLunglau ken"
    ]
-  ]
+  ],
+  "key": "D (Numei)"
  },
  {
   "id": 421,
@@ -10839,7 +11170,8 @@ var EXTRA = [
     "Verse 3",
     "Hamsiat zawnkhalna teng susia\nThumna tauna phatna'n khek zo\nA tawp dong hong ompih\nEmmanuel hong pai zo\nEmmanuel hong pai zo, Halleluiah"
    ]
-  ]
+  ],
+  "key": "B (Pasal)"
  },
  {
   "id": 424,
@@ -10866,7 +11198,8 @@ var EXTRA = [
     "Verse 3",
     "Gan an nek na kuang sung\nKiniam khiat in hong suak\nPasian in leitung mimawh te\nHong gup khiat nop man hi"
    ]
-  ]
+  ],
+  "key": "D# (Pasal)"
  },
  {
   "id": 425,
@@ -10909,7 +11242,8 @@ var EXTRA = [
     "Chorus 4",
     "Leitung gelna, mihing gelna'n\nZeisu kiang pan, hong khen zo kei\nHong pai kik in, hong ciah pih dong\nZeisu vangliatna sung ka om"
    ]
-  ]
+  ],
+  "key": "Eb (Numei)"
  },
  {
   "id": 426,
@@ -10940,7 +11274,8 @@ var EXTRA = [
     "Bridge",
     "Zeisu beel in, Zeisu muang in\nA kamciam pel ngeilo\nZeisu beel in, Zeisu mah muang in"
    ]
-  ]
+  ],
+  "key": "B (Numei)"
  },
  {
   "id": 427,
@@ -10967,10 +11302,10 @@ var EXTRA = [
     "Post Chorus",
     "Zion Zion, Zion Zion\nZion Zion, suangpi Zeisu tung\nZion Zion, Zion Zion\nZion Zion, suangpi Zeisu tung"
    ]
-  ]
+  ],
+  "key": "A (Pasal)"
  }
 ];
-
 export { SONGS, EXTRA };
 export const CATALOG = SONGS.concat(EXTRA);
-export const ARTISTS = ["FEMC Worship", "Phillip + Ruth", "CK Khai", "Sanboih Music", "Rody Za Lien Sing", "David Kham", "Sian Lun", "Thang Tawng", "Sian Music", "Langhpi Music", "Luni Ralte", "Niang Suum", "CBA India", "Donthiansiam Tonsing", "Traditional", "Agape Family Gospel", "Chingngaihlian", "Chris Tomlin", "Ciangnu", "Cin Bawi", "CinBawi", "Cing Tom", "Cingnem", "Deih Mang", "Dim En", "Dove Quartet", "Esther (Sian Ki Cing)", "Esther Sian", "Eversmile Ministry", "Fishers Quartet", "Galilee AG Church", "H Biakson", "Hau Huai", "Hillsong", "Hlimhlimi", "Hosanna Worship", "Jerry Kap", "Joy Nuam", "Kapno", "Key Mung", "Khai Lian", "Khaipi", "Khual Pi", "Kim Pau", "LZ Niang", "Lalparzo Sanate", "Lian Sang", "Lianding Guite", "MB Princess", "Manngaihsuan", "Mercy Chingngaihsang", "Mung & Nem", "Mung Tawng", "Newsong Worship", "Ngai Ta", "Ngun No", "Niangpi", "Ningmuanching", "Piak Lian", "Roslyn Kimbuang Zou", "Ruth Huaino Piang", "S Muang", "SOS Trio", "Samuel Lianpi", "San Lun", "San Nuam", "Sangpi", "Sangpui", "Shalomi Donngaihlian Ngaihte", "Siamno", "Sian Hoih (Idol)", "Siannuam", "Siantawng", "Stephen Mang", "Stephen Vocal Band", "Suan Lian", "Suih Lun", "Suumlek", "TL Mungbawi", "Taapi", "Tracy Ngaihching", "Vung Hoih", "Vungthiankim", "Worship Lounge", "Zam Kim", "Zomi Adventist NAD", "Zomi Baptist Churches of America", "Zomi Vocal Band", "Zomi Worship Collective"];
+export const ARTISTS = ["FEMC Worship","Phillip + Ruth","CK Khai","Sanboih Music","Rody Za Lien Sing","David Kham","Sian Lun","Thang Tawng","Sian Music","Langhpi Music","Luni Ralte","Niang Suum","CBA India","Donthiansiam Tonsing","Traditional","Agape Family Gospel","Chingngaihlian","Chris Tomlin","Ciangnu","Cin Bawi","CinBawi","Cing Tom","Cingnem","Deih Mang","Dim En","Dove Quartet","Esther (Sian Ki Cing)","Esther Sian","Eversmile Ministry","Fishers Quartet","Galilee AG Church","H Biakson","Hau Huai","Hillsong","Hlimhlimi","Hosanna Worship","Jerry Kap","Joy Nuam","Kapno","Key Mung","Khai Lian","Khaipi","Khual Pi","Kim Pau","LZ Niang","Lalparzo Sanate","Lian Sang","Lianding Guite","MB Princess","Manngaihsuan","Mercy Chingngaihsang","Mung & Nem","Mung Tawng","Newsong Worship","Ngai Ta","Ngun No","Niangpi","Ningmuanching","Piak Lian","Roslyn Kimbuang Zou","Ruth Huaino Piang","S Muang","SOS Trio","Samuel Lianpi","San Lun","San Nuam","Sangpi","Sangpui","Shalomi Donngaihlian Ngaihte","Siamno","Sian Hoih (Idol)","Siannuam","Siantawng","Stephen Mang","Stephen Vocal Band","Suan Lian","Suih Lun","Suumlek","TL Mungbawi","Taapi","Tracy Ngaihching","Vung Hoih","Vungthiankim","Worship Lounge","Zam Kim","Zomi Adventist NAD","Zomi Baptist Churches of America","Zomi Vocal Band","Zomi Worship Collective"];
